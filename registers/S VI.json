@@ -1,7 +1,7 @@
 [
   {
     "lemma": "Abretten(us)",
-    "previous": "Krabbatos",
+    "previous": "Κράββατος",
     "next": "Aburnius 1a",
     "sort_key": "Abrettenus",
     "proof_read": 3,
@@ -2898,14 +2898,18 @@
     "lemma": "Gefäßnamen",
     "previous": "Gavisa regio",
     "next": "Geras 2",
+    "proof_read": 0,
     "short_description": "Begriff",
     "chapters": [
       {
         "start": 71,
         "end": 73,
-        "author": "Lorentz"
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Geras 2",
@@ -3013,76 +3017,106 @@
     "lemma": "Harpokration 3",
     "previous": "Haartracht, Haarschmuck",
     "next": "He(---)",
-    "short_description": "Valerius H., griech. Grammatiker im 2. Jh. n. Chr.(?)",
+    "sort_key": "Harpokration 3",
+    "proof_read": 0,
+    "short_description": "Aelius, Xenophon Lexikograph bei Suidas",
     "chapters": [
       {
         "start": 102,
         "end": 104,
-        "author": "Stephan"
+        "author": "Marg. Stephan."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "He(---)",
     "previous": "Harpokration 3",
     "next": "Hegetor 2",
-    "short_description": "Illyr. Kastell.",
+    "sort_key": "He...",
+    "proof_read": 0,
+    "short_description": "illyrisches Kastell",
     "chapters": [
       {
         "start": 104,
-        "author": "Fluss"
+        "end": 104,
+        "author": "Max Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Hegetor 2",
     "previous": "He(---)",
     "next": "Helixoia",
-    "short_description": "Byzant. Konstrukteur",
+    "proof_read": 2,
+    "short_description": "byzantinischer Konstrukteur",
     "chapters": [
       {
         "start": 104,
-        "author": "Kroll"
+        "end": 104,
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125",
+      "2": "261128"
+    }
   },
   {
     "lemma": "Helixoia",
     "previous": "Hegetor 2",
     "next": "Herodes 13a",
+    "proof_read": 0,
     "short_description": "Antike Märcheninsel",
     "chapters": [
       {
         "start": 103,
         "end": 105,
-        "author": "Voigt"
+        "author": "Voigt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Herodes 13a",
     "previous": "Helixoia",
     "next": "Herodianus 5",
-    "short_description": "Thrak. Bildhauer",
+    "proof_read": 0,
+    "short_description": "thrakischer Bildhauer",
     "chapters": [
       {
         "start": 105,
-        "author": "Kazarow"
+        "end": 105,
+        "author": "Kazarow."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Herodianus 5",
     "previous": "Herodes 13a",
     "next": "Ἱερὸς γάμος",
-    "short_description": "Rhetor (im 2. Jh. n. Chr.?)",
+    "proof_read": 0,
+    "short_description": "Rhetor 2. Jh. n. Chr.?",
     "chapters": [
       {
         "start": 105,
         "end": 107,
-        "author": "Kroll"
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Ἱερὸς γάμος",
@@ -3106,7 +3140,7 @@
     "lemma": "Hodometron, Hodometros",
     "previous": "Ἱερὸς γάμος",
     "next": "Hylli",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "automatischer Wegmesser",
     "chapters": [
       {
@@ -3116,47 +3150,62 @@
       }
     ],
     "history": {
-      "0": "261125"
+      "0": "261125",
+      "1": "261128"
     }
   },
   {
     "lemma": "Hylli",
     "previous": "Hodometron, Hodometros",
     "next": "Hyllis 2",
-    "short_description": "Illyr. Volk = Hylleer (S IX 79)",
+    "proof_read": 0,
+    "short_description": "illyrisches Volk",
     "chapters": [
       {
         "start": 115,
         "end": 117,
-        "author": "Fluss"
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Hyllis 2",
     "previous": "Hylli",
     "next": "Hyrieus",
-    "short_description": "Kap an der dalmat. Küste",
+    "proof_read": 0,
+    "short_description": "Kap an der dalmatischen Küste",
     "chapters": [
       {
         "start": 117,
         "end": 118,
-        "author": "Fluss"
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Hyrieus",
     "previous": "Hyllis 2",
     "next": "Ianus Augustus",
-    "short_description": "Eponymos des ostboiot. Hyria (IX 1166 Nr. [a])",
+    "proof_read": 0,
+    "short_description": "Eponymos des ostboiotischen Hyria",
+    "wp_link": "w:en:Hyrieus",
+    "wd_link": "d:Q1817912",
     "chapters": [
       {
         "start": 118,
         "end": 119,
-        "author": "Wehrli"
+        "author": "Wehrli."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Ianus Augustus",
@@ -3418,18 +3467,24 @@
     "lemma": "Καινοφρούριον",
     "previous": "Iunius 183a",
     "next": "Καλίνδοια",
-    "short_description": "Thrak. Örtlichkeit",
+    "sort_key": "Kainophrurion",
+    "proof_read": 0,
+    "short_description": "Kainophrurion, thrakische Örtlichkeit",
     "chapters": [
       {
         "start": 138,
-        "author": "Geisau"
+        "end": 138,
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Καλίνδοια",
     "previous": "Καινοφρούριον",
-    "next": "Kaloikinoi",
+    "next": "Καλοικῖνοι",
     "sort_key": "Kalindoia",
     "proof_read": 2,
     "short_description": "Kalindoia, Stadt in der thrakischen Bottike",
@@ -3446,20 +3501,26 @@
     }
   },
   {
-    "lemma": "Kaloikinoi",
+    "lemma": "Καλοικῖνοι",
     "previous": "Καλίνδοια",
     "next": "Kalypso 3",
-    "short_description": "Illyr. Volk",
+    "sort_key": "Kaloikinoi",
+    "proof_read": 0,
+    "short_description": "illyrisches Volk",
     "chapters": [
       {
         "start": 138,
-        "author": "Fluss"
+        "end": 138,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Kalypso 3",
-    "previous": "Kaloikinoi",
+    "previous": "Καλοικῖνοι",
     "next": "Kamasarye",
     "proof_read": 2,
     "short_description": "Griechin im palaestinischen Marissa",
@@ -3478,7 +3539,7 @@
   {
     "lemma": "Kamasarye",
     "previous": "Kalypso 3",
-    "next": "Kammania",
+    "next": "Καμμανία",
     "proof_read": 2,
     "short_description": "Gattin des bosporanischen Königs Pairisades III. 178 v. Chr.",
     "chapters": [
@@ -3494,28 +3555,45 @@
     }
   },
   {
-    "lemma": "Kammania",
+    "lemma": "Καμμανία",
     "previous": "Kamasarye",
-    "short_description": "Thesprot. Gegend vgl. Kestria Nr. 3 Kestrinos",
+    "next": "Kappadokia",
+    "sort_key": "Kammania",
+    "proof_read": 0,
+    "short_description": "thesprotische Gegend",
     "chapters": [
       {
         "start": 138,
-        "author": "Geisau"
+        "end": 138,
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kappadokia",
+    "previous": "Καμμανία",
+    "next": "Kaprion",
+    "proof_read": 0,
+    "short_description": "kleinasiatische Landschaft. Sprache und älteste Geschichte",
+    "wp_link": "w:de:Kappadokien",
+    "wd_link": "d:Q217265",
     "chapters": [
       {
         "start": 138,
         "end": 140,
         "author": "W. Brandenstein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kaprion",
+    "previous": "Kappadokia",
     "next": "Karische Sprache",
     "short_description": "Etrur. Kastell",
     "chapters": [
@@ -4312,39 +4390,52 @@
     "lemma": "Letoïos",
     "previous": "Lerna 2",
     "next": "Letoïos 1",
-    "short_description": "Allg. Vorb",
+    "proof_read": 0,
+    "short_description": "allg. Vorbemerkung",
     "chapters": [
       {
         "start": 225,
-        "author": "Wüst"
+        "end": 225,
+        "author": "Ernst Wüst."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Letoïos 1",
     "previous": "Letoïos",
     "next": "Letoïos 2",
-    "short_description": "L. von Antiocheia, Freund des Libanios, Bruder des Kynegios (XI 2528 Nr. 2)(?)",
+    "proof_read": 0,
+    "short_description": "von Antiocheia, Freund des Libanios",
     "chapters": [
       {
         "start": 225,
         "end": 226,
-        "author": "Wüst"
+        "author": "Ernst Wüst."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Letoïos 2",
     "previous": "Letoïos 1",
     "next": "Letoïos 3",
-    "short_description": "L. von Antiocheia, Sohn des Kynegios (XI 2528 Nr. 2)",
+    "proof_read": 0,
+    "short_description": "von Antiocheia, Sohn des Kynegios",
     "chapters": [
       {
         "start": 226,
         "end": 227,
-        "author": "Wüst"
+        "author": "Ernst Wüst."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Letoïos 3",
@@ -4623,14 +4714,18 @@
     "lemma": "Maes",
     "previous": "Macedonica",
     "next": "Magaris vicus",
+    "proof_read": 0,
     "short_description": "M. (Mahes?) Titianus, maked. Kaufmann",
     "chapters": [
       {
         "start": 235,
         "end": 236,
-        "author": "Kubitschek"
+        "author": "Wilh. Kubitschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Magaris vicus",
@@ -4729,14 +4824,18 @@
     "lemma": "Manichäismus",
     "previous": "Mamertini 2",
     "next": "Marcianus 27a",
+    "proof_read": 0,
     "short_description": "Religion der 'dualistischen Gnosis'",
     "chapters": [
       {
         "start": 240,
         "end": 271,
-        "author": "Polotsky"
+        "author": "Polotsky."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Marcianus 27a",
@@ -4964,37 +5063,52 @@
     "lemma": "Mekistis",
     "previous": "Meidylides 2",
     "next": "Mekiston 2",
-    "short_description": "Phyle von Eretria (VI 422 Nr. 1)",
+    "proof_read": 0,
+    "short_description": "Phyle von Eretria",
     "chapters": [
       {
         "start": 291,
-        "author": "Hiller von Gaertringen"
+        "end": 291,
+        "author": "v. Hiller."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Mekiston 2",
     "previous": "Mekistis",
     "next": "Mekiston 3",
-    "short_description": "Euboi. Berg(kette)",
+    "proof_read": 0,
+    "short_description": "euboiische Bergkette",
     "chapters": [
       {
         "start": 291,
-        "author": "Hiller von Gaertringen"
+        "end": 291,
+        "author": "v. Hiller."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Mekiston 3",
     "previous": "Mekiston 2",
     "next": "Mekyberna",
-    "short_description": "Nordeuboi. Berg",
+    "proof_read": 0,
+    "short_description": "nordeuboi. Berg",
     "chapters": [
       {
         "start": 291,
-        "author": "Hiller von Gaertringen"
+        "end": 291,
+        "author": "v. Hiller."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Mekyberna",
@@ -5019,6 +5133,7 @@
   },
   {
     "lemma": "Melkart",
+    "next": "Menandros 19",
     "short_description": "Stadtkönig und Gottheit von Tyros",
     "chapters": [
       {
@@ -5030,15 +5145,24 @@
   },
   {
     "lemma": "Menandros 19",
+    "previous": "Melkart",
+    "next": "Menandros 20",
+    "proof_read": 0,
+    "short_description": "M. von Priene und M. von Herakleia, Landwirtschaftsschriftsteller",
     "chapters": [
       {
         "start": 297,
+        "end": 297,
         "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Menandros 20",
+    "previous": "Menandros 19",
     "chapters": [
       {
         "start": 297,

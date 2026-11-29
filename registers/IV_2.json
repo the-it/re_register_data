@@ -2956,7 +2956,7 @@
     "previous": "Cottius 4",
     "next": "Cottius 6",
     "proof_read": 3,
-    "short_description": "Cottia Gattin d. Vestricius Spurinna",
+    "short_description": "Cottia, Gattin des Vestricius Spurinna",
     "chapters": [
       {
         "start": 1678,
@@ -35480,8 +35480,9 @@
       }
     ]
   },
-    {
+  {
     "lemma": "Curtius 30",
+    "next": "Dacia",
     "chapters": [
       {
         "start": 2872,
@@ -35490,7 +35491,22 @@
       }
     ]
   },
-    {
-    "lemma": "Dacia"
+  {
+    "lemma": "Dacia",
+    "previous": "Curtius 30",
+    "proof_read": 3,
+    "short_description": "röm. Provinz",
+    "wp_link": "w:de:Dakien",
+    "wd_link": "d:Q971609",
+    "chapters": [
+      {
+        "start": 2872,
+        "end": 2872,
+        "author": "Brandis."
+      }
+    ],
+    "history": {
+      "3": "261017"
+    }
   }
 ]

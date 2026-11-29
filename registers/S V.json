@@ -1361,7 +1361,7 @@
     "lemma": "Hippasini",
     "previous": "Himilkon 8",
     "next": "Hippokles 4",
-    "proof_read": 1,
+    "proof_read": 2,
     "short_description": "illyrisches Volk",
     "chapters": [
       {
@@ -1372,7 +1372,8 @@
     ],
     "history": {
       "0": "261117",
-      "1": "261119"
+      "1": "261119",
+      "2": "261128"
     }
   },
   {
@@ -3609,6 +3610,7 @@
     "lemma": "Mandane a",
     "previous": "Manais",
     "next": "Mandulis",
+    "sort_key": "Mandane 0",
     "proof_read": 2,
     "short_description": "Tochter des medischen Königs Astyages, Gattin des Kambyses I.",
     "wp_link": "w:de:Mandane",
@@ -7577,33 +7579,55 @@
     "lemma": "Seekrieg",
     "previous": "Secundinus 6a",
     "next": "Seewesen",
+    "proof_read": 0,
+    "short_description": "Begriff",
     "chapters": [
       {
         "start": 864,
-        "author": "Miltner, Franz"
+        "end": 905,
+        "author": "F. Miltner."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Seewesen",
     "previous": "Seekrieg",
     "next": "Seleukos 38",
+    "proof_read": 0,
+    "short_description": "Begriff",
     "chapters": [
       {
         "start": 906,
-        "author": "Miltner, Franz"
+        "end": 962,
+        "author": "F. Miltner."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Seleukos 38",
+    "previous": "Seewesen",
     "next": "Selloi",
+    "proof_read": 0,
+    "short_description": "babylonischer Astronom",
+    "wp_link": "w:de:Seleukos von Seleukeia",
+    "ws_link": "s:it:Autore:Seleuco di Seleucia",
+    "wd_link": "d:Q139798",
     "chapters": [
       {
         "start": 962,
+        "end": 963,
         "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Selloi",
@@ -7646,23 +7670,36 @@
   {
     "lemma": "Semestre",
     "previous": "Semacheion",
-    "chapters": [
-      {
-        "start": 963,
-        "author": "Zwicker."
-      }
-    ]
-  },
-  {
-    "lemma": "Sethos",
-    "next": "Sextius 33a",
-    "short_description": "Aegypt. Königsname der XIX. Dynastie",
+    "next": "Sethos",
+    "proof_read": 0,
+    "short_description": "Nymphe",
     "chapters": [
       {
         "start": 967,
-        "author": "Pieper"
+        "end": 967,
+        "author": "Zwicker."
       }
-    ]
+    ],
+    "history": {
+      "0": "261125"
+    }
+  },
+  {
+    "lemma": "Sethos",
+    "previous": "Semestre",
+    "next": "Sextius 33a",
+    "proof_read": 0,
+    "short_description": "ägyptischer Königsname der XIX. Dynastie",
+    "chapters": [
+      {
+        "start": 967,
+        "end": 971,
+        "author": "Pieper."
+      }
+    ],
+    "history": {
+      "0": "261125"
+    }
   },
   {
     "lemma": "Sextius 33a",
