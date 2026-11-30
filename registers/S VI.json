@@ -356,6 +356,7 @@
       }
     ],
     "history": {
+      "0": "150121",
       "3": "160107"
     }
   },
@@ -466,6 +467,7 @@
       }
     ],
     "history": {
+      "0": "150121",
       "3": "160109"
     }
   },
@@ -3575,7 +3577,7 @@
   {
     "lemma": "Kappadokia",
     "previous": "Καμμανία",
-    "next": "Kaprion",
+    "next": "Κάπριον",
     "proof_read": 0,
     "short_description": "kleinasiatische Landschaft. Sprache und älteste Geschichte",
     "wp_link": "w:de:Kappadokien",
@@ -3592,28 +3594,38 @@
     }
   },
   {
-    "lemma": "Kaprion",
+    "lemma": "Κάπριον",
     "previous": "Kappadokia",
     "next": "Karische Sprache",
-    "short_description": "Etrur. Kastell",
+    "sort_key": "Kaprion",
+    "proof_read": 0,
+    "short_description": "etrurisches Kastell",
     "chapters": [
       {
         "start": 140,
-        "author": "Geisau"
+        "end": 140,
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Karische Sprache",
-    "previous": "Kaprion",
+    "previous": "Κάπριον",
     "next": "Καρκῖνοι",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 140,
         "end": 146,
-        "author": "Brandenstein"
+        "author": "W. Brandenstein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Καρκῖνοι",
@@ -3654,7 +3666,7 @@
   {
     "lemma": "Καυκάσιον",
     "previous": "Katharsis",
-    "next": "Kauliakoio skopelos",
+    "next": "Καυλιακοῖο σκόπελος",
     "sort_key": "Kaukasion",
     "proof_read": 2,
     "short_description": "Kaukasion, arkad. Berg, myth. Sitz des Atlas",
@@ -3671,35 +3683,59 @@
     }
   },
   {
-    "lemma": "Kauliakoio skopelos",
+    "lemma": "Καυλιακοῖο σκόπελος",
     "previous": "Καυκάσιον",
-    "short_description": "Myth. Felsen an der Donau",
+    "next": "Kekryphaleia",
+    "sort_key": "Kauliakoio skopelos",
+    "proof_read": 0,
+    "short_description": "mythischer Felsen an der Donau",
+    "wd_link": "d:Q138391305",
     "chapters": [
       {
         "start": 161,
         "end": 163,
-        "author": "Fluss"
+        "author": "Max Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kekryphaleia",
+    "previous": "Καυλιακοῖο σκόπελος",
+    "next": "Kelaithra",
+    "proof_read": 0,
+    "short_description": "Insel im Saron. Golf",
+    "wp_link": "w:en:Kekryphaleia",
+    "wd_link": "d:Q11913352",
     "chapters": [
       {
         "start": 163,
+        "end": 163,
         "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kelaithra",
+    "previous": "Kekryphaleia",
     "next": "Kenchreis 2",
+    "proof_read": 0,
+    "short_description": "Boiot. Stadt",
     "chapters": [
       {
         "start": 163,
+        "end": 163,
         "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kenchreis 2",
@@ -3759,39 +3795,59 @@
   {
     "lemma": "Kerketion 1",
     "previous": "Kerdon 2",
+    "next": "Κέστρος 2",
+    "proof_read": 0,
+    "short_description": "thessalisch-epeirotisches Grenzgebirge",
     "chapters": [
       {
         "start": 163,
+        "end": 163,
         "author": "Friedrich Stählin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Kestros 2",
-    "next": "Kiborion",
-    "short_description": "Der hellenist. (Wurf-) Pfeil, Wurfspieß",
+    "lemma": "Κέστρος 2",
+    "previous": "Kerketion 1",
+    "next": "κιβώριον",
+    "sort_key": "Kestros 2",
+    "proof_read": 0,
+    "short_description": "hellenistischer (Wurf-) Pfeil, Wurfspieß",
     "chapters": [
       {
         "start": 164,
-        "author": "Lammert, Friedrich"
+        "end": 164,
+        "author": "F. Lammert."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Kiborion",
-    "previous": "Kestros 2",
+    "lemma": "κιβώριον",
+    "previous": "Κέστρος 2",
     "next": "Kinyras 2",
+    "sort_key": "Kiborion",
+    "proof_read": 0,
     "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 164,
-        "author": "Lorentz"
+        "end": 164,
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kinyras 2",
-    "previous": "Kiborion",
+    "previous": "κιβώριον",
     "next": "Kinyras 3",
     "proof_read": 3,
     "short_description": "Diener des Akastos, von Neoptolemos getötet",
@@ -3831,25 +3887,37 @@
     "lemma": "Kinyras 4",
     "previous": "Kinyras 3",
     "next": "Kladaos",
-    "short_description": "Herrscher von Byblos (III 1099 Nr. 1) im 1. Jh. v. Chr.",
+    "proof_read": 0,
+    "short_description": "Herrscher von Byblos 1. Jh. v. Chr.",
+    "wp_link": "w:pt:Cíniras (tirano de Biblos)",
+    "wd_link": "d:Q18243981",
     "chapters": [
       {
         "start": 164,
-        "author": "Geisau"
+        "end": 164,
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kladaos",
     "previous": "Kinyras 4",
     "next": "Κλατίοι",
+    "proof_read": 0,
     "short_description": "Nebenfluß des Alpheios",
     "chapters": [
       {
         "start": 164,
-        "author": "Geisau"
+        "end": 164,
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Κλατίοι",
@@ -3882,24 +3950,55 @@
     ]
   },
   {
+    "lemma": "Κληδόνων ἰερόν",
+    "previous": "Κλατίοι",
+    "next": "Kleimakai",
+    "sort_key": "Kledonon hieron",
+    "proof_read": 0,
+    "short_description": "Heiligtum bei Smyrna",
+    "chapters": [
+      {
+        "start": 164,
+        "end": 165,
+        "author": "W. Kroll."
+      }
+    ],
+    "history": {
+      "0": "261126"
+    }
+  },
+  {
     "lemma": "Kleimakai",
+    "previous": "Κληδόνων ἰερόν",
+    "next": "Kleinasiatische Ursprachen",
+    "proof_read": 0,
+    "short_description": "nord-euboischer Ort",
     "chapters": [
       {
         "start": 165,
+        "end": 165,
         "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kleinasiatische Ursprachen",
+    "previous": "Kleimakai",
     "next": "Kleisas",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 165,
         "end": 181,
-        "author": "Brandenstein"
+        "author": "W. Brandenstein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kleisas",
@@ -3922,23 +4021,36 @@
   {
     "lemma": "Knakadion",
     "previous": "Kleisas",
+    "next": "Knidos 5",
+    "proof_read": 0,
+    "short_description": "Lakonisches Gebirge",
     "chapters": [
       {
         "start": 182,
+        "end": 182,
         "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Knidos 5",
+    "previous": "Knakadion",
     "next": "Κοαῖοι",
-    "short_description": "Südillyr. Örtlichkeit",
+    "proof_read": 0,
+    "short_description": "südillyrische Örtlichkeit",
     "chapters": [
       {
         "start": 182,
-        "author": "Fluss"
+        "end": 182,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Κοαῖοι",
@@ -3962,17 +4074,22 @@
   {
     "lemma": "Kokelonaioi",
     "previous": "Κοαῖοι",
-    "next": "Kolymbethra",
-    "short_description": "Thrak. Dorf",
+    "next": "κολυμβήθρα",
+    "proof_read": 0,
+    "short_description": "thrakisches Dorf",
     "chapters": [
       {
         "start": 182,
-        "author": "Kazarow"
+        "end": 182,
+        "author": "Kazarow."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Kolymbethra",
+    "lemma": "κολυμβήθρα",
     "previous": "Kokelonaioi",
     "next": "Korinthos 1",
     "short_description": "Das Schwimmbassin",
@@ -3985,17 +4102,25 @@
   },
   {
     "lemma": "Korinthos 1",
-    "next": "Korio...",
+    "previous": "κολυμβήθρα",
+    "next": "Κοριο...",
+    "proof_read": 0,
+    "short_description": "peloponnesische Stadt",
+    "wp_link": "w:de:Korinth (antike Stadt)",
+    "wd_link": "d:Q1363688",
     "chapters": [
       {
         "start": 182,
         "end": 199,
         "author": "F. J. de Waele."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Korio...",
+    "lemma": "Κοριο...",
     "previous": "Korinthos 1",
     "next": "Kranae 2",
     "sort_key": "Korio...",
@@ -4015,8 +4140,8 @@
   },
   {
     "lemma": "Kranae 2",
-    "previous": "Korio...",
-    "next": "Kratanion",
+    "previous": "Κοριο...",
+    "next": "κρατάνιον",
     "proof_read": 2,
     "short_description": "Insel vor dem lakon. Gytheion",
     "no_creative_height": true,
@@ -4032,7 +4157,7 @@
     }
   },
   {
-    "lemma": "Kratanion",
+    "lemma": "κρατάνιον",
     "previous": "Kranae 2",
     "next": "Kreophagoi",
     "short_description": "Gefäßbezeichnung",
@@ -4045,16 +4170,20 @@
   },
   {
     "lemma": "Kreophagoi",
-    "previous": "Kratanion",
+    "previous": "κρατάνιον",
     "next": "Κρήσιον ὄρος",
-    "short_description": "Volk am Arab. Meerbusen",
+    "proof_read": 0,
+    "short_description": "Volk am Arabischen Meerbusen",
     "chapters": [
       {
         "start": 199,
         "end": 200,
-        "author": "Stephan"
+        "author": "Marg. Stephan."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Κρήσιον ὄρος",
@@ -4078,18 +4207,22 @@
   {
     "lemma": "Kreta",
     "previous": "Κρήσιον ὄρος",
-    "next": "Kritasiros",
-    "short_description": "[XXI.] Sprache",
+    "next": "Κριτάσιρος",
+    "proof_read": 0,
+    "short_description": "Sprache",
     "chapters": [
       {
         "start": 200,
         "end": 206,
-        "author": "Brandenstein"
+        "author": "W. Brandenstein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Kritasiros",
+    "lemma": "Κριτάσιρος",
     "previous": "Kreta",
     "next": "Kritobulos 2",
     "short_description": "Boischer König in Noricum um das J. 60 v. Chr.",
@@ -4103,18 +4236,23 @@
   },
   {
     "lemma": "Kritobulos 2",
-    "previous": "Kritasiros",
-    "next": "Krossos",
-    "short_description": "K. von Torone, übernahm von Artabazos I. im J. 479 v. Chr. Olynthos",
+    "previous": "Κριτάσιρος",
+    "next": "κρωσσός",
+    "proof_read": 0,
+    "short_description": "von Torone, übernahm von Artabazos I. 479 v. Chr. Olynthos",
     "chapters": [
       {
         "start": 207,
-        "author": "Stählin"
+        "end": 207,
+        "author": "F. Stählin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Krossos",
+    "lemma": "κρωσσός",
     "previous": "Kritobulos 2",
     "next": "Kruneion",
     "short_description": "Gefäßbezeichnung",
@@ -4127,7 +4265,7 @@
   },
   {
     "lemma": "Kruneion",
-    "previous": "Krossos",
+    "previous": "κρωσσός",
     "next": "Κυλ...",
     "short_description": "Gefäßbezeichnung",
     "chapters": [
@@ -4141,7 +4279,7 @@
   {
     "lemma": "Κυλ...",
     "previous": "Kruneion",
-    "next": "Kylichnis",
+    "next": "κυλιχνίς",
     "sort_key": "Kyl...",
     "proof_read": 2,
     "short_description": "Kyl..., Demos des euboi. Eretria",
@@ -4158,7 +4296,7 @@
     }
   },
   {
-    "lemma": "Kylichnis",
+    "lemma": "κυλιχνίς",
     "previous": "Κυλ...",
     "next": "Kylikes",
     "short_description": "Gefäßbezeichnung vgl. Kylix",
@@ -4171,18 +4309,23 @@
   },
   {
     "lemma": "Kylikes",
-    "previous": "Kylichnis",
-    "next": "Kymbion",
-    "short_description": "Grabstätte des Kadmos Nr. 4 und der Harmonia Nr. 1",
+    "previous": "κυλιχνίς",
+    "next": "κυμβίον",
+    "proof_read": 0,
+    "short_description": "Grabstätte des Kadmos und der Harmonia",
     "chapters": [
       {
         "start": 208,
-        "author": "Fluss"
+        "end": 208,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Kymbion",
+    "lemma": "κυμβίον",
     "previous": "Kylikes",
     "next": "Kynna",
     "short_description": "Gefäßbezeichnung",
@@ -4195,19 +4338,25 @@
   },
   {
     "lemma": "Kynna",
-    "previous": "Kymbion",
-    "next": "Kypellon",
-    "short_description": "Halbschwester Alexanders d.Gr.",
+    "previous": "κυμβίον",
+    "next": "κύπελλον",
+    "proof_read": 0,
+    "short_description": "Stiefschwester Alexanders d. Gr.",
+    "wp_link": "w:de:Kynane",
+    "wd_link": "d:Q235588",
     "chapters": [
       {
         "start": 209,
         "end": 211,
-        "author": "Fluss"
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Kypellon",
+    "lemma": "κύπελλον",
     "previous": "Kynna",
     "next": "Kypros 1",
     "short_description": "Gefäßbezeichnung",
@@ -4221,7 +4370,7 @@
   },
   {
     "lemma": "Kypros 1",
-    "previous": "Kypellon",
+    "previous": "κύπελλον",
     "next": "Kypsela 2",
     "proof_read": 0,
     "short_description": "Insel im östl. Mittelmeer. Kyprische Sprache",
@@ -4284,15 +4433,24 @@
   {
     "lemma": "Kytinion",
     "previous": "Κυρσιλίς",
+    "next": "Lagynos",
+    "sort_key": "Kytinion",
+    "proof_read": 0,
+    "short_description": "Stadt der dorischen Tripolis",
     "chapters": [
       {
         "start": 216,
+        "end": 216,
         "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Lagynos",
+    "previous": "Kytinion",
     "next": "Lalaikos",
     "short_description": "Gefäßbezeichnung",
     "chapters": [
@@ -5279,14 +5437,20 @@
     "lemma": "Methodiker",
     "previous": "Meteorologie",
     "next": "Methodios 2",
-    "short_description": "Griech. Ärzteschule vgl. Themison Nr. 7 Thessalos Nr. 6",
+    "proof_read": 0,
+    "short_description": "griechische Ärzteschule",
+    "wp_link": "w:de:Methodiker",
+    "wd_link": "d:Q2732349",
     "chapters": [
       {
         "start": 358,
         "end": 373,
-        "author": "Edelstein"
+        "author": "Edelstein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Methodios 2",
@@ -5339,13 +5503,18 @@
     "lemma": "Miete",
     "previous": "Michar und Michev",
     "next": "Miliarium 1",
+    "proof_read": 0,
+    "short_description": "Begriff",
     "chapters": [
       {
         "start": 375,
         "end": 395,
-        "author": "Herdlitczka"
+        "author": "Arn. Herdlitczka."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Miliarium 1",
@@ -5377,14 +5546,19 @@
     "lemma": "Μίν 2",
     "previous": "Miliarium 2",
     "next": "Minaioi",
-    "short_description": "Ägypt. Gott, von den Griechen dem Pan gleichgesetzt",
+    "sort_key": "Min 2",
+    "proof_read": 0,
+    "short_description": "Min, ägyptischer Gott, dem Pan gleich",
     "chapters": [
       {
         "start": 432,
         "end": 461,
-        "author": "Rusch"
+        "author": "A. Rusch."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Minaioi",
@@ -5536,35 +5710,53 @@
   {
     "lemma": "Monnica",
     "previous": "Μολποί",
+    "next": "Monobolon",
+    "proof_read": 0,
     "short_description": "Mutter des Aurelius Augustinus",
     "chapters": [
       {
         "start": 520,
         "end": 529,
-        "author": "Hartke"
+        "author": "W. Hartke."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Monobolon",
+    "previous": "Monnica",
+    "next": "Mons",
+    "proof_read": 0,
+    "short_description": "das Glücksspiel",
     "chapters": [
       {
         "start": 529,
         "end": 530,
-        "author": "Hartke"
+        "author": "W. Hartke."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Mons",
+    "previous": "Monobolon",
     "next": "Moo",
+    "proof_read": 0,
+    "short_description": "Stadt in Mauretania Sitifensis",
     "chapters": [
       {
         "start": 530,
         "end": 530,
-        "author": "Hartke"
+        "author": "Windberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Moo",
@@ -5630,14 +5822,18 @@
     "lemma": "Moses 13",
     "previous": "Moscheni",
     "next": "Mot",
-    "short_description": "M. Chorenaçi, armen. Historiker",
+    "proof_read": 0,
+    "short_description": "M. Chorenaçi, armenischer Historiker",
     "chapters": [
       {
         "start": 534,
         "end": 541,
-        "author": "Akinian"
+        "author": "P. N. Akinian."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Mot",
@@ -5753,14 +5949,18 @@
     "lemma": "Mutuum",
     "previous": "Mutterrecht",
     "next": "Mykenische Kultur",
-    "short_description": "Das Darlehen",
+    "proof_read": 0,
+    "short_description": "das Darlehen",
     "chapters": [
       {
         "start": 571,
         "end": 584,
-        "author": "Kreller"
+        "author": "H. Kreller."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Mykenische Kultur",
@@ -5882,14 +6082,22 @@
     "lemma": "Naevius 2",
     "previous": "Myrtuntion 2",
     "next": "Nanaros",
-    "short_description": "Cn. N., röm. Dichter im 3. Jh. v. Chr.",
+    "sort_key": "Naevius 2",
+    "proof_read": 0,
+    "short_description": "Cn. N., röm. Dichter 3. Jh. v. Chr.",
+    "wp_link": "w:de:Gnaeus Naevius",
+    "ws_link": "s:fr:Auteur:Naevius",
+    "wd_link": "d:Q212667",
     "chapters": [
       {
         "start": 622,
         "end": 640,
-        "author": "Fraenkel, Eduard"
+        "author": "Eduard Fraenkel."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Nanaros",
