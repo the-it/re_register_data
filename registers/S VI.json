@@ -3107,7 +3107,7 @@
     "lemma": "Herodianus 5",
     "previous": "Herodes 13a",
     "next": "Ἱερὸς γάμος",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Rhetor 2. Jh. n. Chr.?",
     "chapters": [
       {
@@ -3117,7 +3117,8 @@
       }
     ],
     "history": {
-      "0": "261125"
+      "0": "261125",
+      "1": "261130"
     }
   },
   {
@@ -3160,34 +3161,36 @@
     "lemma": "Hylli",
     "previous": "Hodometron, Hodometros",
     "next": "Hyllis 2",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "illyrisches Volk",
     "chapters": [
       {
         "start": 115,
         "end": 117,
-        "author": "Fluss."
+        "author": "Max Fluss."
       }
     ],
     "history": {
-      "0": "261125"
+      "0": "261125",
+      "1": "261130"
     }
   },
   {
     "lemma": "Hyllis 2",
     "previous": "Hylli",
     "next": "Hyrieus",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Kap an der dalmatischen Küste",
     "chapters": [
       {
         "start": 117,
         "end": 118,
-        "author": "Fluss."
+        "author": "Max Fluss."
       }
     ],
     "history": {
-      "0": "261125"
+      "0": "261125",
+      "1": "261130"
     }
   },
   {
@@ -3922,7 +3925,7 @@
   {
     "lemma": "Κλατίοι",
     "previous": "Kladaos",
-    "next": "Kledonon hieron",
+    "next": "Κληδόνων ἰερόν",
     "sort_key": "Klatioi",
     "proof_read": 2,
     "short_description": "Klatioi, Ethnikon eines thessal. Ortes",
@@ -3940,7 +3943,6 @@
   },
   {
     "lemma": "Kledonon hieron",
-    "previous": "Κλατίοι",
     "chapters": [
       {
         "start": 164,
@@ -4039,17 +4041,18 @@
     "lemma": "Knidos 5",
     "previous": "Knakadion",
     "next": "Κοαῖοι",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "südillyrische Örtlichkeit",
     "chapters": [
       {
         "start": 182,
         "end": 182,
-        "author": "Fluss."
+        "author": "Max Fluss."
       }
     ],
     "history": {
-      "0": "261126"
+      "0": "261126",
+      "1": "261130"
     }
   },
   {
@@ -4092,13 +4095,19 @@
     "lemma": "κολυμβήθρα",
     "previous": "Kokelonaioi",
     "next": "Korinthos 1",
-    "short_description": "Das Schwimmbassin",
+    "sort_key": "Kolymbethra",
+    "proof_read": 0,
+    "short_description": "Schwimmbassin",
     "chapters": [
       {
         "start": 182,
-        "author": "Lorentz"
+        "end": 182,
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Korinthos 1",
@@ -4124,7 +4133,7 @@
     "previous": "Korinthos 1",
     "next": "Kranae 2",
     "sort_key": "Korio...",
-    "proof_read": 2,
+    "proof_read": 3,
     "short_description": "aitolischer Gau",
     "no_creative_height": true,
     "chapters": [
@@ -4135,7 +4144,8 @@
       }
     ],
     "history": {
-      "2": "211211"
+      "2": "211211",
+      "3": "261130"
     }
   },
   {
@@ -4160,13 +4170,19 @@
     "lemma": "κρατάνιον",
     "previous": "Kranae 2",
     "next": "Kreophagoi",
+    "sort_key": "Kratanion",
+    "proof_read": 0,
     "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 199,
-        "author": "Geisau"
+        "end": 199,
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kreophagoi",
@@ -4225,26 +4241,14 @@
     "lemma": "Κριτάσιρος",
     "previous": "Kreta",
     "next": "Kritobulos 2",
-    "short_description": "Boischer König in Noricum um das J. 60 v. Chr.",
+    "sort_key": "Kritasiros",
+    "proof_read": 0,
+    "short_description": "boischer König in Noricum 60 v. Chr.",
     "chapters": [
       {
         "start": 206,
         "end": 207,
-        "author": "Fluss"
-      }
-    ]
-  },
-  {
-    "lemma": "Kritobulos 2",
-    "previous": "Κριτάσιρος",
-    "next": "κρωσσός",
-    "proof_read": 0,
-    "short_description": "von Torone, übernahm von Artabazos I. 479 v. Chr. Olynthos",
-    "chapters": [
-      {
-        "start": 207,
-        "end": 207,
-        "author": "F. Stählin."
+        "author": "Fluss."
       }
     ],
     "history": {
@@ -4252,33 +4256,67 @@
     }
   },
   {
+    "lemma": "Kritobulos 2",
+    "previous": "Κριτάσιρος",
+    "next": "κρωσσός",
+    "proof_read": 1,
+    "short_description": "von Torone, übernahm von Artabazos I. 479 v. Chr. Olynthos",
+    "chapters": [
+      {
+        "start": 207,
+        "end": 207,
+        "author": "Friedrich Stählin."
+      }
+    ],
+    "history": {
+      "0": "261126",
+      "1": "261130"
+    }
+  },
+  {
     "lemma": "κρωσσός",
     "previous": "Kritobulos 2",
-    "next": "Kruneion",
+    "next": "κρουνεῖον",
+    "sort_key": "Krossos",
+    "proof_read": 0,
     "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 207,
-        "author": "Lorentz"
+        "end": 207,
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Kruneion",
+    "lemma": "κρουνεῖον",
     "previous": "κρωσσός",
-    "next": "Κυλ...",
+    "next": "Κυβερνήσια",
+    "sort_key": "Kruneion",
+    "proof_read": 0,
     "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 207,
         "end": 208,
-        "author": "Lorentz"
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
+  },
+  {
+    "lemma": "Κυβερνήσια",
+    "previous": "κρουνεῖον",
+    "next": "Κυλ..."
   },
   {
     "lemma": "Κυλ...",
-    "previous": "Kruneion",
+    "previous": "Κυβερνήσια",
     "next": "κυλιχνίς",
     "sort_key": "Kyl...",
     "proof_read": 2,
@@ -4299,25 +4337,14 @@
     "lemma": "κυλιχνίς",
     "previous": "Κυλ...",
     "next": "Kylikes",
-    "short_description": "Gefäßbezeichnung vgl. Kylix",
-    "chapters": [
-      {
-        "start": 208,
-        "author": "Lorentz"
-      }
-    ]
-  },
-  {
-    "lemma": "Kylikes",
-    "previous": "κυλιχνίς",
-    "next": "κυμβίον",
+    "sort_key": "Kylichnis",
     "proof_read": 0,
-    "short_description": "Grabstätte des Kadmos und der Harmonia",
+    "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 208,
         "end": 208,
-        "author": "Fluss."
+        "author": "v. Lorentz."
       }
     ],
     "history": {
@@ -4325,22 +4352,46 @@
     }
   },
   {
+    "lemma": "Kylikes",
+    "previous": "κυλιχνίς",
+    "next": "κυμβίον",
+    "proof_read": 1,
+    "short_description": "Grabstätte des Kadmos und der Harmonia",
+    "chapters": [
+      {
+        "start": 208,
+        "end": 208,
+        "author": "Max Fluss."
+      }
+    ],
+    "history": {
+      "0": "261126",
+      "1": "261130"
+    }
+  },
+  {
     "lemma": "κυμβίον",
     "previous": "Kylikes",
     "next": "Kynna",
+    "sort_key": "Kymbion",
+    "proof_read": 0,
     "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 208,
-        "author": "Lorentz"
+        "end": 208,
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Kynna",
     "previous": "κυμβίον",
     "next": "κύπελλον",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Stiefschwester Alexanders d. Gr.",
     "wp_link": "w:de:Kynane",
     "wd_link": "d:Q235588",
@@ -4348,7 +4399,26 @@
       {
         "start": 209,
         "end": 211,
-        "author": "Fluss."
+        "author": "Max Fluss."
+      }
+    ],
+    "history": {
+      "0": "261126",
+      "1": "261130"
+    }
+  },
+  {
+    "lemma": "κύπελλον",
+    "previous": "Kynna",
+    "next": "Kypros 1",
+    "sort_key": "Kypellon",
+    "proof_read": 0,
+    "short_description": "Gefäßbezeichnung",
+    "chapters": [
+      {
+        "start": 211,
+        "end": 212,
+        "author": "v. Lorentz."
       }
     ],
     "history": {
@@ -4356,22 +4426,9 @@
     }
   },
   {
-    "lemma": "κύπελλον",
-    "previous": "Kynna",
-    "next": "Kypros 1",
-    "short_description": "Gefäßbezeichnung",
-    "chapters": [
-      {
-        "start": 211,
-        "end": 212,
-        "author": "Lorentz"
-      }
-    ]
-  },
-  {
     "lemma": "Kypros 1",
     "previous": "κύπελλον",
-    "next": "Kypsela 2",
+    "next": "Κύψελα 2",
     "proof_read": 0,
     "short_description": "Insel im östl. Mittelmeer. Kyprische Sprache",
     "wp_link": "w:de:Geschichte Zyperns",
@@ -4388,32 +4445,44 @@
     }
   },
   {
-    "lemma": "Kypsela 2",
+    "lemma": "Κύψελα 2",
     "previous": "Kypros 1",
-    "next": "Kypsele",
+    "next": "κυψέλη",
+    "sort_key": "Kypsela 2",
+    "proof_read": 0,
     "short_description": "Grenzfeste der Mantineer",
     "chapters": [
       {
         "start": 216,
-        "author": "Geisau"
+        "end": 216,
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Kypsele",
-    "previous": "Kypsela 2",
+    "lemma": "κυψέλη",
+    "previous": "Κύψελα 2",
     "next": "Κυρσιλίς",
+    "sort_key": "Kypsele",
+    "proof_read": 0,
     "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 216,
-        "author": "Lorentz"
+        "end": 216,
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Κυρσιλίς",
-    "previous": "Kypsele",
+    "previous": "κυψέλη",
     "next": "Kytinion",
     "sort_key": "Kyrsilis",
     "proof_read": 2,
@@ -4433,7 +4502,7 @@
   {
     "lemma": "Kytinion",
     "previous": "Κυρσιλίς",
-    "next": "Lagynos",
+    "next": "Λάγυνος",
     "sort_key": "Kytinion",
     "proof_read": 0,
     "short_description": "Stadt der dorischen Tripolis",
@@ -4449,100 +4518,149 @@
     }
   },
   {
-    "lemma": "Lagynos",
+    "lemma": "Λάγυνος",
     "previous": "Kytinion",
-    "next": "Lalaikos",
+    "next": "Λάλαικος",
+    "sort_key": "Lagynos",
+    "proof_read": 0,
     "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 216,
         "end": 217,
-        "author": "Lorentz"
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
-    "lemma": "Lalaikos",
-    "previous": "Lagynos",
+    "lemma": "Λάλαικος",
+    "previous": "Λάγυνος",
     "next": "Lamynthios",
+    "sort_key": "Lalaikos",
+    "proof_read": 0,
     "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 217,
         "end": 218,
-        "author": "Lorentz"
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261126"
+    }
   },
   {
     "lemma": "Lamynthios",
-    "previous": "Lalaikos",
-    "next": "Lebes 2",
-    "short_description": "L. von Milet, Dichter",
+    "previous": "Λάλαικος",
+    "next": "Laugaricio",
+    "proof_read": 1,
+    "short_description": "von Milet, Dichter",
+    "wd_link": "d:Q98050784",
     "chapters": [
       {
         "start": 218,
-        "author": "Kroll"
+        "end": 218,
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
+  },
+  {
+    "lemma": "Laugaricio",
+    "previous": "Lamynthios"
   },
   {
     "lemma": "Lebes 2",
     "previous": "Lamynthios",
+    "next": "Lekane",
+    "proof_read": 0,
     "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 218,
         "end": 221,
-        "author": "Lorentz"
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Lekane",
+    "previous": "Lebes 2",
+    "next": "Leon 25a",
+    "proof_read": 0,
+    "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 221,
-        "author": "Lorentz"
+        "end": 222,
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Leon 25a",
+    "previous": "Lekane",
     "next": "Leptines 7",
-    "short_description": "Mathematiker um 400 v. Chr., Schüler des Neokleides (S VII 566 Nr. 2)",
+    "proof_read": 0,
+    "short_description": "Mathematiker um 400 v. Chr., Schüler des Neokleides",
     "chapters": [
       {
         "start": 222,
-        "author": "Orinsky"
+        "end": 222,
+        "author": "Orinsky."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Leptines 7",
     "previous": "Leon 25a",
     "next": "Lerna 2",
-    "short_description": "Verfasser einer astronom. Schrift in der 1. H. des 2. Jh. v. Chr.",
+    "proof_read": 1,
+    "short_description": "Verfasser einer astronom. Schrift 2. Jh. v. Chr.",
     "chapters": [
       {
         "start": 222,
         "end": 223,
-        "author": "Honigmann"
+        "author": "Ernst Honigmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Lerna 2",
     "previous": "Leptines 7",
     "next": "Letoïos",
+    "proof_read": 0,
     "short_description": "Bewässerungsanlage in Korinthos",
     "chapters": [
       {
         "start": 223,
         "end": 225,
-        "author": "Waele"
+        "author": "F. J. de Waele."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Letoïos",
@@ -4783,14 +4901,19 @@
     "lemma": "LIR///",
     "previous": "Linguarum",
     "next": "Λιθίνος πύργος",
-    "short_description": "Kastell der dalmat. Daesitiates",
+    "proof_read": 1,
+    "short_description": "Kastell der dalmatischen Dacsitiates",
     "chapters": [
       {
         "start": 231,
         "end": 232,
-        "author": "Fluss"
+        "author": "Max Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Λιθίνος πύργος",
@@ -4814,59 +4937,90 @@
     "lemma": "Λοιβάσιον",
     "previous": "Λιθίνος πύργος",
     "next": "Λοκρικὰ ᾄσματα",
+    "proof_read": 0,
+    "short_description": "Loibasion, Gefäßbezeichnung, vgl. Trankopfer",
     "chapters": [
       {
         "start": 233,
         "end": 234,
-        "author": "Lorentz"
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Λοκρικὰ ᾄσματα",
     "previous": "Λοιβάσιον",
-    "next": "Lopas",
+    "next": "Λοπάς",
+    "sort_key": "Lokrika asmata",
+    "proof_read": 0,
+    "short_description": "Lokrika asmata, erotische Lieder",
     "chapters": [
       {
         "start": 234,
+        "end": 234,
         "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
-    "lemma": "Lopas",
+    "lemma": "Λοπάς",
     "previous": "Λοκρικὰ ᾄσματα",
     "next": "Lusomana",
+    "sort_key": "Lopas",
+    "proof_read": 0,
+    "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 234,
-        "author": "Lorentz"
+        "end": 234,
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Lusomana",
-    "previous": "Lopas",
+    "previous": "Λοπάς",
     "next": "Macedonica",
-    "short_description": "Station an der Straße Brigantio-Aquincum",
+    "proof_read": 1,
+    "short_description": "Station an der Straße Brigando - Aquincum",
     "chapters": [
       {
         "start": 234,
-        "author": "Fluss"
+        "end": 234,
+        "author": "Max Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Macedonica",
     "previous": "Lusomana",
     "next": "Maes",
-    "short_description": "Ort in Moesia inf.",
+    "proof_read": 1,
+    "short_description": "Ort in Moesia inferior",
     "chapters": [
       {
         "start": 235,
-        "author": "Fluss"
+        "end": 235,
+        "author": "Max Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Maes",
@@ -4889,94 +5043,147 @@
     "lemma": "Magaris vicus",
     "previous": "Maes",
     "next": "Maginensis",
-    "short_description": "Vicus des thrak. Serdica (II A 1669 Nr. 1)",
+    "proof_read": 1,
+    "short_description": "vicus des thrakischen Serdica",
     "chapters": [
       {
         "start": 236,
-        "author": "Fluss"
+        "end": 236,
+        "author": "Max Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Maginensis",
     "previous": "Magaris vicus",
     "next": "Magnes 4",
-    "short_description": "Ethnikon eines unbekannten nor. Ortes",
+    "proof_read": 1,
+    "short_description": "Ethnikon eines unbekannten norischen oder pannonischen Ortes",
     "chapters": [
       {
         "start": 236,
         "end": 237,
-        "author": "Fluss"
+        "author": "Max Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Magnes 4",
     "previous": "Maginensis",
-    "short_description": "Mathematiker = Theudios (VI A 244)(?)",
+    "next": "Mago 15",
+    "proof_read": 0,
+    "short_description": "Mathematiker",
     "chapters": [
       {
         "start": 237,
-        "author": "Orinsky"
+        "end": 237,
+        "author": "Orinsky."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Mago 15",
+    "previous": "Magnes 4",
+    "next": "Makron",
+    "proof_read": 0,
+    "short_description": "von Karthago, Landwirtschaftsschriftsteller",
+    "wp_link": "w:de:Mago (Schriftsteller)",
+    "ws_link": "s:it:Autore:Magone il Cartaginese",
+    "wd_link": "d:Q1236554",
     "chapters": [
       {
         "start": 237,
+        "end": 237,
         "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Makron",
+    "previous": "Mago 15",
     "next": "Mambres",
-    "short_description": "Maler des streng rotfig. Stiles vgl. Hieron Nr. 23",
+    "proof_read": 0,
+    "short_description": "Maler des streng rotfig. Stiles",
+    "wp_link": "w:de:Makron (Vasenmaler)",
+    "wd_link": "d:Q427706",
     "chapters": [
       {
         "start": 237,
-        "author": "Nachod"
+        "end": 237,
+        "author": "Nachod."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Mambres",
     "previous": "Makron",
     "next": "Mamertini 1",
-    "short_description": "M. oder Iambres (IX 681), aegypt. Magier",
+    "proof_read": 1,
+    "short_description": "M. oder Iambres, ägyptischer Magier",
     "chapters": [
       {
         "start": 238,
         "end": 240,
-        "author": "Andrée[-Hanslik]"
+        "author": "Judith Andrée."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Mamertini 1",
     "previous": "Mambres",
     "next": "Mamertini 2",
-    "short_description": "Söldner des syrakus. Tyrannen Agathokles (I 748 Nr. 15) in Messene (XV 1214 Nr.",
+    "proof_read": 0,
+    "short_description": "Söldner des syrakusischen Tyrannen Agathokles in Messene",
+    "wp_link": "w:de:Mamertiner",
+    "wd_link": "d:Q1164281",
     "chapters": [
       {
         "start": 240,
-        "author": "Kroll"
+        "end": 240,
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Mamertini 2",
     "previous": "Mamertini 1",
     "next": "Manichäismus",
-    "short_description": "Ethnikon des brutt. Mamertion (XIV 952) (und des sizil. Mamertium [XIV 952]?)",
+    "proof_read": 0,
+    "short_description": "Ethnikon des bruttischen Mamertion",
     "chapters": [
       {
         "start": 240,
-        "author": "Kroll"
+        "end": 240,
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Manichäismus",
@@ -5099,13 +5306,19 @@
     "lemma": "Matisonenses",
     "previous": "Μαθαλίς",
     "next": "Matoas",
-    "short_description": "Obergerm. Kultvereinigung",
+    "proof_read": 1,
+    "short_description": "obergermanische Kultvereinigung",
     "chapters": [
       {
         "start": 283,
-        "author": "Franke"
+        "end": 283,
+        "author": "Alfred Franke."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Matoas",
@@ -5128,26 +5341,37 @@
     "lemma": "Maxentius 1",
     "previous": "Matoas",
     "next": "Maximinus 21a",
-    "short_description": "Röm. Kaiser in den J. 306-312 n. Chr",
+    "proof_read": 0,
+    "short_description": "römischer Kaiser 306–312 n. Chr.",
+    "wp_link": "w:de:Maxentius",
+    "wd_link": "d:Q182070",
     "chapters": [
       {
         "start": 283,
+        "end": 283,
         "author": "Groag."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Maximinus 21a",
     "previous": "Maxentius 1",
     "next": "Maximus 128",
+    "proof_read": 0,
     "short_description": "Dichter",
     "chapters": [
       {
         "start": 283,
         "end": 289,
-        "author": "Lenz"
+        "author": "Lenz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Maximus 128",
@@ -5192,13 +5416,19 @@
     "lemma": "Meidylides 1",
     "previous": "Media provincia",
     "next": "Meidylides 2",
+    "proof_read": 1,
     "short_description": "Athener, Sohn des Euthymachos von Otryne",
     "chapters": [
       {
         "start": 291,
-        "author": "Fiehn"
+        "end": 291,
+        "author": "Fiehn."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Meidylides 2",
@@ -5221,7 +5451,7 @@
     "lemma": "Mekistis",
     "previous": "Meidylides 2",
     "next": "Mekiston 2",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Phyle von Eretria",
     "chapters": [
       {
@@ -5231,7 +5461,8 @@
       }
     ],
     "history": {
-      "0": "261127"
+      "0": "261127",
+      "1": "261130"
     }
   },
   {
@@ -5271,35 +5502,57 @@
   {
     "lemma": "Mekyberna",
     "previous": "Mekiston 3",
+    "next": "Meliton 4",
+    "proof_read": 0,
     "short_description": "Stadt auf der Chalkidike",
     "chapters": [
       {
         "start": 291,
         "end": 293,
-        "author": "Lenk"
+        "author": "Lenk."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Meliton 4",
+    "previous": "Mekyberna",
+    "next": "Melkart",
+    "proof_read": 0,
+    "short_description": "Bischof von Sardeis zwischen den J. 160 und 190 n. Chr.",
+    "wp_link": "w:de:Melito von Sardes",
+    "wd_link": "d:Q359945",
     "chapters": [
       {
         "start": 293,
+        "end": 293,
         "author": "H. G. Opitz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Melkart",
+    "previous": "Meliton 4",
     "next": "Menandros 19",
+    "proof_read": 0,
     "short_description": "Stadtkönig und Gottheit von Tyros",
+    "wp_link": "w:de:Melkart",
+    "wd_link": "d:Q843408",
     "chapters": [
       {
         "start": 293,
         "end": 297,
-        "author": "Preisendanz"
+        "author": "K. Preisendanz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Menandros 19",
@@ -5321,23 +5574,37 @@
   {
     "lemma": "Menandros 20",
     "previous": "Menandros 19",
+    "next": "Menandros 20a",
+    "proof_read": 0,
+    "short_description": "Arzt bei Plinius",
     "chapters": [
       {
         "start": 297,
+        "end": 297,
         "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Menandros 20a",
+    "previous": "Menandros 20",
     "next": "Menesthes 2",
-    "short_description": "M. von Pergamon, Arzt im 2. Jh. v. Chr. = M. Nr. 20 (XV 765. S VI 297)(?) = M.",
+    "proof_read": 1,
+    "short_description": "M. von Pergamon, Arzt im 2. Jh. v. Chr.",
     "chapters": [
       {
         "start": 297,
-        "author": "Kroll"
+        "end": 297,
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Menesthes 2",
@@ -5378,60 +5645,86 @@
   {
     "lemma": "Menysis",
     "previous": "Menestho 2",
+    "next": "Merusion",
+    "proof_read": 0,
+    "short_description": "die Anzeige im attischen Gerichtswesen",
     "chapters": [
       {
         "start": 298,
         "end": 304,
         "author": "Otto Schultheß."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127"
+    }
   },
   {
     "lemma": "Merusion",
+    "previous": "Menysis",
     "next": "Messapion 2",
-    "short_description": "Sizil. Ort",
+    "proof_read": 1,
+    "short_description": "sizilischer Ort",
     "chapters": [
       {
         "start": 304,
-        "author": "Kroll"
+        "end": 304,
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261127",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Messapion 2",
     "previous": "Merusion",
     "next": "Messapische Sprache",
-    "short_description": "Grenzgebirge zwischen den Paiones (XVIII 1.H. 2403) und den Maidoi (XIV 541)",
+    "proof_read": 0,
+    "short_description": "Grenzgebirge zwischen den Paiones und den Maidoi",
     "chapters": [
       {
         "start": 304,
-        "author": "Kazarow"
+        "end": 304,
+        "author": "Kazarow."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Messapische Sprache",
     "previous": "Messapion 2",
     "next": "Meteorologie",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 304,
         "end": 315,
-        "author": "Vetter, Emil"
+        "author": "E. Vetter."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Meteorologie",
     "previous": "Messapische Sprache",
     "next": "Methodiker",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 315,
         "end": 358,
-        "author": "Capelle"
+        "author": "W. Capelle."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Methodiker",
@@ -5478,26 +5771,35 @@
     "lemma": "Micha",
     "previous": "Methodios 2",
     "next": "Michar und Michev",
-    "short_description": "Mag. Name",
+    "proof_read": 0,
+    "short_description": "magischer Name",
     "chapters": [
       {
         "start": 374,
-        "author": "Preisendanz"
+        "end": 374,
+        "author": "K. Preisendanz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Michar und Michev",
     "previous": "Micha",
     "next": "Miete",
-    "short_description": "Zwei gnost. Kräfte",
+    "proof_read": 0,
+    "short_description": "zwei gnostische Kräfte",
     "chapters": [
       {
         "start": 374,
         "end": 375,
-        "author": "Preisendanz"
+        "author": "K. Preisendanz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Miete",
@@ -5520,27 +5822,36 @@
     "lemma": "Miliarium 1",
     "previous": "Miete",
     "next": "Miliarium 2",
-    "short_description": "Der Meilenstein",
+    "proof_read": 0,
+    "short_description": "der Meilenstein",
     "chapters": [
       {
         "start": 395,
         "end": 431,
-        "author": "Schneider, K[arl]"
+        "author": "K. Schneider."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Miliarium 2",
     "previous": "Miliarium 1",
     "next": "Μίν 2",
-    "short_description": "Badeofen in Form eines Meilensteines",
+    "proof_read": 1,
+    "short_description": "der Badeofen",
     "chapters": [
       {
         "start": 431,
         "end": 432,
-        "author": "Kroll"
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Μίν 2",
@@ -5563,96 +5874,138 @@
   {
     "lemma": "Minaioi",
     "previous": "Μίν 2",
-    "next": "Minister und ministerium",
-    "short_description": "Südarab. Volk",
+    "next": "Minister, ministerium",
+    "proof_read": 0,
+    "short_description": "südarabisches Volk",
     "chapters": [
       {
         "start": 461,
         "end": 488,
-        "author": "Grohmann"
+        "author": "Grohmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
-    "lemma": "Minister und ministerium",
+    "lemma": "Minister, ministerium",
     "previous": "Minaioi",
     "next": "Ministeriales",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 488,
         "end": 493,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Ministeriales",
-    "previous": "Minister und ministerium",
+    "previous": "Minister, ministerium",
     "next": "Minyeïos",
-    "short_description": "Kaiserl. Hofbedienstete vgl. Castrensis",
+    "proof_read": 0,
+    "short_description": "kaiserliche Hofbedienstete",
     "chapters": [
       {
         "start": 493,
         "end": 496,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Minyeïos",
     "previous": "Ministeriales",
     "next": "Misphragmuthosis",
-    "short_description": "Triphyl. Fluß bei Homer",
+    "sort_key": "Minyeios",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 496,
-        "author": "Meyer, Ernst"
+        "end": 496,
+        "author": "Ernst Meyer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Misphragmuthosis",
     "previous": "Minyeïos",
-    "short_description": "Name Thutmosis' III.(?)",
+    "next": "Mochos",
+    "proof_read": 0,
+    "short_description": "Name Thutmosis’ III. (?)",
     "chapters": [
       {
         "start": 496,
         "end": 497,
-        "author": "Kees"
+        "author": "Kees."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Mochos",
+    "previous": "Misphragmuthosis",
+    "next": "Möbel",
+    "proof_read": 0,
+    "short_description": "von Sidon, Mitverfasser einer phoinik. Geschichte in vorhellenistischer Zeit",
+    "wp_link": "w:en:Mochus",
+    "wd_link": "d:Q2666375",
     "chapters": [
       {
         "start": 497,
+        "end": 497,
         "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Möbel",
+    "previous": "Mochos",
     "next": "Moireas",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 497,
         "end": 508,
-        "author": "Reincke"
+        "author": "Reincke."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Moireas",
     "previous": "Möbel",
     "next": "Molaria",
-    "short_description": "Bruder und Vormund des Philosophen Arkesilaos (II 1164 Nr. 19 )",
+    "proof_read": 0,
+    "short_description": "Bruder und Vormund des Philosophen Arkesilaos",
     "chapters": [
       {
         "start": 508,
-        "author": "Fritz"
+        "end": 508,
+        "author": "K. v. Fritz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Molaria",
@@ -5779,26 +6132,43 @@
   {
     "lemma": "Mopti",
     "previous": "Moo",
+    "next": "Morgetes",
+    "proof_read": 0,
     "short_description": "Stadt in Mauretania Sitifensis",
     "chapters": [
       {
         "start": 530,
-        "author": "Windberg"
+        "end": 530,
+        "author": "Windberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Morgetes",
+    "previous": "Mopti",
+    "next": "Μόρια 2",
+    "proof_read": 0,
+    "short_description": "unteritalisches Volk",
+    "wp_link": "w:en:Morgetes",
+    "wd_link": "d:Q429732",
     "chapters": [
       {
         "start": 530,
         "end": 533,
         "author": "Maximilian Mayer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
-    "lemma": "Moria 2",
+    "lemma": "Μόρια 2",
+    "previous": "Morgetes",
+    "next": "Moscheni",
     "chapters": [
       {
         "start": 533,
@@ -5809,14 +6179,21 @@
   },
   {
     "lemma": "Moscheni",
+    "previous": "Μόρια 2",
     "next": "Moses 13",
+    "proof_read": 1,
     "short_description": "Volk an der Grenze Armeniens mit Adiabene",
     "chapters": [
       {
         "start": 534,
-        "author": "Sturm"
+        "end": 534,
+        "author": "J. Sturm."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Moses 13",
@@ -5839,13 +6216,18 @@
     "lemma": "Mot",
     "previous": "Moses 13",
     "next": "Motene",
-    "short_description": "Der Urstoff der phoinik. Weltschöpfungslehre",
+    "proof_read": 0,
+    "short_description": "der Urstoff der phoinikischen Weltschöpfungslehre",
     "chapters": [
       {
         "start": 541,
-        "author": "Preisendanz"
+        "end": 541,
+        "author": "K. Preisendanz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Motene",
@@ -5868,14 +6250,18 @@
     "lemma": "Moymis",
     "previous": "Motene",
     "next": "Muabis",
-    "short_description": "Begriff der babylon. Kosmogonie",
+    "proof_read": 0,
+    "short_description": "Begriff der babylonischen Kosmogonie",
     "chapters": [
       {
         "start": 541,
         "end": 542,
-        "author": "Preisendanz"
+        "author": "K. Preisendanz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Muabis",
@@ -5898,52 +6284,71 @@
     "lemma": "Multa",
     "previous": "Muabis",
     "next": "Murrenses",
-    "short_description": "Die Geldstrafe",
+    "proof_read": 0,
+    "short_description": "die Geldstrafe",
     "chapters": [
       {
         "start": 542,
         "end": 555,
-        "author": "Hellebrand"
+        "author": "Walter Hellebrand."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Murrenses",
     "previous": "Multa",
     "next": "Muta",
-    "short_description": "Bewohner des Lagerdorfes des röm. Kastells an der Stelle des württemberg.",
+    "proof_read": 1,
+    "short_description": "Bewohner des Lagerdorfes des römischen Kastells bei Benningen",
     "chapters": [
       {
         "start": 555,
         "end": 556,
-        "author": "Franke"
+        "author": "Alfred Franke."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Muta",
     "previous": "Murrenses",
     "next": "Mutterrecht",
+    "proof_read": 1,
     "short_description": "Bezeichnung der dea Tacita bei Ovid",
     "chapters": [
       {
         "start": 556,
         "end": 557,
-        "author": "Mielentz"
+        "author": "Mielentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Mutterrecht",
     "previous": "Muta",
     "next": "Mutuum",
+    "proof_read": 0,
+    "short_description": "Begriff",
     "chapters": [
       {
         "start": 557,
         "end": 571,
-        "author": "Kornemann"
+        "author": "Ernst Kornemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Mutuum",
@@ -6004,26 +6409,36 @@
     "lemma": "Mylai 5",
     "previous": "Mylai 4",
     "next": "Myrina 1",
-    "short_description": "Kilik. Ort",
+    "proof_read": 1,
+    "short_description": "kilikischer Ort",
     "chapters": [
       {
         "start": 615,
-        "author": "Ruge"
+        "end": 615,
+        "author": "W. Ruge."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128",
+      "1": "261130"
+    }
   },
   {
     "lemma": "Myrina 1",
     "previous": "Mylai 5",
     "next": "Μυρσ(ινουσα?)",
-    "short_description": "Aiol. Hafenstadt",
+    "proof_read": 0,
+    "short_description": "aiolische Hafenstadt",
     "chapters": [
       {
         "start": 615,
         "end": 621,
-        "author": "Ruge"
+        "author": "W. Ruge."
       }
-    ]
+    ],
+    "history": {
+      "0": "261128"
+    }
   },
   {
     "lemma": "Μυρσ(ινουσα?)",
@@ -6120,14 +6535,18 @@
     "lemma": "Naria",
     "previous": "Nanaros",
     "next": "Narke 1",
-    "short_description": "Kelt. Gottheit vgl. Nousantia",
+    "proof_read": 0,
+    "short_description": "keltische Gottheit",
     "chapters": [
       {
         "start": 641,
         "end": 642,
-        "author": "Heichelheim"
+        "author": "Fritz Heichelheim."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Narke 1",
@@ -6331,13 +6750,19 @@
     "lemma": "Σάνδανος",
     "previous": "Rusbeas",
     "next": "Σαννάκρα",
-    "short_description": "Chalkid.(?) Fluß",
+    "sort_key": "Sandanos",
+    "proof_read": 0,
+    "short_description": "Sandanos, chalkidischer? Fluß",
     "chapters": [
       {
         "start": 647,
-        "author": "Lenk"
+        "end": 647,
+        "author": "Lenk."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Σαννάκρα",
@@ -6362,26 +6787,37 @@
     "lemma": "Sapaioi",
     "previous": "Σαννάκρα",
     "next": "Sardelle",
-    "short_description": "Thrak. Volk = Saii Nr. 1",
+    "proof_read": 0,
+    "short_description": "thrakisches Volk",
+    "wp_link": "w:en:Sapaeans",
+    "wd_link": "d:Q3625075",
     "chapters": [
       {
         "start": 647,
         "end": 648,
-        "author": "Kazarow"
+        "author": "Kazarow."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Sardelle",
     "previous": "Sapaioi",
     "next": "Σατίναι",
+    "proof_read": 0,
+    "short_description": "Sardelle",
     "chapters": [
       {
         "start": 648,
         "end": 652,
-        "author": "Steier"
+        "author": "Steier."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Σατίναι",
@@ -6441,83 +6877,121 @@
     "lemma": "Schraube",
     "previous": "Scelerata",
     "next": "Scoldium",
-    "short_description": "Begriff",
+    "proof_read": 0,
+    "short_description": "Schraube",
     "chapters": [
       {
         "start": 654,
         "end": 659,
-        "author": "Drachmann"
+        "author": "A. G. Drachmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Scoldium",
     "previous": "Schraube",
     "next": "Sedo",
+    "proof_read": 0,
+    "short_description": "Ort im oberen Savetal?, s. Carniola, Carneola",
     "chapters": [
       {
         "start": 659,
-        "author": "Fluss"
+        "end": 659,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Sedo",
     "previous": "Scoldium",
     "next": "Segetica",
+    "proof_read": 0,
+    "short_description": "Ort im oberen Savetal (?)",
     "chapters": [
       {
         "start": 659,
-        "author": "Fluss"
+        "end": 659,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Segetica",
     "previous": "Sedo",
     "next": "Selepitani",
+    "proof_read": 0,
+    "short_description": "das Hochplateau von Serdica",
     "chapters": [
       {
         "start": 659,
-        "author": "Fluss"
+        "end": 659,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Selepitani",
     "previous": "Segetica",
     "next": "Seleukeia 4",
-    "short_description": "Illyr. Volk",
+    "proof_read": 0,
+    "short_description": "illyrisches Volk",
+    "wd_link": "d:Q47474569",
     "chapters": [
       {
         "start": 659,
-        "author": "Fluss"
+        "end": 659,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Seleukeia 4",
     "previous": "Selepitani",
     "next": "Seleukeia 15",
-    "short_description": "S. he epi tou Zeugmatos, Festung in Osrhoene am linken Euphratufer. = Zeugma",
+    "proof_read": 0,
+    "short_description": "Festung in Osrhoene",
     "chapters": [
       {
-        "start": 660,
-        "author": "Honigmann"
+        "start": 659,
+        "end": 660,
+        "author": "Honigmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Seleukeia 15",
     "previous": "Seleukeia 4",
     "next": "Seleukeia 16",
-    "short_description": "S. pros to Eulaio, der hellenist. Name von Susa (S VII 1251)",
+    "proof_read": 0,
+    "short_description": "der hellenistische Name von Susa",
     "chapters": [
       {
         "start": 660,
-        "author": "Honigmann"
+        "end": 660,
+        "author": "Honigmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Seleukeia 16",
@@ -6559,39 +7033,51 @@
     "lemma": "Senatus consultum",
     "previous": "Senatus",
     "next": "Senf",
+    "proof_read": 0,
     "short_description": "Senatsbeschluß zu speziellem Problem",
     "chapters": [
       {
         "start": 800,
         "end": 812,
-        "author": "O’Brien Moore"
+        "author": "O’ Brien Moore."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Senf",
     "previous": "Senatus consultum",
     "next": "Separi",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 812,
         "end": 817,
-        "author": "Steier"
+        "author": "Steier."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Separi",
     "previous": "Senf",
     "next": "Septimius 5a",
-    "short_description": "Bewohner einer dalmat. Insel südl. von Salona (I A 2003 Nr. 1)",
+    "proof_read": 0,
+    "short_description": "Bewohner einer dalmatischen Insel südlich von Salona",
     "chapters": [
       {
         "start": 817,
         "end": 818,
-        "author": "Fluss"
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Septimius 5a",
@@ -6614,50 +7100,72 @@
     "lemma": "Sergius 35a",
     "previous": "Septimius 5a",
     "next": "Servilius 21a",
-    "short_description": "L. S. Paullus, cos. I suff. etwa im J. 150, cos. IV ord. im J. 168 n. Chr.",
+    "proof_read": 0,
+    "short_description": "L. S. Paullus, cos. I suff. etwa 150, cos. IV ord. 168 n. Chr.",
     "chapters": [
       {
         "start": 818,
-        "author": "Westermayer"
+        "end": 818,
+        "author": "Westermayer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Servilius 21a",
     "previous": "Sergius 35a",
     "next": "Servilius 69",
-    "short_description": "M. S. (Nonianus?), cos. ord. im J. 3 n. Chr., Vater des Historikers M. S. Nr.",
+    "proof_read": 0,
+    "short_description": "M. S. (Nonianus?), cos. ord. 3 n. Chr., Vater des Historikers",
+    "wp_link": "w:de:Marcus Servilius",
+    "wd_link": "d:Q3813490",
     "chapters": [
       {
         "start": 818,
         "end": 819,
-        "author": "Westermayer"
+        "author": "Westermayer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Servilius 69",
     "previous": "Servilius 21a",
     "next": "Sesarethii",
-    "short_description": "M. S. Nonianus, Konsul im J. 35 n. Chr., Historiker, Sohn des M. S. Nr. 21a (S",
+    "proof_read": 0,
+    "short_description": "M. S. Nonianus, Konsul im J. 35 n. Chr., Historiker",
     "chapters": [
       {
         "start": 819,
-        "author": "Westermayer"
+        "end": 819,
+        "author": "Westermayer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Sesarethii",
     "previous": "Servilius 69",
     "next": "Sesarethus",
-    "short_description": "Illyr. Volk. vgl. Sesarethus",
+    "proof_read": 0,
+    "short_description": "illyrisches Volk",
+    "wd_link": "d:Q114441156",
     "chapters": [
       {
         "start": 820,
-        "author": "Fluss"
+        "end": 820,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Sesarethus",
@@ -6682,69 +7190,102 @@
     "lemma": "Seution",
     "previous": "Sesarethus",
     "next": "Sisyphos 1a",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 820,
+        "end": 820,
         "author": "Max Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Sisyphos 1a",
     "previous": "Seution",
     "next": "Sitos",
+    "proof_read": 0,
     "short_description": "S. von Pharsalos, Träger eines pseudoplaton. Dialogs, Vater oder Sohn des",
     "chapters": [
       {
         "start": 819,
-        "author": "Hiller von Gaertringen"
+        "end": 819,
+        "author": "v. Hiller."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Sitos",
     "previous": "Sisyphos 1a",
-    "short_description": "Das Getreide",
+    "next": "Skallion",
+    "proof_read": 0,
+    "short_description": "das Getreide",
     "chapters": [
       {
         "start": 819,
         "end": 892,
-        "author": "Heichelheim"
+        "author": "Fritz Heichelheim."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Skallion",
+    "previous": "Sitos",
+    "next": "Skaptopara",
+    "proof_read": 0,
+    "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 892,
+        "end": 892,
         "author": "F. v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Skaptopara",
+    "previous": "Skallion",
     "next": "Skiluros",
-    "short_description": "Thrak. Dorf",
+    "proof_read": 0,
+    "short_description": "thrakisches Dorf",
     "chapters": [
       {
         "start": 892,
-        "author": "Kazarow"
+        "end": 892,
+        "author": "Kazarow."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Skiluros",
     "previous": "Skaptopara",
     "next": "Sklaverei",
-    "short_description": "Skyth. Fürst im 2. Jh. v. Chr., Vater des Palakos",
+    "proof_read": 0,
+    "short_description": "skythischer Fürst im 2. Jh. v. Chr., Vater des Palakos",
     "chapters": [
       {
         "start": 892,
         "end": 894,
-        "author": "Diehl, Erich"
+        "author": "Erich Diehl."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Sklaverei",
@@ -6843,44 +7384,74 @@
     "lemma": "Stat(io) Maien(sis)",
     "previous": "Smikythos 4",
     "next": "Strategos 2a",
-    "short_description": "Stark befestigter Punkt an der raet.-ital. Grenze",
+    "proof_read": 0,
+    "short_description": "stark befestigter Punkt an der raetisch-italischen Grenze",
     "chapters": [
       {
         "start": 1069,
         "end": 1072,
-        "author": "Fluss"
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Strategos 2a",
     "previous": "Stat(io) Maien(sis)",
-    "next": "Syntheke",
-    "short_description": "Attisch und hellenistisch",
+    "next": "Strategos 2b",
+    "proof_read": 0,
+    "short_description": "Strategos, attisch",
     "chapters": [
       {
         "start": 1071,
-        "end": 1158,
-        "author": "Schwahn"
+        "end": 1081,
+        "author": "Schwahn."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
-    "lemma": "Syntheke",
+    "lemma": "Strategos 2b",
     "previous": "Strategos 2a",
+    "next": "Συνθήκη",
+    "proof_read": 0,
+    "short_description": "Strategos, hellenistisch",
+    "chapters": [
+      {
+        "start": 1081,
+        "end": 1158,
+        "author": "Schwahn."
+      }
+    ],
+    "history": {
+      "0": "261130"
+    }
+  },
+  {
+    "lemma": "Συνθήκη",
+    "previous": "Strategos 2b",
     "next": "Syria 3",
-    "short_description": "Die Bezeichnung für Verträge verschiedener Art. vgl. Symbolaion Nr. 1 Symbole,",
+    "sort_key": "Syntheke",
+    "proof_read": 0,
+    "short_description": "die Bezeichnung für Verträge verschiedener Art",
     "chapters": [
       {
         "start": 1158,
         "end": 1168,
-        "author": "Schulthess"
+        "author": "Schultheß."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Syria 3",
-    "previous": "Syntheke",
+    "previous": "Συνθήκη",
     "next": "Tastris",
     "proof_read": 0,
     "short_description": "Küstenland und Provinz im östlichen Mittelmeerraum",
@@ -6899,13 +7470,18 @@
     "lemma": "Tastris",
     "previous": "Syria 3",
     "next": "Tatiassos",
-    "short_description": "Halbinsel am promunturium Cimbrorum vgl. Chersonesos Nr. 27",
+    "proof_read": 0,
+    "short_description": "Halbinsel am promunturium Cimbrorum",
     "chapters": [
       {
         "start": 1170,
-        "author": "Franke"
+        "end": 1170,
+        "author": "Franke."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Tatiassos",
@@ -6946,14 +7522,18 @@
     "lemma": "Telamon 4",
     "previous": "Teitha",
     "next": "Telephanes 5",
-    "short_description": "Etrur. Hafen",
+    "proof_read": 0,
+    "short_description": "etrurischer Hafen",
     "chapters": [
       {
         "start": 1169,
         "end": 1171,
         "author": "Hans Philipp."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Telephanes 5",
@@ -6977,37 +7557,54 @@
     "lemma": "Tellen",
     "previous": "Telephanes 5",
     "next": "Tenestini",
-    "short_description": "T. von Megara(?), Flötenspieler und Verfasser von Spottgedichten in der 1. H.",
+    "proof_read": 0,
+    "short_description": "von Megara? Flötenspieler und Verfasser von Spottgedichten 4. Jh. v. Chr.",
+    "wp_link": "w:ca:Tel·lis",
+    "wd_link": "d:Q11951223",
     "chapters": [
       {
         "start": 1172,
-        "author": "Körte"
+        "end": 1172,
+        "author": "A. Körte."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Tenestini",
     "previous": "Tellen",
     "next": "Teos",
-    "short_description": "Illyr. Ethnikon",
+    "proof_read": 0,
+    "short_description": "Bewohner eines illyrischen Ortes",
     "chapters": [
       {
         "start": 1172,
-        "author": "Fluss"
+        "end": 1172,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Teos",
     "previous": "Tenestini",
     "next": "Terentius 84",
-    "short_description": "Stadt an der kleinasiat. W-Küste",
+    "proof_read": 0,
+    "short_description": "Stadt an der kleinasiatischen Westküste",
     "chapters": [
       {
         "start": 1172,
+        "end": 1172,
         "author": "W. Ruge."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Terentius 84",
@@ -7034,86 +7631,120 @@
     "lemma": "Tetraguron",
     "previous": "Terentius 84",
     "next": "Tetrisias",
-    "short_description": "Illyr. Siedlung in Dalmatien = Tragurium (VI A 2076 )",
+    "proof_read": 0,
+    "short_description": "illyrische Siedlung in Dalmatien = Tragurium",
     "chapters": [
       {
         "start": 1277,
-        "author": "Fluss"
+        "end": 1277,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Tetrisias",
     "previous": "Tetraguron",
     "next": "Teucorias pagus",
-    "short_description": "Kap an der Küste des Pontos Euxeinos in Moesia inf. (später Scythia) = Tiristis",
+    "proof_read": 0,
+    "short_description": "Kap an der Küste des Pontos Euxeinos in Moesia inferior (später Scythia)",
     "chapters": [
       {
         "start": 1277,
-        "author": "Fluss"
+        "end": 1277,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Teucorias pagus",
     "previous": "Tetrisias",
     "next": "Teuta 2",
-    "short_description": "Trever. Gau",
+    "proof_read": 0,
+    "short_description": "trever. Gau",
     "chapters": [
       {
         "start": 1277,
-        "author": "Rau"
+        "end": 1277,
+        "author": "Rau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Teuta 2",
     "previous": "Teucorias pagus",
     "next": "Teutae",
-    "short_description": "Früherer Name des etrur. Pisae vgl. Teutae",
+    "proof_read": 0,
+    "short_description": "früherer Name des etrurischen Pisae",
     "chapters": [
       {
         "start": 1277,
-        "author": "Fluss"
+        "end": 1277,
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Teutae",
     "previous": "Teuta 2",
     "next": "Thalaea?",
-    "short_description": "Die Einwohner von Teuta (S VI 1277 . = Teutoni oder Teutones (V A 1172)(?)",
+    "proof_read": 0,
+    "short_description": "die Einwohner von Teuta = Teutoni oder Teutones",
     "chapters": [
       {
         "start": 1277,
         "end": 1278,
-        "author": "Fluss"
+        "author": "Fluss."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Thalaea?",
     "previous": "Teutae",
     "next": "Thallumetus",
-    "short_description": "Angebliche Römerin, Gattin des Pinarius Nr. 1",
+    "proof_read": 0,
+    "short_description": "angebliche Römerin, Gattin des Pinarius",
     "chapters": [
       {
         "start": 1278,
-        "author": "Münzer"
+        "end": 1278,
+        "author": "F. Münzer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Thallumetus",
     "previous": "Thalaea?",
     "next": "Θαυματοποιοί",
-    "short_description": "Vertrauter und literar. gebildeter Sklave des T. Pomponius (S VIII 503 Nr. 102)",
+    "proof_read": 0,
+    "short_description": "Vertrauter und literarisch gebildeter Sklave des T. Pomponius Atticus",
     "chapters": [
       {
         "start": 1278,
-        "author": "Münzer"
+        "end": 1278,
+        "author": "F. Münzer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Θαυματοποιοί",
@@ -7137,14 +7768,18 @@
     "lemma": "Theiluthios",
     "previous": "Θαυματοποιοί",
     "next": "Themistios 9",
-    "short_description": "Griech. Monatsname",
+    "proof_read": 0,
+    "short_description": "griechischer Monatsname",
     "chapters": [
       {
         "start": 1282,
         "end": 1283,
-        "author": "Sontheimer"
+        "author": "Walther Sontheimer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261129"
+    }
   },
   {
     "lemma": "Themistios 9",

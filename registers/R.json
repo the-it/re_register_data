@@ -329,7 +329,7 @@
     "next": "Abano",
     "proof_read": 3,
     "short_description": "Pseudonym des Iamblichos",
-    "wp_link": "w:en:On the Mysteries of the Egyptians, Chaldeans, and Assyrians",
+    "wp_link": "w:en:Reply to Porphyry",
     "wd_link": "d:Q3359785",
     "no_creative_height": true,
     "chapters": [
@@ -3824,7 +3824,7 @@
       }
     ],
     "history": {
-      "3": "200216"
+      "3": "200108"
     }
   },
   {
@@ -10710,8 +10710,6 @@
     "sort_key": "Ainos 07a",
     "proof_read": 3,
     "short_description": "Ort in Mesopotamien, in Richtung Thapsakos und Euphrat",
-    "wp_link": "w:de:Mesopotamien",
-    "wd_link": "d:Q11767",
     "no_creative_height": true,
     "chapters": [
       {
@@ -12242,6 +12240,7 @@
     "next": "Akmetos",
     "proof_read": 3,
     "short_description": "Gesandter des Antigonos Monophthalmos nach Skepsis 311 v. Chr.",
+    "wd_link": "d:Q137711083",
     "no_creative_height": true,
     "chapters": [
       {
@@ -134286,7 +134285,7 @@
   {
     "lemma": "Kolides",
     "previous": "Kolia",
-    "next": "Kolymbethra",
+    "next": "κολυμβήθρα",
     "proof_read": 3,
     "short_description": "Geschlechtername in Kolophon",
     "no_creative_height": true,
@@ -134302,9 +134301,10 @@
     }
   },
   {
-    "lemma": "Kolymbethra",
+    "lemma": "κολυμβήθρα",
     "previous": "Kolides",
     "next": "Κωμαιεῖς",
+    "sort_key": "Kolymbethra",
     "proof_read": 3,
     "short_description": "Schwimmbassin",
     "no_creative_height": true,
@@ -134321,7 +134321,7 @@
   },
   {
     "lemma": "Κωμαιεῖς",
-    "previous": "Kolymbethra",
+    "previous": "κολυμβήθρα",
     "next": "Komaitho",
     "sort_key": "Komaieis",
     "proof_read": 3,
@@ -135406,6 +135406,7 @@
     "lemma": "κρατάνιον",
     "previous": "Kranae 2",
     "next": "Kratennas",
+    "sort_key": "Kratanion",
     "proof_read": 3,
     "short_description": "Gefäßbezeichnung",
     "no_creative_height": true,
@@ -135917,7 +135918,7 @@
   {
     "lemma": "Κρισαῖος Κόλπος 2",
     "previous": "Κρισαῖος Κόλπος 1",
-    "next": "Kritasiros",
+    "next": "Κριτάσιρος",
     "sort_key": "Krisaios Kolpos 2",
     "proof_read": 3,
     "short_description": "Bezeichnung für den Korinthischen Golf",
@@ -135934,9 +135935,10 @@
     }
   },
   {
-    "lemma": "Kritasiros",
+    "lemma": "Κριτάσιρος",
     "previous": "Κρισαῖος Κόλπος 2",
     "next": "Kritias 6",
+    "sort_key": "Kritasiros",
     "proof_read": 3,
     "short_description": "boischer König in Noricum 60 v. Chr.",
     "no_creative_height": true,
@@ -135953,7 +135955,7 @@
   },
   {
     "lemma": "Kritias 6",
-    "previous": "Kritasiros",
+    "previous": "Κριτάσιρος",
     "next": "Kritobulos 2",
     "proof_read": 3,
     "short_description": "Lieblingsname auf einer attischen Vase",
@@ -136192,7 +136194,7 @@
   {
     "lemma": "Kronion pelagos",
     "previous": "Kromna 2",
-    "next": "Krossos",
+    "next": "κρωσσός",
     "proof_read": 3,
     "short_description": "das nördliche Eismeer",
     "no_creative_height": true,
@@ -136208,9 +136210,10 @@
     }
   },
   {
-    "lemma": "Krossos",
+    "lemma": "κρωσσός",
     "previous": "Kronion pelagos",
-    "next": "Kruneion",
+    "next": "κρουνεῖον",
+    "sort_key": "Krossos",
     "proof_read": 3,
     "short_description": "Gefäßbezeichnung",
     "no_creative_height": true,
@@ -136226,9 +136229,10 @@
     }
   },
   {
-    "lemma": "Kruneion",
-    "previous": "Krossos",
+    "lemma": "κρουνεῖον",
+    "previous": "κρωσσός",
     "next": "Ktesiphon 5",
+    "sort_key": "Kruneion",
     "proof_read": 3,
     "short_description": "Gefäßbezeichnung",
     "no_creative_height": true,
@@ -136245,7 +136249,7 @@
   },
   {
     "lemma": "Ktesiphon 5",
-    "previous": "Kruneion",
+    "previous": "κρουνεῖον",
     "next": "Kümmel",
     "proof_read": 3,
     "short_description": "babylonische Stadt",
@@ -136624,6 +136628,7 @@
     "lemma": "κυλιχνίς",
     "previous": "Κυλ...",
     "next": "Kylikes",
+    "sort_key": "Kylichnis",
     "proof_read": 3,
     "short_description": "Gefäßbezeichnung",
     "no_creative_height": true,
@@ -136677,7 +136682,7 @@
   {
     "lemma": "Kyllene 3",
     "previous": "Kylix",
-    "next": "Kymbion",
+    "next": "κυμβίον",
     "proof_read": 3,
     "short_description": "Hafen an der NW-Küste von Elis",
     "no_creative_height": true,
@@ -136693,9 +136698,10 @@
     }
   },
   {
-    "lemma": "Kymbion",
+    "lemma": "κυμβίον",
     "previous": "Kyllene 3",
     "next": "Kynaitha 1",
+    "sort_key": "Kymbion",
     "proof_read": 3,
     "short_description": "Gefäßbezeichnung",
     "no_creative_height": true,
@@ -136712,7 +136718,7 @@
   },
   {
     "lemma": "Kynaitha 1",
-    "previous": "Kymbion",
+    "previous": "κυμβίον",
     "next": "Kynanthropie",
     "proof_read": 3,
     "short_description": "nordarkadische Stadt",
@@ -136845,7 +136851,7 @@
   {
     "lemma": "Kynuria 1",
     "previous": "Kynos Kephalai 2",
-    "next": "Kypellon",
+    "next": "κύπελλον",
     "proof_read": 3,
     "short_description": "östl. Vorland des Parnon-Gebirges",
     "no_creative_height": true,
@@ -136861,9 +136867,10 @@
     }
   },
   {
-    "lemma": "Kypellon",
+    "lemma": "κύπελλον",
     "previous": "Kynuria 1",
     "next": "Κυπρίδης",
+    "sort_key": "Kypellon",
     "proof_read": 3,
     "short_description": "Gefäßbezeichnung",
     "no_creative_height": true,
@@ -136880,7 +136887,7 @@
   },
   {
     "lemma": "Κυπρίδης",
-    "previous": "Kypellon",
+    "previous": "κύπελλον",
     "next": "Kypros 1",
     "sort_key": "Kyprides",
     "proof_read": 3,
@@ -136900,7 +136907,7 @@
   {
     "lemma": "Kypros 1",
     "previous": "Κυπρίδης",
-    "next": "Kypsela 2",
+    "next": "Κύψελα 2",
     "proof_read": 3,
     "short_description": "Insel im östl. Mittelmeer. Kyprische Sprache",
     "wp_link": "w:de:Geschichte Zyperns",
@@ -136918,9 +136925,10 @@
     }
   },
   {
-    "lemma": "Kypsela 2",
+    "lemma": "Κύψελα 2",
     "previous": "Kypros 1",
-    "next": "Kypsele",
+    "next": "κυψέλη",
+    "sort_key": "Kypsela 2",
     "proof_read": 3,
     "short_description": "Grenzfeste der Mantineer",
     "no_creative_height": true,
@@ -136936,9 +136944,10 @@
     }
   },
   {
-    "lemma": "Kypsele",
-    "previous": "Kypsela 2",
+    "lemma": "κυψέλη",
+    "previous": "Κύψελα 2",
     "next": "Κυρέσχατα",
+    "sort_key": "Kypsele",
     "proof_read": 3,
     "short_description": "Gefäßbezeichnung",
     "no_creative_height": true,
@@ -136955,7 +136964,7 @@
   },
   {
     "lemma": "Κυρέσχατα",
-    "previous": "Kypsele",
+    "previous": "κυψέλη",
     "next": "Kyrillos 8",
     "sort_key": "Kyreschata",
     "proof_read": 3,
@@ -137533,7 +137542,7 @@
   {
     "lemma": "Laetus 5a",
     "previous": "Laetus 1b",
-    "next": "Lagynos",
+    "next": "Λάγυνος",
     "proof_read": 3,
     "short_description": "Quintilius L., praef. urbi zwischen 395 und 408 n. Chr.",
     "no_creative_height": true,
@@ -137549,9 +137558,10 @@
     }
   },
   {
-    "lemma": "Lagynos",
+    "lemma": "Λάγυνος",
     "previous": "Laetus 5a",
     "next": "Laidas",
+    "sort_key": "Lagynos",
     "proof_read": 3,
     "short_description": "Gefäßbezeichnung",
     "no_creative_height": true,
@@ -137568,7 +137578,7 @@
   },
   {
     "lemma": "Laidas",
-    "previous": "Lagynos",
+    "previous": "Λάγυνος",
     "next": "Lairbenos",
     "proof_read": 3,
     "short_description": "Hoplomachos in Gytheion, Sohn des Damippidas von Sparta",
@@ -137753,7 +137763,7 @@
   {
     "lemma": "Lala 1a",
     "previous": "Λακώνικος κόλπος",
-    "next": "Lalaikos",
+    "next": "Λάλαικος",
     "proof_read": 3,
     "short_description": "nordarmenischer Ort",
     "no_creative_height": true,
@@ -137769,9 +137779,10 @@
     }
   },
   {
-    "lemma": "Lalaikos",
+    "lemma": "Λάλαικος",
     "previous": "Lala 1a",
     "next": "Lampadius 11",
+    "sort_key": "Lalaikos",
     "proof_read": 3,
     "short_description": "Gefäßbezeichnung",
     "no_creative_height": true,
@@ -137788,7 +137799,7 @@
   },
   {
     "lemma": "Lampadius 11",
-    "previous": "Lalaikos",
+    "previous": "Λάλαικος",
     "next": "Lampadius 12",
     "proof_read": 3,
     "short_description": "Konsul 530 n. Chr., Nachkomme des Postumius L.",
@@ -145690,7 +145701,6 @@
     "lemma": "Λοιβάσιον",
     "previous": "Lochagos 2",
     "next": "Λοκρικὰ ᾄσματα",
-    "sort_key": "Loibasion",
     "proof_read": 3,
     "short_description": "Loibasion, Gefäßbezeichnung, vgl. Trankopfer",
     "no_creative_height": true,
@@ -145819,7 +145829,7 @@
   {
     "lemma": "Longaticum",
     "previous": "Lollius 29a",
-    "next": "Lopas",
+    "next": "Λοπάς",
     "proof_read": 3,
     "short_description": "pannonische Station an der Straße Aquileia - Emona",
     "no_creative_height": true,
@@ -145835,9 +145845,10 @@
     }
   },
   {
-    "lemma": "Lopas",
+    "lemma": "Λοπάς",
     "previous": "Longaticum",
     "next": "Lorenius 2",
+    "sort_key": "Lopas",
     "proof_read": 3,
     "short_description": "Gefäßbezeichnung",
     "no_creative_height": true,
@@ -145854,7 +145865,7 @@
   },
   {
     "lemma": "Lorenius 2",
-    "previous": "Lopas",
+    "previous": "Λοπάς",
     "next": "Loryma 2",
     "proof_read": 3,
     "short_description": "L. L. Crispinus, cos. suff. 3. Jh. v. Chr.",
@@ -148241,6 +148252,8 @@
     "next": "Mamertini 2",
     "proof_read": 3,
     "short_description": "Söldner des syrakusischen Tyrannen Agathokles in Messene",
+    "wp_link": "w:de:Mamertiner",
+    "wd_link": "d:Q1164281",
     "no_creative_height": true,
     "chapters": [
       {
@@ -156279,7 +156292,7 @@
   {
     "lemma": "Minicius 28",
     "previous": "Minicius 20",
-    "next": "Minister und ministerium",
+    "next": "Minister, ministerium",
     "proof_read": 3,
     "short_description": "Minucius Timinianus Opimianus, Prokonsul der Provinz Africa 202 n. Chr.",
     "no_creative_height": true,
@@ -156295,7 +156308,7 @@
     }
   },
   {
-    "lemma": "Minister und ministerium",
+    "lemma": "Minister, ministerium",
     "previous": "Minicius 28",
     "next": "Ministeriales",
     "proof_read": 3,
@@ -156313,7 +156326,7 @@
   },
   {
     "lemma": "Ministeriales",
-    "previous": "Minister und ministerium",
+    "previous": "Minister, ministerium",
     "next": "Ministri",
     "proof_read": 3,
     "short_description": "kaiserliche Hofbedienstete",
@@ -157025,6 +157038,8 @@
     "next": "Μόρια 2",
     "proof_read": 3,
     "short_description": "unteritalisches Volk",
+    "wp_link": "w:en:Morgetes",
+    "wd_link": "d:Q429732",
     "no_creative_height": true,
     "chapters": [
       {
@@ -163595,7 +163610,7 @@
     "previous": "Ophiussa 8",
     "next": "Opimianus 2",
     "proof_read": 3,
-    "short_description": "(Minicius?) O., cos. suff. im J. 155 n. Chr.",
+    "short_description": "(Minicius?) O., cos. suff. 155 n. Chr.",
     "no_creative_height": true,
     "chapters": [
       {
@@ -186983,7 +186998,6 @@
     "lemma": "Seution",
     "previous": "Seuthopolis",
     "next": "Sexi",
-    "sort_key": "Sevtion",
     "proof_read": 3,
     "no_creative_height": true,
     "chapters": [
@@ -187893,6 +187907,7 @@
     "next": "Sitos",
     "redirect": "Daochos",
     "proof_read": 3,
+    "short_description": "S. von Pharsalos, Träger eines pseudoplaton. Dialogs, Vater oder Sohn des",
     "chapters": [
       {
         "start": 207,
@@ -189563,7 +189578,6 @@
     "lemma": "Stat(io) Maien(sis)",
     "previous": "Statilius 40a",
     "next": "Statius 4a",
-    "sort_key": "Statio Maiensis",
     "proof_read": 3,
     "short_description": "stark befestigter Punkt an der raetisch-italischen Grenze",
     "no_creative_height": true,
@@ -190494,7 +190508,7 @@
   {
     "lemma": "Synoikesion",
     "previous": "Symmachos 30a",
-    "next": "Syntheke",
+    "next": "Συνθήκη",
     "proof_read": 3,
     "short_description": "das im griechischen Ehekontrakt geregelte Zusammenwohnen",
     "no_creative_height": true,
@@ -190510,9 +190524,10 @@
     }
   },
   {
-    "lemma": "Syntheke",
+    "lemma": "Συνθήκη",
     "previous": "Synoikesion",
     "next": "Syntrophilus",
+    "sort_key": "Syntheke",
     "proof_read": 3,
     "short_description": "die Bezeichnung für Verträge verschiedener Art",
     "no_creative_height": true,
@@ -190529,7 +190544,7 @@
   },
   {
     "lemma": "Syntrophilus",
-    "previous": "Syntheke",
+    "previous": "Συνθήκη",
     "next": "Sypalettos",
     "proof_read": 3,
     "short_description": "S. aus Corduba, kaiserzeitlicher musicarius des L. Sempronius",
