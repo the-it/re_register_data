@@ -639,6 +639,7 @@
       }
     ],
     "history": {
+      "0": "150121",
       "3": "160111"
     }
   },
@@ -809,6 +810,7 @@
       }
     ],
     "history": {
+      "0": "150121",
       "3": "160111"
     }
   },
@@ -958,6 +960,7 @@
       }
     ],
     "history": {
+      "0": "150122",
       "2": "160112",
       "3": "170214"
     }
@@ -5153,7 +5156,7 @@
     "lemma": "Mamertini 1",
     "previous": "Mambres",
     "next": "Mamertini 2",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Söldner des syrakusischen Tyrannen Agathokles in Messene",
     "wp_link": "w:de:Mamertiner",
     "wd_link": "d:Q1164281",
@@ -5165,14 +5168,15 @@
       }
     ],
     "history": {
-      "0": "261127"
+      "0": "261127",
+      "1": "261201"
     }
   },
   {
     "lemma": "Mamertini 2",
     "previous": "Mamertini 1",
     "next": "Manichäismus",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Ethnikon des bruttischen Mamertion",
     "chapters": [
       {
@@ -5182,7 +5186,8 @@
       }
     ],
     "history": {
-      "0": "261127"
+      "0": "261127",
+      "1": "261201"
     }
   },
   {
@@ -5469,7 +5474,7 @@
     "lemma": "Mekiston 2",
     "previous": "Mekistis",
     "next": "Mekiston 3",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "euboiische Bergkette",
     "chapters": [
       {
@@ -5479,14 +5484,15 @@
       }
     ],
     "history": {
-      "0": "261127"
+      "0": "261127",
+      "1": "261201"
     }
   },
   {
     "lemma": "Mekiston 3",
     "previous": "Mekiston 2",
     "next": "Mekyberna",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "nordeuboi. Berg",
     "chapters": [
       {
@@ -5496,7 +5502,8 @@
       }
     ],
     "history": {
-      "0": "261127"
+      "0": "261127",
+      "1": "261201"
     }
   },
   {
@@ -7784,70 +7791,94 @@
   {
     "lemma": "Themistios 9",
     "previous": "Theiluthios",
-    "next": "Thiannea",
-    "short_description": "Thessal.-perrhaib. Monatsname",
+    "next": "Θεννεφίς",
+    "proof_read": 0,
+    "short_description": "thessalisch-perrhaib. Monatsname",
     "chapters": [
       {
         "start": 1283,
         "end": 1284,
-        "author": "Sontheimer"
+        "author": "Walther Sontheimer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Thiannea",
-    "previous": "Themistios 9",
-    "next": "Thennephis",
-    "short_description": "Ländl. Bezirk am kimmer. Bosporus",
+    "proof_read": 0,
+    "short_description": "ländlicher Bezirk am kimmerischen Bosporus",
     "chapters": [
       {
         "start": 1283,
         "end": 1284,
-        "author": "Diehl, Erich"
+        "author": "Erich Diehl."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
-    "lemma": "Thennephis",
-    "previous": "Thiannea",
+    "lemma": "Themistios 4",
+    "next": "Θεννεφίς"
+  },
+  {
+    "lemma": "Θεννεφίς",
+    "previous": "Themistios 4",
     "next": "Theodoros 42a",
-    "short_description": "Nordafrikan. Ort",
+    "sort_key": "Thennephis",
+    "proof_read": 0,
+    "short_description": "nordafrikanischer Ort",
     "chapters": [
       {
         "start": 1284,
-        "author": "Treidler"
+        "end": 1284,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Theodoros 42a",
-    "previous": "Thennephis",
-    "next": "Thiannica",
-    "short_description": "T. von Syrakus, takt. Schriftsteller",
+    "previous": "Θεννεφίς",
+    "next": "Thiannea",
+    "proof_read": 0,
+    "short_description": "T. von Syrakus, taktischer Schriftsteller",
     "chapters": [
       {
         "start": 1284,
-        "author": "Lammert, Friedrich"
+        "end": 1284,
+        "author": "F. Lammert."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Thiannica",
-    "previous": "Theodoros 42a",
-    "next": "Thisamatai",
-    "short_description": "Küstenstrich der röm. Provinz Pontus",
+    "next": "Θισαμάται",
+    "proof_read": 0,
+    "short_description": "Küstenstrich der römischen Provinz Pontus",
     "chapters": [
       {
         "start": 1284,
         "end": 1285,
-        "author": "Diehl, Erich"
+        "author": "Erich Diehl."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
-    "lemma": "Thisamatai",
+    "lemma": "Θισαμάται",
     "previous": "Thiannica",
-    "next": "Thubuna",
+    "next": "Θούβουνα",
     "short_description": "Volk zwischen Hypanis (IX 222 Nr. 2) und Borysthenes (III 736 Nr. 1) in Skythien",
     "chapters": [
       {
@@ -7857,121 +7888,188 @@
     ]
   },
   {
-    "lemma": "Thubuna",
-    "previous": "Thisamatai",
-    "next": "Thudaka",
+    "lemma": "Θούβουνα",
+    "previous": "Θισαμάται",
+    "next": "Θουδάκα",
+    "sort_key": "Thubuna",
+    "proof_read": 0,
     "short_description": "Siedlung in Mauretania Caes.",
     "chapters": [
       {
         "start": 1285,
-        "author": "Treidler"
+        "end": 1285,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
-    "lemma": "Thudaka",
-    "previous": "Thubuna",
-    "next": "Thuilath",
+    "lemma": "Θουδάκα",
+    "previous": "Θούβουνα",
+    "next": "Θουιλάθ",
+    "sort_key": "Thudaka",
+    "proof_read": 0,
     "short_description": "Ort in Mauretania Caes.",
     "chapters": [
       {
         "start": 1285,
-        "author": "Treidler"
+        "end": 1286,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
-    "lemma": "Thuilath",
-    "previous": "Thudaka",
-    "next": "Thumelitha",
+    "lemma": "Θουιλάθ",
+    "previous": "Θουδάκα",
+    "next": "Θουμέλιθα",
+    "sort_key": "Thuilath",
+    "proof_read": 0,
     "short_description": "Küstenort in Libya int.",
     "chapters": [
       {
         "start": 1286,
-        "author": "Treidler"
+        "end": 1286,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
-    "lemma": "Thumelitha",
-    "previous": "Thuilath",
+    "lemma": "Θουμέλιθα",
+    "previous": "Θουιλάθ",
     "next": "Thunigabensis (pagus)",
+    "sort_key": "Thumelitha",
+    "proof_read": 0,
     "short_description": "Siedlung in Libya int.",
     "chapters": [
       {
         "start": 1286,
-        "author": "Treidler"
+        "end": 1286,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Thunigabensis (pagus)",
-    "previous": "Thumelitha",
-    "next": "Thunuba",
-    "short_description": "Inschriftl. bezeugte nordafrikan. Siedlung",
+    "previous": "Θουμέλιθα",
+    "next": "Θούνουβα",
+    "sort_key": "Thunigabensis (pagus",
+    "proof_read": 0,
+    "short_description": "inschriftlich bezeugte nordafrikanische Siedlung",
     "chapters": [
       {
         "start": 1286,
-        "author": "Treidler"
+        "end": 1286,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
-    "lemma": "Thunuba",
+    "lemma": "Θούνουβα",
     "previous": "Thunigabensis (pagus)",
-    "next": "Thunudromon kolonia",
-    "short_description": "Nordafrikan. Siedlung",
+    "next": "Θουνούδρομον κολωνία",
+    "sort_key": "Thunuba",
+    "proof_read": 0,
+    "short_description": "nordafrikanische Siedlung",
     "chapters": [
       {
         "start": 1286,
-        "author": "Treidler"
+        "end": 1286,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
-    "lemma": "Thunudromon kolonia",
-    "previous": "Thunuba",
-    "short_description": "Nordafrikan. Siedlung",
+    "lemma": "Θουνούδρομον κολωνία",
+    "previous": "Θούνουβα",
+    "next": "Digitus",
+    "sort_key": "Thunudromon kolonia",
+    "proof_read": 0,
+    "short_description": "nordafrikanische Siedlung",
     "chapters": [
       {
         "start": 1286,
-        "author": "Treidler"
+        "end": 1286,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Digitus",
+    "previous": "Θουνούδρομον κολωνία",
+    "next": "Dioptra",
+    "proof_read": 0,
+    "short_description": "röm. Längenmaß, ein Viertel Handbreite = 18,5 mm",
     "chapters": [
       {
         "start": 1287,
+        "end": 1287,
         "author": "A. G. Drachmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Dioptra",
+    "previous": "Digitus",
+    "next": "ἡμίτομος",
+    "proof_read": 0,
+    "short_description": "Meßgerät, das Sehrohr zum Visieren",
+    "wp_link": "w:de:Diopter",
+    "wd_link": "d:Q1227050",
     "chapters": [
       {
         "start": 1287,
         "end": 1290,
         "author": "A. G. Drachmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
-    "lemma": "Hemitomos",
+    "lemma": "ἡμίτομος",
+    "previous": "Dioptra",
     "next": "Hippokrates 16",
-    "short_description": "Att. Gefäßbezeichnung",
+    "sort_key": "Hemitomos",
+    "proof_read": 0,
+    "short_description": "attische Gefäßbezeichnung",
     "chapters": [
       {
         "start": 1290,
-        "author": "Lorentz"
+        "end": 1290,
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Hippokrates 16",
-    "previous": "Hemitomos",
+    "previous": "ἡμίτομος",
     "next": "Holkeion (Holkaion, Holkion)",
     "proof_read": 0,
     "short_description": "H. von Kos, der Arzt um 460 v. Chr.",
@@ -8004,7 +8102,6 @@
   {
     "lemma": "Hyrche",
     "previous": "Holkeion (Holkaion, Holkion)",
-    "next": "Ichthya",
     "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
@@ -8014,29 +8111,75 @@
     ]
   },
   {
-    "lemma": "Ichthya",
-    "previous": "Hyrche",
-    "next": "Inutrion",
-    "short_description": "Gefäßbezeichnung(?)",
+    "lemma": "ὅλκειον",
+    "previous": "Hippokrates 16",
+    "next": "ὕρχη",
+    "sort_key": "Holkeion (Holkaion, Holkion",
+    "proof_read": 0,
+    "short_description": "Gefäßbezeichnung",
     "chapters": [
       {
         "start": 1345,
-        "author": "Lorentz"
+        "end": 1345,
+        "author": "v. Lorentz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
+  },
+  {
+    "lemma": "ὕρχη",
+    "previous": "ὅλκειον",
+    "next": "ἰχθύα",
+    "sort_key": "Hyrche",
+    "proof_read": 0,
+    "short_description": "Gefäßbezeichnung",
+    "chapters": [
+      {
+        "start": 1345,
+        "end": 1345,
+        "author": "v. Lorentz."
+      }
+    ],
+    "history": {
+      "0": "261130"
+    }
+  },
+  {
+    "lemma": "ἰχθύα",
+    "previous": "ὕρχη",
+    "next": "Inutrion",
+    "sort_key": "Ichthya",
+    "proof_read": 0,
+    "short_description": "Gefäßbezeichnung (?)",
+    "chapters": [
+      {
+        "start": 1345,
+        "end": 1345,
+        "author": "v. Lorentz."
+      }
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Inutrion",
-    "previous": "Ichthya",
+    "previous": "ἰχθύα",
     "next": "Iulius 552a",
-    "short_description": "Raet. Ort",
+    "proof_read": 0,
+    "short_description": "rätischer Ort",
     "chapters": [
       {
         "start": 1345,
         "end": 1346,
-        "author": "Kubitschek"
+        "author": "Wilhelm Kubitschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Iulius 552a",
@@ -8060,6 +8203,7 @@
   {
     "lemma": "Korinthos 1",
     "previous": "Iulius 552a",
+    "next": "Kriegsrecht",
     "chapters": [
       {
         "start": 1350,
@@ -8070,27 +8214,36 @@
   },
   {
     "lemma": "Kriegsrecht",
+    "previous": "Korinthos 1",
     "next": "Maia 7",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 1351,
         "end": 1362,
-        "author": "Lammert, Friedrich"
+        "author": "F. Lammert."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Maia 7",
     "previous": "Kriegsrecht",
     "next": "Manichäismus",
-    "short_description": "Statio Maiensis, raet. Zollstation an der via Claudia Augusta",
+    "proof_read": 0,
+    "short_description": "Statio Maiensis, raetische Zollstation an der via Claudia Augusta",
     "chapters": [
       {
         "start": 1362,
         "end": 1363,
-        "author": "Kubitschek"
+        "author": "Wilhelm Kubitschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Manichäismus",
@@ -8129,27 +8282,35 @@
     "lemma": "Neapolis 18",
     "previous": "Marius 14",
     "next": "Regina castra",
-    "short_description": "Residenz des skyth. Königs Skiluros (III A 526. S VI 892)",
+    "proof_read": 0,
+    "short_description": "Residenz des skythischen Königs Skiluros",
     "chapters": [
       {
         "start": 1425,
         "end": 1427,
         "author": "Erich Diehl."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Regina castra",
     "previous": "Neapolis 18",
     "next": "Sarapion 4",
-    "short_description": "Raet. Donaukastell. = Castra (III 1771 N r.44) Regina.",
+    "proof_read": 0,
+    "short_description": "raetisches Donaukastell = Castra Regina",
     "chapters": [
       {
         "start": 1427,
         "end": 1434,
-        "author": "Franke"
+        "author": "Franke."
       }
-    ]
+    ],
+    "history": {
+      "0": "261130"
+    }
   },
   {
     "lemma": "Sarapion 4",
