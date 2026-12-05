@@ -4434,7 +4434,7 @@
     "previous": "Kadoi",
     "next": "Kados(s)ia",
     "sort_key": "Kados",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Kados, Gefäßbezeichnung",
     "chapters": [
       {
@@ -4444,7 +4444,8 @@
       }
     ],
     "history": {
-      "0": "260812"
+      "0": "260812",
+      "1": "261204"
     }
   },
   {
@@ -17418,11 +17419,9 @@
   {
     "lemma": "Kanobus 2",
     "previous": "Kanobus 1",
-    "next": "Kanogiza",
+    "next": "Kanobus 2A",
     "proof_read": 0,
-    "short_description": "Steuermann des Menelaos",
-    "wp_link": "w:de:Kanopus (ägyptische Mythologie)",
-    "wd_link": "d:Q1723887",
+    "short_description": "zum Namen",
     "chapters": [
       {
         "start": 1870,
@@ -17435,8 +17434,94 @@
     }
   },
   {
-    "lemma": "Kanogiza",
+    "lemma": "Kanobus 2A",
     "previous": "Kanobus 2",
+    "next": "Kanobus 2B",
+    "proof_read": 0,
+    "short_description": "Steuermann des Menelaos",
+    "wp_link": "w:de:Kanopus (ägyptische Mythologie)",
+    "chapters": [
+      {
+        "start": 1870,
+        "end": 1870,
+        "author": "Roeder."
+      }
+    ],
+    "history": {
+      "0": "261204"
+    }
+  },
+  {
+    "lemma": "Kanobus 2B",
+    "previous": "Kanobus 2A",
+    "next": "Kanobus 2C",
+    "proof_read": 0,
+    "short_description": "Der Krug ‚Kanope‘",
+    "chapters": [
+      {
+        "start": 1870,
+        "end": 1871,
+        "author": "Roeder."
+      }
+    ],
+    "history": {
+      "0": "261204"
+    }
+  },
+  {
+    "lemma": "Kanobus 2C",
+    "previous": "Kanobus 2B",
+    "next": "Kanobus 2D",
+    "proof_read": 0,
+    "short_description": "Kultus von Kanopos",
+    "chapters": [
+      {
+        "start": 1871,
+        "end": 1872,
+        "author": "Roeder."
+      }
+    ],
+    "history": {
+      "0": "261204"
+    }
+  },
+  {
+    "lemma": "Kanobus 2D",
+    "previous": "Kanobus 2C",
+    "next": "Kanobus 2E",
+    "proof_read": 0,
+    "short_description": "Der Gott Kanobus",
+    "chapters": [
+      {
+        "start": 1872,
+        "end": 1873,
+        "author": "Roeder."
+      }
+    ],
+    "history": {
+      "0": "261204"
+    }
+  },
+  {
+    "lemma": "Kanobus 2E",
+    "previous": "Kanobus 2D",
+    "next": "Kanogiza",
+    "proof_read": 0,
+    "short_description": "Das Sternbild Kanobus",
+    "chapters": [
+      {
+        "start": 1873,
+        "end": 1873,
+        "author": "Roeder."
+      }
+    ],
+    "history": {
+      "0": "261204"
+    }
+  },
+  {
+    "lemma": "Kanogiza",
+    "previous": "Kanobus 2E",
     "next": "Kanon",
     "proof_read": 1,
     "chapters": [
@@ -24757,7 +24842,7 @@
     "previous": "Kassoper",
     "next": "Kassopia",
     "sort_key": "Kassopes",
-    "redirect": "Kassopa",
+    "redirect": "Kassopa, Kassope, Kassopia",
     "proof_read": 3,
     "chapters": [
       {
