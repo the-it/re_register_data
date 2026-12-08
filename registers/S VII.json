@@ -5926,6 +5926,7 @@
   {
     "lemma": "Minnion 2",
     "previous": "Minicius 17a",
+    "next": "Minturnae",
     "short_description": "Hoher Würdenträger am Hof Antiochos' III.",
     "chapters": [
       {
@@ -5936,15 +5937,26 @@
   },
   {
     "lemma": "Minturnae",
+    "previous": "Minnion 2",
+    "next": "Mnesimache 2",
+    "proof_read": 0,
+    "short_description": "Stadt und Hafen in Latium",
+    "wp_link": "w:de:Minturnae",
+    "wd_link": "d:Q18170298",
     "chapters": [
       {
         "start": 458,
+        "end": 494,
         "author": "Jotham Johnson."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Mnesimache 2",
+    "previous": "Minturnae",
     "short_description": "Athenerin (?)",
     "chapters": [
       {
@@ -5982,6 +5994,7 @@
   },
   {
     "lemma": "Μουσεῖον 1",
+    "next": "Mykalessos 1",
     "chapters": [
       {
         "start": 495,
@@ -5991,16 +6004,24 @@
   },
   {
     "lemma": "Mykalessos 1",
+    "previous": "Μουσεῖον 1",
+    "next": "Myronides",
+    "proof_read": 0,
+    "short_description": "boiotische Stadt",
     "chapters": [
       {
         "start": 495,
         "end": 510,
         "author": "P. N. Ure."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Myronides",
+    "previous": "Mykalessos 1",
     "chapters": [
       {
         "start": 510,
