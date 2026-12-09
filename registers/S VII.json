@@ -3000,7 +3000,7 @@
   {
     "lemma": "Καμηλίτης",
     "previous": "Kallistratos 40a",
-    "next": "Kanobus 2",
+    "next": "Kanobus 2A",
     "sort_key": "Kamelites",
     "proof_read": 2,
     "short_description": "Besitzer eines Kamels",
@@ -3020,8 +3020,11 @@
   {
     "lemma": "Kanobus 2A",
     "previous": "Καμηλίτης",
+    "next": "Kaphisophon",
     "proof_read": 1,
     "short_description": "Steuermann des Menelaos",
+    "wp_link": "w:de:Kanopus (ägyptische Mythologie)",
+    "wd_link": "d:Q1723887",
     "chapters": [
       {
         "start": 320,
@@ -3035,7 +3038,7 @@
   },
   {
     "lemma": "Kaphisophon",
-    "previous": "Kanobus 2",
+    "previous": "Kanobus 2A",
     "next": "Καρπολόγοι",
     "proof_read": 0,
     "short_description": "von Kos, Theoros zu Ptolemaios II. Philadelphos nach Alexandreia",
@@ -3438,6 +3441,10 @@
         "author": "Kirsten"
       }
     ]
+  },
+  {
+    "lemma": "Lausos (-on?)",
+    "next": "Λεβήν"
   },
   {
     "lemma": "Λεβήν",
@@ -3860,7 +3867,6 @@
   },
   {
     "lemma": "Lex de clavo pangendo",
-    "next": "Lex Clodia de victoriato",
     "proof_read": 0,
     "short_description": "Vgl. Clavus Nr. 1",
     "chapters": [
@@ -3876,6 +3882,7 @@
   },
   {
     "lemma": "Leges colonicae",
+    "previous": "Lex Clodia de victoriato",
     "next": "Leges Corneliae 3",
     "proof_read": 0,
     "short_description": "über Anlagen von Kolonien",
@@ -3997,7 +4004,19 @@
   {
     "lemma": "Lex de dictatore creando",
     "previous": "Lex Curiata",
-    "next": "Lex Didia"
+    "next": "Lex Didia",
+    "proof_read": 2,
+    "short_description": "über neue Dictatoren",
+    "chapters": [
+      {
+        "start": 385,
+        "end": 385
+      }
+    ],
+    "history": {
+      "0": "261204",
+      "2": "261206"
+    }
   },
   {
     "lemma": "Lex Didia",
@@ -4035,10 +4054,24 @@
   },
   {
     "lemma": "Lex Domitia",
-    "previous": "Lex duodecim tabularum"
+    "previous": "Lex duodecim tabularum",
+    "next": "Lex Duronia",
+    "proof_read": 1,
+    "short_description": "Gesetz über die Priesterwahlen",
+    "chapters": [
+      {
+        "start": 386,
+        "end": 386
+      }
+    ],
+    "history": {
+      "0": "261204",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Lex Duronia",
+    "previous": "Lex Domitia",
     "next": "Lex Fabia 2"
   },
   {
@@ -4093,7 +4126,21 @@
   },
   {
     "lemma": "Leges frumentariae",
-    "previous": "Lex Flaminia 2"
+    "previous": "Lex Flaminia 2",
+    "next": "Lex Fufia 1",
+    "sort_key": "Lex frumentariae",
+    "proof_read": 1,
+    "short_description": "s. Frumentum",
+    "chapters": [
+      {
+        "start": 395,
+        "end": 395
+      }
+    ],
+    "history": {
+      "0": "261204",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Lex Fannia",
@@ -4146,7 +4193,20 @@
   },
   {
     "lemma": "Lex Furia de sponsu",
-    "next": "Lex Furia (leges Furiae)"
+    "previous": "Lex Fufia 1",
+    "next": "Lex Furia (leges Furiae)",
+    "proof_read": 1,
+    "short_description": "s. III A 1855,10ff.",
+    "chapters": [
+      {
+        "start": 395,
+        "end": 395
+      }
+    ],
+    "history": {
+      "0": "261204",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Lex Furia (leges Furiae)",
@@ -4184,10 +4244,24 @@
   },
   {
     "lemma": "Lex Glitia",
-    "previous": "Lex Gabinia 2"
+    "previous": "Lex Gabinia 2",
+    "next": "Lex Helvia",
+    "proof_read": 0,
+    "short_description": "L. G. de querela inofficiosi",
+    "chapters": [
+      {
+        "start": 396,
+        "end": 396,
+        "author": "Adolf Berger."
+      }
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Lex Helvia",
+    "previous": "Lex Glitia",
     "next": "Lex Hirtia de Pompeianis",
     "sort_key": "Lex Helvia",
     "proof_read": 2,
@@ -4275,10 +4349,25 @@
   },
   {
     "lemma": "Leges Iuliae 1",
-    "previous": "Lex Hortensia 2"
+    "previous": "Lex Hortensia 2",
+    "next": "Leges Iuliae 2",
+    "sort_key": "Lex iuliae 1",
+    "proof_read": 0,
+    "short_description": "Gesetzgebung des C. Iulius Caesar",
+    "chapters": [
+      {
+        "start": 397,
+        "end": 397,
+        "author": "Adolf Berger."
+      }
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Leges Iuliae 2",
+    "previous": "Leges Iuliae 1",
     "next": "Lex Iunia 3"
   },
   {
@@ -4391,25 +4480,27 @@
     "lemma": "Lex Licinia 9",
     "previous": "Lex Licinia 4",
     "next": "Lex Licinia 10",
-    "proof_read": 0,
+    "proof_read": 2,
     "short_description": "Gesetz über die Berufung außerordentlicher Kommissionen",
+    "no_creative_height": true,
     "chapters": [
       {
         "start": 399,
         "end": 399,
-        "author": "Berger."
+        "author": "Adolf Berger."
       }
     ],
     "history": {
-      "0": "261202"
+      "0": "261202",
+      "2": "261206"
     }
   },
   {
     "lemma": "Lex Licinia 10",
     "previous": "Lex Licinia 9",
-    "next": "Lex Licinia sumptuaria",
+    "next": "Lex Lucretia de agro Campano",
     "proof_read": 0,
-    "short_description": "L. L. sumptuaria",
+    "short_description": "L. L. sumptuaria über Kosten und Aufwendungen",
     "chapters": [
       {
         "start": 399,
@@ -4423,7 +4514,19 @@
   },
   {
     "lemma": "Lex Licinia sumptuaria",
-    "previous": "Lex Licinia 10"
+    "next": "Lex Licinia 10",
+    "proof_read": 0,
+    "chapters": [
+      {
+        "start": 399,
+        "end": 399,
+        "author": "Adolf Berger."
+      }
+    ],
+    "history": {
+      "0": "261206",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Lex Lucretia de agro Campano",
@@ -4463,7 +4566,19 @@
   {
     "lemma": "Lex Maenia 1",
     "previous": "Lex Lutatia de vi",
-    "next": "Lex Maenia 2"
+    "next": "Lex Maenia 2",
+    "proof_read": 1,
+    "short_description": "das Gesetz über die Wahlen",
+    "chapters": [
+      {
+        "start": 400,
+        "end": 400
+      }
+    ],
+    "history": {
+      "0": "261204",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Lex Maenia 2",
@@ -4485,7 +4600,20 @@
   {
     "lemma": "Leges Maniliae",
     "previous": "Lex Maenia 2",
-    "next": "Lex Marcia 4"
+    "next": "Lex Marcia 4",
+    "sort_key": "Lex Maniliae",
+    "proof_read": 1,
+    "short_description": "de libertinorum suffragiis und Lex Manilia de imperio Cn. Pompei",
+    "chapters": [
+      {
+        "start": 400,
+        "end": 400
+      }
+    ],
+    "history": {
+      "0": "261204",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Lex Marcia 4",
@@ -4752,10 +4880,25 @@
   },
   {
     "lemma": "Lex Plotia de vi",
-    "previous": "Lex Plautia 5"
+    "previous": "Lex Plautia 5",
+    "next": "Lex Poetelia Papiria",
+    "proof_read": 0,
+    "short_description": "s. L. Plautia Nr. 5 vgl. L. Lutatia de vi",
+    "chapters": [
+      {
+        "start": 405,
+        "end": 405,
+        "author": "Adolf Berger."
+      }
+    ],
+    "history": {
+      "0": "261204",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Lex Poetelia Papiria",
+    "previous": "Lex Plotia de vi",
     "next": "Lex Pompeia 4",
     "sort_key": "Lex Poetelia papiria",
     "proof_read": 0,
@@ -5261,11 +5404,35 @@
   },
   {
     "lemma": "Lex Titia 4",
-    "previous": "Leges Sulpiciae 5"
+    "previous": "Leges Sulpiciae 5",
+    "next": "Lex Trebonia 1",
+    "proof_read": 0,
+    "short_description": "Gesetz über die Vormundschaft",
+    "chapters": [
+      {
+        "start": 414,
+        "end": 414,
+        "author": "Adolf Berger."
+      }
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Lex unciaria",
-    "next": "Leges Valeriae 10"
+    "next": "Leges Valeriae 10",
+    "proof_read": 1,
+    "chapters": [
+      {
+        "start": 414,
+        "end": 414
+      }
+    ],
+    "history": {
+      "0": "261205",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Leges Valeriae 10",
@@ -5424,7 +5591,7 @@
     "lemma": "Licinius 151a",
     "previous": "Libella 1",
     "next": "Licinius 155a",
-    "proof_read": 1,
+    "proof_read": 2,
     "short_description": "L. Ruso, cos. suff. 112 n. Chr.",
     "chapters": [
       {
@@ -5435,7 +5602,8 @@
     ],
     "history": {
       "0": "261203",
-      "1": "261204"
+      "1": "261204",
+      "2": "261206"
     }
   },
   {
@@ -5587,49 +5755,74 @@
     "lemma": "Lykanthropie",
     "previous": "Lychnapsia",
     "next": "Lysimache 3",
-    "short_description": "Psych. Krankheit vgl. Kynanthropie",
+    "proof_read": 0,
+    "short_description": "psychische Krankheit",
     "chapters": [
       {
         "start": 423,
-        "author": "Kroll"
+        "end": 426,
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Lysimache 3",
     "previous": "Lykanthropie",
+    "next": "Λύττος",
+    "proof_read": 0,
     "short_description": "Athenapriesterin",
     "chapters": [
       {
         "start": 426,
-        "author": "Walter"
+        "end": 428,
+        "author": "Otto Walter."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Λύττος",
+    "previous": "Lysimache 3",
+    "next": "Mahnverfahren",
+    "sort_key": "Lyttos",
+    "proof_read": 0,
+    "short_description": "Lyttos, Stadt östlich von Knossos auf Kreta = Karnessopolis",
     "chapters": [
       {
         "start": 427,
         "end": 436,
         "author": "E. Kirsten."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Mahnverfahren",
+    "previous": "Λύττος",
     "next": "Maisades",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 436,
-        "author": "Ziebarth"
+        "end": 437,
+        "author": "Erich Ziebarth."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Maisades",
     "previous": "Mahnverfahren",
-    "next": "Makedoniarches",
+    "next": "Μακεδονιάρχης",
     "proof_read": 2,
     "short_description": "Vater des thrak. Fürsten Seuthes Nr. 2",
     "chapters": [
@@ -5644,28 +5837,40 @@
     }
   },
   {
-    "lemma": "Makedoniarches",
+    "lemma": "Μακεδονιάρχης",
     "previous": "Maisades",
     "next": "Μάλλα",
-    "short_description": "Der Beamte des maked. Koinon in der späteren Kaiserzeit",
+    "sort_key": "Makedoniarches",
+    "proof_read": 0,
+    "short_description": "Beamter des makedonischen Koinon in der späteren Kaiserzeit",
     "chapters": [
       {
         "start": 437,
-        "author": "Ziebarth"
+        "end": 437,
+        "author": "Erich Ziebarth."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Μάλλα",
-    "previous": "Makedoniarches",
+    "previous": "Μακεδονιάρχης",
     "next": "Marcius 68a",
-    "short_description": "Kret. Stadt",
+    "sort_key": "Malla",
+    "proof_read": 0,
+    "short_description": "kretische Stadt",
     "chapters": [
       {
         "start": 437,
-        "author": "Kirsten"
+        "end": 440,
+        "author": "E. Kirsten."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Marcius 68a",
@@ -5687,24 +5892,36 @@
   {
     "lemma": "Marones",
     "previous": "Marcius 68a",
-    "short_description": "Die umbr. Beamten",
+    "next": "Megaron",
+    "proof_read": 0,
+    "short_description": "umbrische Beamte",
     "chapters": [
       {
         "start": 440,
-        "author": "Hellebrand"
+        "end": 440,
+        "author": "Walter Hellebrand."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Megaron",
+    "previous": "Marones",
     "next": "Megillos 5",
+    "proof_read": 0,
+    "short_description": "Raumbezeichnung im profanen und kultischen Bereich",
     "chapters": [
       {
         "start": 439,
         "end": 446,
         "author": "Ludwig Ziehen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Megillos 5",
@@ -5727,205 +5944,338 @@
     "lemma": "Melankomas 1a",
     "previous": "Megillos 5",
     "next": "Menekrates 19a",
-    "short_description": "Aitol. hoher Beamter und Priester in Kition Nr. 1 in hellenist. Zt., Sohn des",
+    "proof_read": 0,
+    "short_description": "aitolischer hoher Beamter und Priester in Kition in hellenistischer Zeit",
     "chapters": [
       {
         "start": 446,
-        "author": "Heichelheim"
+        "end": 446,
+        "author": "Fritz Heichelheim."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Menekrates 19a",
     "previous": "Melankomas 1a",
     "next": "Messius 16a",
-    "short_description": "Att. Tragiker in der 2. H. des 5. Jh. v. Chr. = M. Nr. 23a (S X 392)(?)",
+    "proof_read": 0,
+    "short_description": "attischer Tragiker 5. Jh. v. Chr.",
     "chapters": [
       {
         "start": 446,
-        "author": "Körte"
+        "end": 447,
+        "author": "A. Körte."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
     "lemma": "Messius 16a",
     "previous": "Menekrates 19a",
+    "next": "Methodios 2",
+    "proof_read": 1,
     "short_description": "P. M. Saturninus, kaiserl. Prokurator in der 1. H. des 3. Jh. n. Chr., Vater",
     "chapters": [
       {
         "start": 447,
-        "author": "Stein, [Arthur]"
+        "end": 447,
+        "author": "Stein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Methodios 2",
+    "previous": "Messius 16a",
+    "next": "Μετρητής",
+    "proof_read": 0,
+    "short_description": "Bischof des lyk. Olympos Nr. 21 um 300 n. Chr.",
+    "wp_link": "w:de:Methodios von Olympos",
+    "ws_link": "s:en:Author:Methodius of Olympus",
+    "wd_link": "d:Q518300",
     "chapters": [
       {
         "start": 447,
         "end": 448,
         "author": "Heussi."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
-    "lemma": "Metretes A.1.",
-    "next": "Metretes A.2.",
-    "short_description": "A.1. Der Amtsdiener der Metronomoi (XV 1485) in Athen = Prometretes (S XIII 627",
+    "lemma": "Μετρητής",
+    "previous": "Methodios 2",
+    "next": "Μετρητής A.1.",
+    "sort_key": "Metretes",
+    "proof_read": 2,
+    "short_description": "zum Namen",
     "chapters": [
       {
         "start": 448,
-        "author": "Becher"
+        "end": 448,
+        "author": "Wilhelm Becher."
       }
-    ]
+    ],
+    "history": {
+      "2": "261207"
+    }
   },
   {
-    "lemma": "Metretes A.2.",
-    "previous": "Metretes A.1.",
-    "next": "Metretes A.3.",
-    "short_description": "Der Feldmesser = Mensor Nr. 1 = Metator",
+    "lemma": "Μετρητής A.1.",
+    "previous": "Μετρητής",
+    "next": "Μετρητής A.2.",
+    "sort_key": "Metretes A.1.",
+    "proof_read": 0,
+    "short_description": "Amtsdiener der Metronomoi in Athen",
     "chapters": [
       {
         "start": 448,
-        "author": "Becher"
+        "end": 448,
+        "author": "Wilhelm Becher."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
-    "lemma": "Metretes A.3.",
-    "previous": "Metretes A.2.",
-    "next": "Metretes A.4.",
-    "short_description": "Griech. Maßeinheit und Meßgerät für Flüssigkeiten. vgl. M. Nr. B. 1.",
+    "lemma": "Μετρητής A.2.",
+    "previous": "Μετρητής A.1.",
+    "next": "Μετρητής A.3.",
+    "sort_key": "Metretes A.2.",
+    "proof_read": 0,
+    "short_description": "der Feldmesser = Mensor",
     "chapters": [
       {
         "start": 448,
-        "author": "Becher"
+        "end": 448,
+        "author": "Wilhelm Becher."
       }
-    ]
+    ],
+    "history": {
+      "0": "261204"
+    }
   },
   {
-    "lemma": "Metretes A.4.",
-    "previous": "Metretes A.3.",
-    "next": "Metretes A.5.",
-    "short_description": "Griech. Gefäßbezeichnung",
+    "lemma": "Μετρητής A.3.",
+    "previous": "Μετρητής A.2.",
+    "next": "Μετρητής A.4.",
+    "sort_key": "Metretes A.3.",
+    "proof_read": 0,
+    "short_description": "griechische Maßeinheit und Meßgerät für Flüssigkeiten",
     "chapters": [
       {
         "start": 448,
-        "author": "Becher"
+        "end": 448,
+        "author": "Wilhelm Becher."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
-    "lemma": "Metretes A.5.",
-    "previous": "Metretes A.4.",
-    "next": "Metretes B.1.",
+    "lemma": "Μετρητής A.4.",
+    "previous": "Μετρητής A.3.",
+    "next": "Μετρητής A.5.",
+    "sort_key": "Metretes A.4.",
+    "proof_read": 0,
+    "short_description": "griechische Gefäßbezeichnung",
+    "chapters": [
+      {
+        "start": 448,
+        "end": 448,
+        "author": "Wilhelm Becher."
+      }
+    ],
+    "history": {
+      "0": "261205"
+    }
+  },
+  {
+    "lemma": "Μετρητής A.5.",
+    "previous": "Μετρητής A.4.",
+    "next": "Μετρητής B.1.",
+    "sort_key": "Metretes A.5.",
+    "proof_read": 0,
     "short_description": "Spitzname eines Zechers bei Athenaios",
     "chapters": [
       {
         "start": 448,
-        "author": "Becher"
+        "end": 448,
+        "author": "Wilhelm Becher."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
-    "lemma": "Metretes B.1.",
-    "previous": "Metretes A.5.",
-    "next": "Metretes B.2.",
-    "short_description": "Metreta, griech.-röm. Maßeinheit",
+    "lemma": "Μετρητής B.1.",
+    "previous": "Μετρητής A.5.",
+    "next": "Μετρητής B.2.",
+    "sort_key": "Metretes B.1.",
+    "proof_read": 0,
+    "short_description": "Metreta, griechisch-römische Maßeinheit",
     "chapters": [
       {
         "start": 448,
-        "author": "Becher"
+        "end": 448,
+        "author": "Wilhelm Becher."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
-    "lemma": "Metretes B.2.",
-    "previous": "Metretes B.1.",
+    "lemma": "Μετρητής B.2.",
+    "previous": "Μετρητής B.1.",
     "next": "Metrodoros 24a",
-    "short_description": "Röm. Gefäßbezeichnung",
+    "sort_key": "Metretes B.2.",
+    "proof_read": 0,
+    "short_description": "römische Gefäßbezeichnung",
     "chapters": [
       {
         "start": 448,
-        "author": "Becher"
+        "end": 448,
+        "author": "Wilhelm Becher."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Metrodoros 24a",
-    "previous": "Metretes B.2.",
+    "previous": "Μετρητής B.2.",
     "next": "Metropolis a",
+    "proof_read": 0,
     "short_description": "Parapegmatist",
     "chapters": [
       {
         "start": 448,
-        "author": "Kroll"
+        "end": 449,
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Metropolis a",
     "previous": "Metrodoros 24a",
-    "sort_key": "Metropolis 0",
-    "short_description": "Staatsrechtl. Bezeichnung für die Hauptstädte der Gaue im griech.-röm. Aegypten",
+    "next": "Miletos 4",
+    "proof_read": 0,
+    "short_description": "staatsrechtlich für die Hauptstädte der Gaue im griech.-röm. Ägypten",
     "chapters": [
       {
         "start": 449,
-        "author": "Kortenbeutel"
+        "end": 451,
+        "author": "H. Kortenbeutel."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Miletos 4",
+    "previous": "Metropolis a",
+    "next": "Milesios a",
+    "proof_read": 0,
+    "short_description": "Milatos, kretische Stadt",
     "chapters": [
       {
         "start": 451,
         "end": 456,
         "author": "E. Kirsten."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Milesios a",
+    "previous": "Miletos 4",
+    "next": "Minicius 9",
+    "proof_read": 1,
     "short_description": "Offizier Antiochos' XII. (I 2485 Nr. 35)",
     "chapters": [
       {
         "start": 456,
-        "author": "Lenschau"
+        "end": 456,
+        "author": "Th. Lenschau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Minicius 9",
+    "previous": "Milesios a",
+    "next": "Minicius 17a",
+    "proof_read": 1,
+    "short_description": "M. Corellianus, Epistratege der Heptanomia 145/6 n. Chr.",
     "chapters": [
       {
         "start": 456,
+        "end": 456,
         "author": "Stein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Minicius 17a",
+    "previous": "Minicius 9",
     "next": "Minnion 2",
-    "short_description": "M. Martialis, proc. Augg. der Provinz Syria zu Anfang des 3. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "M. Martialis, proc. Augg. der Provinz Syria 3. Jh. n. Chr.",
     "chapters": [
       {
         "start": 456,
-        "author": "Stein, [Arthur]"
+        "end": 457,
+        "author": "Stein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Minnion 2",
     "previous": "Minicius 17a",
     "next": "Minturnae",
-    "short_description": "Hoher Würdenträger am Hof Antiochos' III.",
+    "proof_read": 0,
+    "short_description": "hoher Würdenträger am Hof Antiochos’ III.",
     "chapters": [
       {
         "start": 457,
-        "author": "Treves"
+        "end": 458,
+        "author": "P. Treves."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Minturnae",
@@ -5949,50 +6299,90 @@
   {
     "lemma": "Mnesimache 2",
     "previous": "Minturnae",
+    "next": "Moira",
+    "proof_read": 0,
     "short_description": "Athenerin (?)",
     "chapters": [
       {
         "start": 494,
-        "author": "Walter"
+        "end": 494,
+        "author": "Otto Walter."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Moira",
+    "previous": "Mnesimache 2",
+    "next": "Moschos 6",
+    "proof_read": 0,
+    "short_description": "griechische Schicksalsgottheit",
     "chapters": [
       {
         "start": 494,
+        "end": 494,
         "author": "S. Eitrem."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Moschos 6",
+    "previous": "Moira",
+    "next": "Mummius 25",
+    "proof_read": 1,
+    "short_description": "Arzt in hellenistischer Zeit",
     "chapters": [
       {
         "start": 495,
+        "end": 495,
         "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Mummius 25",
+    "previous": "Moschos 6",
+    "next": "Μουσεῖον 1",
+    "proof_read": 1,
+    "short_description": "P. M. Sisenna Rutilianus, cos. suff. 146 n. Chr.",
     "chapters": [
       {
         "start": 495,
-        "author": "Groag"
+        "end": 495,
+        "author": "Groag."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205",
+      "1": "261207"
+    }
   },
   {
     "lemma": "Μουσεῖον 1",
+    "previous": "Mummius 25",
     "next": "Mykalessos 1",
+    "sort_key": "Museion 1",
+    "proof_read": 0,
+    "short_description": "Kultort der Musen; »Bildungsstätten« in Athen und Alexandreia",
     "chapters": [
       {
         "start": 495,
+        "end": 495,
         "author": "Müller-Graupa."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Mykalessos 1",
@@ -6014,60 +6404,88 @@
   {
     "lemma": "Myronides",
     "previous": "Mykalessos 1",
+    "next": "Myronides 1",
+    "proof_read": 0,
+    "short_description": "allg. Vorbemerkung",
     "chapters": [
       {
         "start": 510,
-        "author": "Ehrenberg"
+        "end": 511,
+        "author": "Victor Ehrenberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Myronides 1",
+    "previous": "Myronides",
     "next": "Myronides 2",
-    "short_description": "Athen. Stratege im J. 479/8 v. Chr.",
+    "proof_read": 0,
+    "short_description": "athen. Stratege 479/8 v. Chr.",
     "chapters": [
       {
         "start": 512,
-        "author": "Ehrenberg"
+        "end": 512,
+        "author": "Victor Ehrenberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261205"
+    }
   },
   {
     "lemma": "Myronides 2",
     "previous": "Myronides 1",
-    "next": "Mysokaras limen",
-    "short_description": "Athen. Stratege im J. 458/7 v. Chr., Sohn des Kallias",
+    "next": "Μυσοκάρας λιμήν",
+    "proof_read": 0,
+    "short_description": "athen. Stratege 458/7 v. Chr., Sohn des Kallias",
     "chapters": [
       {
         "start": 512,
-        "author": "Ehrenberg"
+        "end": 514,
+        "author": "Victor Ehrenberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
-    "lemma": "Mysokaras limen",
+    "lemma": "Μυσοκάρας λιμήν",
     "previous": "Myronides 2",
     "next": "Mysta",
-    "short_description": "Mauretan. Hafen = Mysokarax (XVI 1191)",
+    "sort_key": "Mysokaras limen",
+    "proof_read": 0,
+    "short_description": "mauretanischer Hafen",
     "chapters": [
       {
         "start": 514,
-        "author": "Windberg"
+        "end": 514,
+        "author": "Windberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Mysta",
-    "previous": "Mysokaras limen",
+    "previous": "Μυσοκάρας λιμήν",
     "next": "Nanaros",
-    "short_description": "Geliebte des syr. Königs Seleukos II. Kallinikos",
+    "proof_read": 0,
+    "short_description": "Geliebte des syrischen Königs Seleukos II. Kallinikos",
     "chapters": [
       {
         "start": 514,
         "end": 515,
-        "author": "Lenschau"
+        "author": "Lenschau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nanaros",
@@ -6147,169 +6565,244 @@
     "lemma": "Nebiogastes",
     "previous": "Neapolis 18a",
     "next": "Nebisgastes",
+    "proof_read": 0,
     "short_description": "Feldherr Constantins III.",
+    "wp_link": "w:en:Nebiogastes",
+    "wd_link": "d:Q3874097",
     "chapters": [
       {
         "start": 549,
-        "author": "Enßlin"
+        "end": 549,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nebisgastes",
     "previous": "Nebiogastes",
     "next": "Nebridius 1",
-    "short_description": "König der germ. Chamavi (III 2107) im J. 358 n. Chr.",
+    "proof_read": 0,
+    "short_description": "König der germanischen Chamavi 358 n. Chr.",
     "chapters": [
       {
         "start": 549,
-        "author": "Enßlin"
+        "end": 549,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nebridius 1",
     "previous": "Nebisgastes",
     "next": "Nebridius 2",
-    "short_description": "Praef. praet. per Gallias im J. 360 und per Orientem im J. 365 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Praef. praet. per Gallias 360 und per Orientem 365 n. Chr.",
+    "wp_link": "w:it:Nebridio",
+    "wd_link": "d:Q3874102",
     "chapters": [
       {
         "start": 549,
-        "author": "Enßlin"
+        "end": 550,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nebridius 2",
     "previous": "Nebridius 1",
     "next": "Nebridius 3",
-    "short_description": "Comes rerum privatarum im J. 382, praef. urbi in Konstantinopel in den J.",
+    "proof_read": 0,
+    "short_description": "Comes rerum privatarum 382, praef. urbi in Konstantinopel 386–389 n. Chr.?",
     "chapters": [
       {
         "start": 550,
-        "author": "Enßlin"
+        "end": 550,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nebridius 3",
     "previous": "Nebridius 2",
     "next": "Nebridius 4",
-    "short_description": "Prokonsul der Provinz Asia im J. 396 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Prokonsul der Provinz Asia 396 n. Chr.",
     "chapters": [
       {
         "start": 550,
-        "author": "Enßlin"
+        "end": 550,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nebridius 4",
     "previous": "Nebridius 3",
     "next": "Nebridius 5",
+    "proof_read": 0,
     "short_description": "Freund des Augustinus",
     "chapters": [
       {
         "start": 550,
-        "author": "Enßlin"
+        "end": 551,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nebridius 5",
     "previous": "Nebridius 4",
     "next": "Nebridius 6",
-    "short_description": "Neffe der Kaiserin Flaccilla (VI 2431 Nr. 3), Sohn des N.(?), Gatte der Salvina",
+    "proof_read": 0,
+    "short_description": "Neffe der Kaiserin Flaccilla",
     "chapters": [
       {
         "start": 551,
-        "author": "Enßlin"
+        "end": 551,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nebridius 6",
     "previous": "Nebridius 5",
-    "next": "Nechreoi",
-    "short_description": "Span. Bischof im 6. Jh. n. Chr.",
+    "next": "Νέχρεοι",
+    "proof_read": 0,
+    "short_description": "spanischer Bischof 6. Jh. n. Chr.",
     "chapters": [
       {
         "start": 551,
-        "author": "Enßlin"
+        "end": 551,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
-    "lemma": "Nechreoi",
+    "lemma": "Νέχρεοι",
     "previous": "Nebridius 6",
     "next": "Nectabus",
-    "short_description": "Ind. Volk",
+    "sort_key": "Nechreoi",
+    "proof_read": 0,
+    "short_description": "indisches Volk",
     "chapters": [
       {
         "start": 551,
-        "author": "Stein, O[tto]"
+        "end": 551,
+        "author": "O. Stein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nectabus",
-    "previous": "Nechreoi",
+    "previous": "Νέχρεοι",
     "next": "Nectaridus",
-    "short_description": "Bischof des phoinik. Ptolemais (XXIII 1883 Nr. 9), Teilnehmer an dem Konzil von",
+    "proof_read": 0,
+    "short_description": "Bischof des phoinik. Ptolemais, am Konzil von Konstantinopel 381 n. Chr.",
     "chapters": [
       {
         "start": 551,
-        "author": "Enßlin"
+        "end": 551,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nectaridus",
     "previous": "Nectabus",
     "next": "Negotiorum gestio",
-    "short_description": "Comes litoris Saxonici per Britannias(?) im J. 367 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Comes litoris Saxonici per Britannias (?) 367 n. Chr.",
     "chapters": [
       {
         "start": 551,
-        "author": "Enßlin"
+        "end": 551,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Negotiorum gestio",
     "previous": "Nectaridus",
     "next": "Neilammon 1",
-    "short_description": "Jurist. Begriff",
+    "proof_read": 0,
+    "short_description": "juristischer Begriff",
     "chapters": [
       {
         "start": 551,
-        "author": "Kreller"
+        "end": 560,
+        "author": "H. Kreller."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Neilammon 1",
     "previous": "Negotiorum gestio",
     "next": "Neilammon 2",
-    "short_description": "Aegypt. Bischof, Teilnehmer an der Synode von Serdica im J. 341 n. Chr.",
+    "proof_read": 0,
+    "short_description": "ägyptischer Bischof, an der Synode von Serdica 341 n. Chr.",
     "chapters": [
       {
         "start": 560,
-        "author": "Enßlin"
+        "end": 560,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Neilammon 2",
     "previous": "Neilammon 1",
     "next": "Neilammon 3",
-    "short_description": "Einsiedler in der Nähe von Pelusion (XIX 407 Nr. 1) in der 2. H. des 4. Jh. n.",
+    "proof_read": 0,
+    "short_description": "Einsiedler bei Pelusion 4. Jh. n. Chr.",
     "chapters": [
       {
         "start": 561,
-        "author": "Enßlin"
+        "end": 561,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Neilammon 3",
@@ -6423,13 +6916,18 @@
     "lemma": "Neilaras",
     "previous": "Neilammon 3e",
     "next": "Neilon 1",
-    "short_description": "Presbyter in Alexandreia in der 1. H. des 4. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Presbyter in Alexandreia 4. Jh. n. Chr.",
     "chapters": [
       {
         "start": 561,
-        "author": "Enßlin"
+        "end": 561,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Neilon 1",
@@ -6471,25 +6969,35 @@
     "lemma": "Neilos 3",
     "previous": "Neilon 2",
     "next": "Neilos 4",
-    "short_description": "Aegypt. Bischof und Märtyrer unter Galerius und Maximinus Daia",
+    "proof_read": 0,
+    "short_description": "ägyptischer Bischof und Märtyrer unter Galerius und Maximinus Daia",
     "chapters": [
       {
         "start": 561,
-        "author": "Enßlin"
+        "end": 561,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Neilos 4",
     "previous": "Neilos 3",
     "next": "Neilos 5",
-    "short_description": "Aegypt. Bischof, Teilnehmer an der Synode von Serdica im J. 341 n. Chr.",
+    "proof_read": 0,
+    "short_description": "ägyptischer Bischof, Teilnehmer an der Synode von Serdica 341 n. Chr.",
     "chapters": [
       {
         "start": 561,
-        "author": "Enßlin"
+        "end": 561,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Neilos 5",
@@ -6585,13 +7093,18 @@
     "lemma": "Nemea 5",
     "previous": "Neilos 5d",
     "next": "Nemesius 8",
-    "short_description": "Westlokr. Stadt(?)",
+    "proof_read": 0,
+    "short_description": "westlokrische Stadt (?)",
     "chapters": [
       {
         "start": 561,
-        "author": "Oldfather"
+        "end": 562,
+        "author": "Wm. A. Oldfather."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nemesius 8",
@@ -6617,168 +7130,245 @@
     "lemma": "Neokleides 2",
     "previous": "Nemesius 8",
     "next": "Nesaie",
-    "short_description": "Mathematiker um das J. 400 v. Chr.",
+    "proof_read": 0,
+    "short_description": "Mathematiker um 400 v. Chr.",
     "chapters": [
       {
         "start": 566,
-        "author": "Fritz"
+        "end": 567,
+        "author": "K. v. Fritz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nesaie",
     "previous": "Neokleides 2",
     "next": "Netteia und Nettidai",
-    "short_description": "Tochter des Nereus und der Doris vgl. Nisaee",
+    "proof_read": 0,
+    "short_description": "Tochter des Nereus und der Doris",
     "chapters": [
       {
         "start": 567,
-        "author": "Geisau"
+        "end": 567,
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Netteia und Nettidai",
     "previous": "Nesaie",
     "next": "Nießbrauchrecht",
-    "short_description": "Demos der rhod. Stadt Lindos",
+    "proof_read": 0,
+    "short_description": "Demos der rhodischen Stadt Lindos",
     "chapters": [
       {
         "start": 567,
-        "author": "Hiller von Gaertringen"
+        "end": 568,
+        "author": "v. Hiller."
       }
-    ]
+    ],
+    "history": {
+      "0": "261206"
+    }
   },
   {
     "lemma": "Nießbrauchrecht",
     "previous": "Netteia und Nettidai",
     "next": "Nigroe",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 568,
-        "author": "Ziebarth"
+        "end": 568,
+        "author": "Erich Ziebarth."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nigroe",
     "previous": "Nießbrauchrecht",
     "next": "Nikanor 16a",
+    "proof_read": 0,
     "short_description": "Volk am oberen Nil",
     "chapters": [
       {
         "start": 568,
-        "author": "Windberg"
+        "end": 568,
+        "author": "Windberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nikanor 16a",
     "previous": "Nigroe",
     "next": "Nikanor 17a",
-    "short_description": "Feldherr Antiochos' IV. Epiphanes und Demetrios' I. Soter gegen Judas",
+    "proof_read": 0,
+    "short_description": "Feldherr Antiochos’ IV. Epiphanes und Demetrios’ I. Soter 161 v. Chr.",
     "chapters": [
       {
         "start": 568,
-        "author": "Lenschau"
+        "end": 569,
+        "author": "Lenschau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nikanor 17a",
     "previous": "Nikanor 16a",
     "next": "Nikias 26a",
+    "proof_read": 0,
     "short_description": "Epikureer",
     "chapters": [
       {
         "start": 569,
-        "author": "Philippson"
+        "end": 569,
+        "author": "R. Philippson."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nikias 26a",
     "previous": "Nikanor 17a",
     "next": "Nikokles 5a",
-    "short_description": "N. von Nikaia, Verfasser einer Philosophiegeschichte (im 1. Jh. v. Chr.?)",
+    "proof_read": 0,
+    "short_description": "von Nikaia, Verfasser einer Philosophiegeschichte 1. Jh. v. Chr.?",
+    "wp_link": "w:en:Nicias of Nicaea",
+    "wd_link": "d:Q2073912",
     "chapters": [
       {
         "start": 569,
-        "author": "Philippson"
+        "end": 570,
+        "author": "R. Philippson."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nikokles 5a",
     "previous": "Nikias 26a",
     "next": "Nitokris 1",
+    "proof_read": 0,
     "short_description": "Tyrann von Sikyon um die Mitte des 3. Jh. v. Chr.",
     "chapters": [
       {
         "start": 570,
-        "author": "Schaefer"
+        "end": 570,
+        "author": "Hans Schaefer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nitokris 1",
     "previous": "Nikokles 5a",
-    "next": "Nomographoi",
-    "short_description": "Babylon. Königin um 600 v. Chr.",
+    "next": "Νομογράφοι",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 570,
-        "author": "Lenschau"
+        "end": 572,
+        "author": "Lenschau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
-    "lemma": "Nomographoi",
+    "lemma": "Νομογράφοι",
     "previous": "Nitokris 1",
     "next": "Nomothetai",
-    "short_description": "Die Kommission zur Aufzeichnung von Gesetzen",
+    "sort_key": "Nomographoi",
+    "proof_read": 0,
+    "short_description": "Kommission zur Aufzeichnung von Gesetzen",
     "chapters": [
       {
         "start": 572,
-        "author": "Hellebrand"
+        "end": 578,
+        "author": "Walter Hellebrand."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nomothetai",
-    "previous": "Nomographoi",
+    "previous": "Νομογράφοι",
     "next": "Ad Nonas",
-    "short_description": "Die gesetzgeberische Kommission",
+    "proof_read": 0,
+    "short_description": "die gesetzgeberische Kommission",
     "chapters": [
       {
         "start": 578,
-        "author": "Wotke"
+        "end": 581,
+        "author": "F. Wotke."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Ad Nonas",
     "previous": "Nomothetai",
-    "short_description": "Etrur. Station an der Via Aurelia",
+    "next": "Nonius 15",
+    "proof_read": 0,
+    "short_description": "etrurische Station an der Via Aurelia",
     "chapters": [
       {
         "start": 581,
-        "author": "Banti"
+        "end": 582,
+        "author": "Luisa Banti."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nonius 15",
+    "previous": "Ad Nonas",
+    "next": "ad Nonum 5",
+    "proof_read": 0,
+    "short_description": "L. N. Asprenas, cos. suff. im J. 36 v. Chr.?",
+    "wp_link": "w:en:Lucius Nonius Asprenas (suspected poisoner)",
+    "wd_link": "d:Q6697582",
     "chapters": [
       {
         "start": 582,
+        "end": 582,
         "author": "Groag."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nonum, ad 5",
-    "next": "Noracus",
     "short_description": "Station in Moesia sup.",
     "chapters": [
       {
@@ -6788,16 +7378,39 @@
     ]
   },
   {
-    "lemma": "Noracus",
-    "previous": "Nonum, ad 5",
-    "next": "Noricum",
-    "short_description": "Angebliche pannon. Stadt",
+    "lemma": "ad Nonum 5",
+    "previous": "Nonius 15",
+    "next": "Noracus",
+    "sort_key": "Nonum, ad 5",
+    "proof_read": 0,
+    "short_description": "Station in Moesia superior",
     "chapters": [
       {
         "start": 582,
-        "author": "Polaschek"
+        "end": 582,
+        "author": "B. Saria."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
+  },
+  {
+    "lemma": "Noracus",
+    "previous": "ad Nonum 5",
+    "next": "Noricum",
+    "proof_read": 0,
+    "short_description": "angebliche pannonische Stadt",
+    "chapters": [
+      {
+        "start": 582,
+        "end": 582,
+        "author": "E. Polaschek."
+      }
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Noricum",
@@ -6822,25 +7435,35 @@
     "lemma": "Noropes",
     "previous": "Noricum",
     "next": "Notare",
-    "short_description": "Paion. Volk",
+    "proof_read": 0,
+    "short_description": "paionisches Volk",
     "chapters": [
       {
         "start": 585,
-        "author": "Polaschek"
+        "end": 585,
+        "author": "E. Polaschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Notare",
     "previous": "Noropes",
     "next": "Notarius 2",
-    "short_description": "Die jurist. Berufsbezeichnung",
+    "proof_read": 0,
+    "short_description": "die Jurist. Berufsbezeichnung",
     "chapters": [
       {
         "start": 585,
-        "author": "Ziebarth"
+        "end": 586,
+        "author": "Erich Ziebarth."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Notarius 2",
@@ -6865,61 +7488,86 @@
     "lemma": "Nova castrum",
     "previous": "Notarius 2",
     "next": "Noxa, noxia",
-    "short_description": "Kastell in Mauretania Caes = Nova (XVII 1123) Castra. = Castra (III 1770 Nr.",
+    "proof_read": 0,
+    "short_description": "Kastell in Mauretania Caesariensis",
     "chapters": [
       {
         "start": 586,
-        "author": "Polaschek"
+        "end": 587,
+        "author": "E. Polaschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Noxa, noxia",
     "previous": "Nova castrum",
     "next": "Noxalis actio",
-    "short_description": "Die Schadenszufügung",
+    "proof_read": 0,
+    "short_description": "die Schadenszufügung",
     "chapters": [
       {
         "start": 587,
-        "author": "Lisowski"
+        "end": 604,
+        "author": "Zygm. Lisowski."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Noxalis actio",
     "previous": "Noxa, noxia",
     "next": "Numellae",
-    "short_description": "Die röm. Deliktsklage",
+    "proof_read": 0,
+    "short_description": "die römische Deliktsklage",
     "chapters": [
       {
         "start": 604,
-        "author": "Lisowski"
+        "end": 663,
+        "author": "Zygm. Lisowski."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Numellae",
     "previous": "Noxalis actio",
     "next": "Numenios 7a",
-    "short_description": "Das griech.-röm. Strafwerkzeug vgl. Kyphon",
+    "proof_read": 0,
+    "short_description": "das griechisch-römische Strafwerkzeug",
     "chapters": [
       {
         "start": 663,
-        "author": "Taubenschlag"
+        "end": 663,
+        "author": "R. Taubenschlag."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Numenios 7a",
     "previous": "Numellae",
     "next": "Numenios 9",
-    "short_description": "N. von Herakleia, Verfasser von Lehrgedichten im 3. Jh. v. Chr.",
+    "proof_read": 0,
+    "short_description": "N. von Herakleia, Verfasser von Lehrgedichten 3. Jh. v. Chr.",
     "chapters": [
       {
         "start": 663,
-        "author": "Diller"
+        "end": 664,
+        "author": "Hans Diller."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Numenios 9",
@@ -6944,33 +7592,56 @@
   {
     "lemma": "Numitor 3",
     "previous": "Numenios 9",
-    "chapters": [
-      {
-        "start": 678
-      }
-    ]
-  },
-  {
-    "lemma": "Nyktophylax 2",
-    "short_description": "Die Nachtwache",
+    "next": "Nyktophylax 2",
+    "proof_read": 0,
+    "short_description": "Verteidiger von Capua",
     "chapters": [
       {
         "start": 678,
-        "author": "Kießling, Emil"
+        "end": 678
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
+  },
+  {
+    "lemma": "Nyktophylax 2",
+    "previous": "Numitor 3",
+    "next": "Nympheuomene",
+    "proof_read": 0,
+    "short_description": "die Nachtwache",
+    "chapters": [
+      {
+        "start": 678,
+        "end": 679,
+        "author": "Emil Kießling."
+      }
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nympheuomene",
+    "previous": "Nyktophylax 2",
+    "next": "Nymphia",
+    "proof_read": 0,
+    "short_description": "Epiklese der Hera",
     "chapters": [
       {
         "start": 679,
+        "end": 679,
         "author": "Johanna Schmidt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261207"
+    }
   },
   {
     "lemma": "Nymphia",
+    "previous": "Nympheuomene",
     "next": "Nymphidius 5a",
     "chapters": [
       {

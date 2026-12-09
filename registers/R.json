@@ -104621,6 +104621,7 @@
     "previous": "Fragmentum Bobiense",
     "next": "Frentrum",
     "proof_read": 3,
+    "short_description": "Begriff",
     "no_creative_height": true,
     "chapters": [
       {
@@ -111506,7 +111507,7 @@
     "previous": "Harioli",
     "next": "Harmachis 2",
     "proof_read": 3,
-    "short_description": "Burgund. Prinz, Sohn des Hanhavaldus",
+    "short_description": "burgundischer Prinz, Sohn des Hanhavaldus",
     "no_creative_height": true,
     "chapters": [
       {
@@ -113525,7 +113526,7 @@
     "previous": "Heraios, Eraos 1b",
     "next": "Herakleidas 5a",
     "proof_read": 3,
-    "short_description": "Herrscher im Kushan",
+    "short_description": "Herrscher im Kushan, 1. Jh. n. Chr. in Nordindien",
     "no_creative_height": true,
     "chapters": [
       {
@@ -130831,6 +130832,8 @@
     "next": "Kantharos 5",
     "proof_read": 3,
     "short_description": "Steuermann des Menelaos",
+    "wp_link": "w:de:Kanopus (ägyptische Mythologie)",
+    "wd_link": "d:Q1723887",
     "no_creative_height": true,
     "chapters": [
       {
@@ -138405,7 +138408,7 @@
     "previous": "Latronianus 2",
     "next": "Laudaricus",
     "proof_read": 3,
-    "short_description": "römischer Ort in Britannien",
+    "short_description": "römischer Ort in Britannien (Yorkshire)",
     "wp_link": "w:en:Lavatrae",
     "wd_link": "d:Q17647275",
     "no_creative_height": true,
@@ -139283,7 +139286,7 @@
     "previous": "Lebidon",
     "next": "Lebona 2",
     "proof_read": 3,
-    "short_description": "Palaestin. Dorf",
+    "short_description": "palästin. Dorf an der Straße von Jerusalem nach Nabulus",
     "no_creative_height": true,
     "chapters": [
       {
@@ -143080,6 +143083,7 @@
     "next": "Lex Furia (leges Furiae)",
     "redirect": "Sponsio",
     "proof_read": 3,
+    "short_description": "s. III A 1855,10ff.",
     "chapters": [
       {
         "start": 155,
@@ -143422,7 +143426,7 @@
     "previous": "Lex Licinia 9",
     "next": "Lex Licinnia",
     "proof_read": 3,
-    "short_description": "L. L. sumptuaria",
+    "short_description": "L. L. sumptuaria über Kosten und Aufwendungen",
     "no_creative_height": true,
     "chapters": [
       {
@@ -143877,6 +143881,7 @@
     "next": "Lex Poetelia Papiria",
     "redirect": "Lex Plautia 5",
     "proof_read": 3,
+    "short_description": "s. L. Plautia Nr. 5 vgl. L. Lutatia de vi",
     "chapters": [
       {
         "start": 156,
@@ -147897,7 +147902,7 @@
   {
     "lemma": "Makedonia",
     "previous": "Makareus 6",
-    "next": "Makedoniarches",
+    "next": "Μακεδονιάρχης",
     "proof_read": 3,
     "short_description": "nordgriechische Landschaft",
     "wp_link": "w:de:Makedonien (antikes Königreich)",
@@ -147915,9 +147920,10 @@
     }
   },
   {
-    "lemma": "Makedoniarches",
+    "lemma": "Μακεδονιάρχης",
     "previous": "Makedonia",
     "next": "Makoraba",
+    "sort_key": "Makedoniarches",
     "proof_read": 3,
     "short_description": "Beamter des makedonischen Koinon in der späteren Kaiserzeit",
     "no_creative_height": true,
@@ -147934,7 +147940,7 @@
   },
   {
     "lemma": "Makoraba",
-    "previous": "Makedoniarches",
+    "previous": "Μακεδονιάρχης",
     "next": "Μακραβανδῶν",
     "proof_read": 3,
     "short_description": "arabische Stadt",
@@ -155233,6 +155239,7 @@
     "next": "Messos",
     "redirect": true,
     "proof_read": 3,
+    "short_description": "P. M. Saturninus, kaiserl. Prokurator in der 1. H. des 3. Jh. n. Chr., Vater",
     "chapters": [
       {
         "start": 169,
@@ -155398,7 +155405,7 @@
   {
     "lemma": "Metilius 19",
     "previous": "Metilius 11",
-    "next": "Metretes A.1.",
+    "next": "Μετρητής A.1.",
     "proof_read": 3,
     "short_description": "P. M. (Sabinus?) Nepos, cos. suff. 103 n. Chr., frater Arvalis (?)",
     "no_creative_height": true,
@@ -155414,9 +155421,10 @@
     }
   },
   {
-    "lemma": "Metretes A.1.",
+    "lemma": "Μετρητής A.1.",
     "previous": "Metilius 19",
-    "next": "Metretes A.2.",
+    "next": "Μετρητής A.2.",
+    "sort_key": "Metretes A.1.",
     "proof_read": 3,
     "short_description": "Amtsdiener der Metronomoi in Athen",
     "no_creative_height": true,
@@ -155432,9 +155440,10 @@
     }
   },
   {
-    "lemma": "Metretes A.2.",
-    "previous": "Metretes A.1.",
-    "next": "Metretes A.3.",
+    "lemma": "Μετρητής A.2.",
+    "previous": "Μετρητής A.1.",
+    "next": "Μετρητής A.3.",
+    "sort_key": "Metretes A.2.",
     "proof_read": 3,
     "short_description": "der Feldmesser = Mensor",
     "no_creative_height": true,
@@ -155450,9 +155459,10 @@
     }
   },
   {
-    "lemma": "Metretes A.3.",
-    "previous": "Metretes A.2.",
-    "next": "Metretes A.4.",
+    "lemma": "Μετρητής A.3.",
+    "previous": "Μετρητής A.2.",
+    "next": "Μετρητής A.4.",
+    "sort_key": "Metretes A.3.",
     "proof_read": 3,
     "short_description": "griechische Maßeinheit und Meßgerät für Flüssigkeiten",
     "no_creative_height": true,
@@ -155468,9 +155478,10 @@
     }
   },
   {
-    "lemma": "Metretes A.4.",
-    "previous": "Metretes A.3.",
-    "next": "Metretes A.5.",
+    "lemma": "Μετρητής A.4.",
+    "previous": "Μετρητής A.3.",
+    "next": "Μετρητής A.5.",
+    "sort_key": "Metretes A.4.",
     "proof_read": 3,
     "short_description": "griechische Gefäßbezeichnung",
     "no_creative_height": true,
@@ -155486,9 +155497,10 @@
     }
   },
   {
-    "lemma": "Metretes A.5.",
-    "previous": "Metretes A.4.",
-    "next": "Metretes B.1.",
+    "lemma": "Μετρητής A.5.",
+    "previous": "Μετρητής A.4.",
+    "next": "Μετρητής B.1.",
+    "sort_key": "Metretes A.5.",
     "proof_read": 3,
     "short_description": "Spitzname eines Zechers bei Athenaios",
     "no_creative_height": true,
@@ -155504,9 +155516,10 @@
     }
   },
   {
-    "lemma": "Metretes B.1.",
-    "previous": "Metretes A.5.",
-    "next": "Metretes B.2.",
+    "lemma": "Μετρητής B.1.",
+    "previous": "Μετρητής A.5.",
+    "next": "Μετρητής B.2.",
+    "sort_key": "Metretes B.1.",
     "proof_read": 3,
     "short_description": "Metreta, griechisch-römische Maßeinheit",
     "no_creative_height": true,
@@ -155522,9 +155535,10 @@
     }
   },
   {
-    "lemma": "Metretes B.2.",
-    "previous": "Metretes B.1.",
+    "lemma": "Μετρητής B.2.",
+    "previous": "Μετρητής B.1.",
     "next": "Metrobios 3",
+    "sort_key": "Metretes B.2.",
     "proof_read": 3,
     "short_description": "römische Gefäßbezeichnung",
     "no_creative_height": true,
@@ -155541,7 +155555,7 @@
   },
   {
     "lemma": "Metrobios 3",
-    "previous": "Metretes B.2.",
+    "previous": "Μετρητής B.2.",
     "next": "Metrodoros 5a",
     "proof_read": 3,
     "short_description": "siegreicher Schauspieler bei den Museia zu Thespiai um 160 n. Chr.",
@@ -155671,7 +155685,6 @@
     "lemma": "Metropolis a",
     "previous": "Metrodoros 26",
     "next": "Metropolis 7",
-    "sort_key": "Metropolis 0",
     "proof_read": 3,
     "short_description": "staatsrechtlich für die Hauptstädte der Gaue im griech.-röm. Ägypten",
     "no_creative_height": true,
@@ -155870,9 +155883,9 @@
     "lemma": "Milesios a",
     "previous": "Milbe",
     "next": "Miletos 1",
-    "sort_key": "Milesios 0",
     "redirect": "Antiochos 35",
     "proof_read": 3,
+    "short_description": "Offizier Antiochos' XII. (I 2485 Nr. 35)",
     "chapters": [
       {
         "start": 169,
@@ -157959,7 +157972,7 @@
   {
     "lemma": "Myrtuntion 2",
     "previous": "Myrto a",
-    "next": "Mysokaras limen",
+    "next": "Μυσοκάρας λιμήν",
     "proof_read": 3,
     "short_description": "Lagune des ion. Meeres zwischen Leukas und dem ambrak. Golf",
     "no_creative_height": true,
@@ -157975,9 +157988,10 @@
     }
   },
   {
-    "lemma": "Mysokaras limen",
+    "lemma": "Μυσοκάρας λιμήν",
     "previous": "Myrtuntion 2",
     "next": "Mysokarax",
+    "sort_key": "Mysokaras limen",
     "proof_read": 3,
     "short_description": "mauretanischer Hafen",
     "no_creative_height": true,
@@ -157994,7 +158008,7 @@
   },
   {
     "lemma": "Mysokarax",
-    "previous": "Mysokaras limen",
+    "previous": "Μυσοκάρας λιμήν",
     "next": "Mysta",
     "proof_read": 3,
     "short_description": "mauretanischer Hafen",
@@ -158514,7 +158528,7 @@
   {
     "lemma": "Nebukadnezar",
     "previous": "Nebridius 6",
-    "next": "Nechreoi",
+    "next": "Νέχρεοι",
     "redirect": true,
     "proof_read": 3,
     "short_description": "babylonischer Herrscher 605–562 v. Chr.",
@@ -158534,9 +158548,10 @@
     }
   },
   {
-    "lemma": "Nechreoi",
+    "lemma": "Νέχρεοι",
     "previous": "Nebukadnezar",
     "next": "Nectabus",
+    "sort_key": "Nechreoi",
     "proof_read": 3,
     "short_description": "indisches Volk",
     "no_creative_height": true,
@@ -158553,7 +158568,7 @@
   },
   {
     "lemma": "Nectabus",
-    "previous": "Nechreoi",
+    "previous": "Νέχρεοι",
     "next": "Nectaridus",
     "proof_read": 3,
     "short_description": "Bischof des phoinik. Ptolemais, am Konzil von Konstantinopel 381 n. Chr.",
@@ -160329,7 +160344,7 @@
   {
     "lemma": "Nomius 2",
     "previous": "Nomia 1",
-    "next": "Nomographoi",
+    "next": "Νομογράφοι",
     "proof_read": 3,
     "short_description": "syrischer Pantomime 1. Jh. n. Chr.",
     "no_creative_height": true,
@@ -160345,9 +160360,10 @@
     }
   },
   {
-    "lemma": "Nomographoi",
+    "lemma": "Νομογράφοι",
     "previous": "Nomius 2",
     "next": "Nomokanon",
+    "sort_key": "Nomographoi",
     "proof_read": 3,
     "short_description": "Kommission zur Aufzeichnung von Gesetzen",
     "no_creative_height": true,
@@ -160364,7 +160380,7 @@
   },
   {
     "lemma": "Nomokanon",
-    "previous": "Nomographoi",
+    "previous": "Νομογράφοι",
     "next": "Nomothetai",
     "proof_read": 3,
     "short_description": "orientalische Kanonessammlungen",
@@ -160402,7 +160418,6 @@
     "lemma": "Ad Nonas",
     "previous": "Nomothetai",
     "next": "Nonius 8a",
-    "sort_key": "Nonas",
     "proof_read": 3,
     "short_description": "etrurische Station an der Via Aurelia",
     "no_creative_height": true,
@@ -160550,7 +160565,25 @@
   {
     "lemma": "Nonum, ad 5",
     "previous": "Nonius 57a",
+    "proof_read": 3,
+    "short_description": "Station in Moesia superior",
+    "no_creative_height": true,
+    "chapters": [
+      {
+        "start": 175,
+        "end": 175,
+        "author": "Hans Gärtner."
+      }
+    ],
+    "history": {
+      "3": "240411"
+    }
+  },
+  {
+    "lemma": "ad Nonum 5",
+    "previous": "Nonius 57a",
     "next": "Noracus",
+    "sort_key": "Nonum, ad 5",
     "proof_read": 3,
     "short_description": "Station in Moesia superior",
     "no_creative_height": true,
@@ -160567,7 +160600,7 @@
   },
   {
     "lemma": "Noracus",
-    "previous": "Nonum, ad 5",
+    "previous": "ad Nonum 5",
     "next": "Norbanus 1a",
     "proof_read": 3,
     "short_description": "angebliche pannonische Stadt",
@@ -181460,7 +181493,7 @@
     "previous": "Sablones",
     "next": "Sacciacus",
     "proof_read": 3,
-    "short_description": "Name eines Bannes in einer merowingischen Urkunde 615 n. Chr.",
+    "short_description": "ein Bann in merowingischer Urkunde 615 n. Chr.",
     "no_creative_height": true,
     "chapters": [
       {
@@ -181982,7 +182015,7 @@
     "previous": "Salona 1",
     "next": "Salona 3",
     "proof_read": 3,
-    "short_description": "Ort bei Bithynion",
+    "short_description": "Ort bei Bithynion, berühmter Käse",
     "no_creative_height": true,
     "chapters": [
       {
@@ -182840,7 +182873,7 @@
     "previous": "Sarmizegethusa",
     "next": "Saros 1",
     "proof_read": 3,
-    "short_description": "Germ. Lampentöpfer um das J. 100 n. Chr.",
+    "short_description": "germanischer Lampentöpfer um 100 n. Chr.",
     "no_creative_height": true,
     "chapters": [
       {
@@ -182949,7 +182982,7 @@
     "previous": "Sarra 1",
     "next": "Sarta",
     "proof_read": 3,
-    "short_description": "Aquitan. Ort im Gebiet der Santoni",
+    "short_description": "aquitan. Ort im Gebiet der Santoni",
     "no_creative_height": true,
     "chapters": [
       {
@@ -183827,7 +183860,7 @@
     "previous": "Schwimmen",
     "next": "Scotinus",
     "proof_read": 3,
-    "short_description": "Ort im oberen Savetal?, s. Carniola, Carneola",
+    "short_description": "Ort im oberen Savetal? s. Carniola, Carneola",
     "no_creative_height": true,
     "chapters": [
       {
@@ -185120,7 +185153,7 @@
     "previous": "Semeleios",
     "next": "Semiramis 1",
     "proof_read": 3,
-    "short_description": "Nymphe",
+    "short_description": "Nymphe am Goldenen Horn",
     "no_creative_height": true,
     "chapters": [
       {
@@ -187025,6 +187058,7 @@
     "previous": "Seuthopolis",
     "next": "Sexi",
     "proof_read": 3,
+    "short_description": "Ort im oberen Savetal (?)",
     "no_creative_height": true,
     "chapters": [
       {
@@ -190464,7 +190498,7 @@
     "next": "Symmacharii",
     "sort_key": "Symbolaiographos",
     "proof_read": 3,
-    "short_description": "der Privatnotar im byzantinischen Aegypten",
+    "short_description": "Symbolaiographos, der Privatnotar im byzantinischen Aegypten",
     "no_creative_height": true,
     "chapters": [
       {
@@ -193226,7 +193260,7 @@
     "next": "Thisoa 1",
     "sort_key": "Thisamatai",
     "proof_read": 3,
-    "short_description": "Volk zwischen Hypanis und Borysthenes in Skythien",
+    "short_description": "Thisamatai, Volk zwischen Hypanis und Borysthenes in Skythien",
     "wd_link": "d:Q12166710",
     "no_creative_height": true,
     "chapters": [
