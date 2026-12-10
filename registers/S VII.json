@@ -4149,7 +4149,7 @@
   {
     "lemma": "Lex (plebiscitum) de fenore semunciario",
     "previous": "Lex Fannia",
-    "next": "Lex Flaminia 1",
+    "next": "Lex Fufia 1",
     "proof_read": 0,
     "chapters": [
       {
@@ -4164,6 +4164,7 @@
   },
   {
     "lemma": "Lex Fufia 1",
+    "previous": "Lex (plebiscitum) de fenore semunciario",
     "next": "Lex Furia (leges Furiae)",
     "proof_read": 2,
     "short_description": "das Gesetz über die Obnuntiation",
@@ -4498,7 +4499,6 @@
   {
     "lemma": "Lex Licinia 10",
     "previous": "Lex Licinia 9",
-    "next": "Lex Lucretia de agro Campano",
     "proof_read": 0,
     "short_description": "L. L. sumptuaria über Kosten und Aufwendungen",
     "chapters": [
@@ -4514,6 +4514,7 @@
   },
   {
     "lemma": "Lex Licinia sumptuaria",
+    "previous": "Lex Licinia 9",
     "next": "Lex Licinia 10",
     "proof_read": 0,
     "chapters": [
@@ -4524,8 +4525,7 @@
       }
     ],
     "history": {
-      "0": "261206",
-      "1": "261207"
+      "0": "261209"
     }
   },
   {
@@ -4892,8 +4892,7 @@
       }
     ],
     "history": {
-      "0": "261204",
-      "1": "261207"
+      "0": "261209"
     }
   },
   {
@@ -6319,6 +6318,8 @@
     "next": "Moschos 6",
     "proof_read": 0,
     "short_description": "griechische Schicksalsgottheit",
+    "wp_link": "w:de:Moiren",
+    "wd_link": "d:Q180287",
     "chapters": [
       {
         "start": 494,
@@ -7643,13 +7644,18 @@
     "lemma": "Nymphia",
     "previous": "Nympheuomene",
     "next": "Nymphidius 5a",
+    "proof_read": 0,
+    "short_description": "Epiklese der Aphrodite",
     "chapters": [
       {
         "start": 679,
         "end": 680,
         "author": "Johanna Schmidt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Nymphidius 5a",
@@ -7729,7 +7735,7 @@
   {
     "lemma": "Obadus",
     "previous": "Oaxios",
-    "next": "Obbanes chorion",
+    "next": "Ὀββάνης χωρίον",
     "proof_read": 2,
     "short_description": "Praepositus regni des Vandalenkönigs Hunericus",
     "no_creative_height": true,
@@ -7745,28 +7751,39 @@
     }
   },
   {
-    "lemma": "Obbanes chorion",
+    "lemma": "Ὀββάνης χωρίον",
     "previous": "Obadus",
     "next": "Obodianos",
-    "short_description": "Syr. Ort",
+    "sort_key": "Obbanes chorion",
+    "proof_read": 0,
+    "short_description": "syrischer Ort",
     "chapters": [
       {
         "start": 680,
-        "author": "Honigmann"
+        "end": 680,
+        "author": "Honigmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Obodianos",
-    "previous": "Obbanes chorion",
+    "previous": "Ὀββάνης χωρίον",
     "next": "Obrimoderkes",
-    "short_description": "Vornehmer Antiochener im 4. Jh. n. Chr., Sohn des Argyrios",
+    "proof_read": 0,
+    "short_description": "vornehmer Antiochener 4. Jh. n. Chr., Sohn des Argyrios",
     "chapters": [
       {
         "start": 680,
-        "author": "Kruse"
+        "end": 681,
+        "author": "W. Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Obrimoderkes",
@@ -7789,7 +7806,7 @@
   {
     "lemma": "Obrimopatre",
     "previous": "Obrimoderkes",
-    "next": "Obrimos a",
+    "next": "Obrimos 3",
     "proof_read": 2,
     "short_description": "Epiklese der Athena",
     "no_creative_height": true,
@@ -7806,8 +7823,6 @@
   },
   {
     "lemma": "Obrimos a",
-    "previous": "Obrimopatre",
-    "next": "Obrimos 3",
     "sort_key": "Obrimos 0",
     "proof_read": 2,
     "short_description": "Epiklese des Ares und des Ammon",
@@ -7825,19 +7840,23 @@
   },
   {
     "lemma": "Obrimos 3",
-    "previous": "Obrimos a",
-    "next": "Obrimothymos",
+    "previous": "Obrimopatre",
+    "next": "Obrimos a",
+    "proof_read": 0,
+    "short_description": "Bischof von Korakesion",
     "chapters": [
       {
         "start": 681,
         "end": 681,
-        "author": "gr. Kruse."
+        "author": "W. Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Obrimothymos",
-    "previous": "Obrimos 3",
     "next": "Obrimotoxos",
     "proof_read": 2,
     "short_description": "Epiklese mehrerer Gottheiten",
@@ -7875,81 +7894,120 @@
     "lemma": "Occaraba",
     "previous": "Obrimotoxos",
     "next": "Occupatio",
-    "short_description": "Station an der Straße Apameia-Palmyra",
+    "proof_read": 0,
+    "short_description": "Station an der Straße Apameia - Palmyra",
     "chapters": [
       {
         "start": 681,
-        "author": "Honigmann"
+        "end": 682,
+        "author": "Honigmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Occupatio",
     "previous": "Occaraba",
     "next": "Oceanus 2",
-    "short_description": "Die Aneignung",
+    "proof_read": 0,
+    "short_description": "die Aneignung",
     "chapters": [
       {
         "start": 682,
-        "author": "Kaser"
+        "end": 691,
+        "author": "M. Kaser."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Oceanus 2",
     "previous": "Occupatio",
     "next": "Oceanus 3",
+    "proof_read": 0,
     "short_description": "Mittelsmann des Symmachus in Afrika",
     "chapters": [
       {
         "start": 691,
-        "author": "Enßlin"
+        "end": 691,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Oceanus 3",
     "previous": "Oceanus 2",
-    "short_description": "Briefadressat des Augustinus und Hieronymus zu Ende des 4. Jh. n. Chr.,",
+    "next": "Oche",
+    "proof_read": 0,
+    "short_description": "Briefadressat des Augustinus und Hieronymus 4. Jh. n. Chr.",
     "chapters": [
       {
         "start": 691,
-        "author": "Enßlin"
+        "end": 691,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Oche",
+    "previous": "Oceanus 3",
+    "next": "Ochus",
+    "proof_read": 0,
+    "short_description": "euboiisches Gebirge",
     "chapters": [
       {
         "start": 691,
         "end": 692,
         "author": "Johanna Schmidt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Ochus",
+    "previous": "Oche",
     "next": "Ochyroma",
-    "short_description": "Herulerkönig in der 1.H. des 6. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Herulerkönig 6. Jh. n. Chr.",
     "chapters": [
       {
         "start": 692,
-        "author": "Enßlin"
+        "end": 692,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Ochyroma",
     "previous": "Ochus",
     "next": "Octacuscum",
-    "short_description": "Späterer Name der Burg des rhod. Ialysos",
+    "proof_read": 0,
+    "short_description": "späterer Name der Burg des rhodischen Ialysos",
     "chapters": [
       {
         "start": 692,
-        "author": "Kirsten"
+        "end": 693,
+        "author": "E. Kirsten."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octacuscum",
@@ -7973,25 +8031,35 @@
     "lemma": "Octar",
     "previous": "Octacuscum",
     "next": "Octaviana",
-    "short_description": "Hunnenkönig in der 1. H. des 5. Jh. n. Chr., Onkel des Attila (II 2241), Bruder",
+    "proof_read": 0,
+    "short_description": "Hunnenkönig 5. Jh. n. Chr., Onkel des Attila",
     "chapters": [
       {
         "start": 693,
-        "author": "Enßlin"
+        "end": 693,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octaviana",
     "previous": "Octar",
     "next": "Octavianus 4",
-    "short_description": "Varia O., Gattin des Aurelius Theodorus (V A 1893 Nr. 54)",
+    "proof_read": 0,
+    "short_description": "Varia O., Gattin des Aurelius Theodorus",
     "chapters": [
       {
         "start": 693,
-        "author": "Enßlin"
+        "end": 693,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octavianus 4",
@@ -8031,13 +8099,18 @@
     "lemma": "Octavianus 6",
     "previous": "Octavianus 5",
     "next": "Octavianus 7",
-    "short_description": "Rufinus O., Corrector von Lukanien und Bruttien im J. 313 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Rufinus O., Corrector von Lukanien und Bruttien 313 n. Chr.",
     "chapters": [
       {
         "start": 693,
-        "author": "Enßlin"
+        "end": 694,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octavianus 7",
@@ -8061,13 +8134,18 @@
     "lemma": "Octavianus 8",
     "previous": "Octavianus 7",
     "next": "Octavianus 9",
-    "short_description": "Clodius O., Prokonsul der Provinz Africa im J. 363 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Clodius O., Prokonsul der Provinz Africa 363 n. Chr.",
     "chapters": [
       {
         "start": 694,
-        "author": "Enßlin"
+        "end": 694,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octavianus 9",
@@ -8091,68 +8169,86 @@
     "lemma": "Octavianus 10",
     "previous": "Octavianus 9",
     "next": "Octavianus 11",
-    "short_description": "Octavi [anus?], c.v. et v. i., patricius zu Ende des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Octavi[anus?], v. c. et v. i., patricius 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 694,
-        "author": "Enßlin"
+        "end": 694,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octavianus 11",
     "previous": "Octavianus 10",
-    "next": "Octavianus 11a",
-    "short_description": "O. von Numidien, kath. Bischof, Teilnehmer an dem Religionsgespräch von",
+    "next": "Octavianus 11aaa",
+    "proof_read": 0,
+    "short_description": "O. von Numidien, kath. Bischof, am Religionsgespräch Karthago 411 n. Chr.",
     "chapters": [
       {
         "start": 694,
-        "author": "Enßlin"
+        "end": 694,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octavianus 11a",
-    "previous": "Octavianus 11",
-    "next": "Octavianus 11aa",
-    "sort_key": "Octavianus 11a2",
-    "short_description": "Afrikan. Bischof z.Zt. der Synode von Karthago im J. 416 n. Chr. vgl. O. Nr. 11",
+    "proof_read": 0,
+    "short_description": "afrikanischer Bischof zur Zeit der Synode von Karthago 416 n. Chr.",
     "chapters": [
       {
         "start": 694,
-        "author": "Enßlin"
+        "end": 695,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octavianus 11aa",
-    "previous": "Octavianus 11a",
-    "next": "Octavianus 11aaa",
-    "sort_key": "Octavianus 11a1",
-    "short_description": "Apparitor comitis Africae beim Religionsgespräch von Karthago im J. 411 n. Chr.",
+    "previous": "Octavianus 11aaa",
+    "proof_read": 0,
+    "short_description": "Apparitor comitis Africae beim Religionsgespräch von Karthago 411 n. Chr.",
     "chapters": [
       {
         "start": 694,
-        "author": "Enßlin"
+        "end": 694,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octavianus 11aaa",
-    "previous": "Octavianus 11aa",
-    "next": "Octavianus 12",
-    "sort_key": "Octavianus 11a0",
-    "short_description": "O. von Africa proconsularis, kath. Bischof, Teilnehmer an dem Religionsgespräch",
+    "previous": "Octavianus 11",
+    "proof_read": 0,
+    "short_description": "O. von Africa proconsularis, kath. Bischof, Karthago im J. 411 n. Chr",
     "chapters": [
       {
         "start": 694,
-        "author": "Enßlin"
+        "end": 694,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octavianus 12",
-    "previous": "Octavianus 11aaa",
+    "previous": "Octavianus 11a",
     "next": "Octavianus 13",
     "proof_read": 2,
     "short_description": "röm. Presbyter, Teilnehmer an der röm. Synode 502 n. Chr.",
@@ -8190,13 +8286,18 @@
     "lemma": "Octavius 8a",
     "previous": "Octavianus 13",
     "next": "Octavius 8b",
-    "short_description": "Afrikan. Bischof z.Zt. der Synode von Karthago im J. 416 n. Chr. = O.,",
+    "proof_read": 0,
+    "short_description": "afrikan. Bischof zur Zeit der Synode von Karthago 416 n. Chr.",
     "chapters": [
       {
         "start": 695,
-        "author": "Enßlin"
+        "end": 695,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Octavius 8b",
@@ -8256,14 +8357,18 @@
     "lemma": "ad Octavum 2",
     "previous": "Octavius 98",
     "next": "ad Octavum 3",
-    "sort_key": "Octavum 2",
+    "proof_read": 0,
     "short_description": "Station an der via Flaminia",
     "chapters": [
       {
         "start": 695,
-        "author": "Philipp"
+        "end": 695,
+        "author": "Philipp."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "ad Octavum 3",
@@ -8363,39 +8468,57 @@
     "lemma": "Ὄγδαιμοι",
     "previous": "Odyssee",
     "next": "Ogiplosioi",
-    "short_description": "Aegypt. Volk",
+    "sort_key": "Ogdaimoi",
+    "proof_read": 0,
+    "short_description": "Ogdaimoi, ägyptisches Volk",
     "chapters": [
       {
         "start": 768,
-        "author": "Windberg"
+        "end": 768,
+        "author": "Windberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Ogiplosioi",
     "previous": "Ὄγδαιμοι",
     "next": "Oichalia 4",
-    "short_description": "Unbekanntes afrikan. Volk im Süden des Triton-(VII A 305 Nr. 5) Sees",
+    "proof_read": 0,
+    "short_description": "unbekanntes afrikanisches Volk im Süden des Triton-Sees",
     "chapters": [
       {
         "start": 768,
-        "author": "Windberg"
+        "end": 768,
+        "author": "Windberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Oichalia 4",
     "previous": "Ogiplosioi",
-    "short_description": "Aitol. Stadt",
+    "next": "Oidipus",
+    "proof_read": 0,
+    "short_description": "aitolische Stadt",
     "chapters": [
       {
         "start": 769,
-        "author": "Kirsten"
+        "end": 769,
+        "author": "E. Kirsten."
       }
-    ]
+    ],
+    "history": {
+      "0": "261208"
+    }
   },
   {
     "lemma": "Oidipus",
+    "previous": "Oichalia 4",
     "chapters": [
       {
         "start": 769,
