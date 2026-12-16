@@ -1613,13 +1613,19 @@
     "lemma": "Hermeias 15",
     "previous": "Herculea aqua",
     "next": "Hermippos 13",
-    "short_description": "Att. Bildhauer, Sohn des Anthesterios",
+    "proof_read": 1,
+    "short_description": "attischer Bildhauer, Sohn des Anthesterios",
     "chapters": [
       {
         "start": 179,
-        "author": "Lippold, Georg"
+        "end": 179,
+        "author": "Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214",
+      "1": "261215"
+    }
   },
   {
     "lemma": "Hermippos 13",
@@ -1641,55 +1647,90 @@
   {
     "lemma": "Herophilos 4",
     "previous": "Hermippos 13",
+    "next": "Heuschrecke",
+    "proof_read": 1,
+    "short_description": "H. von Chalkedon, Arzt im 4./3. Jh. v. Chr.",
+    "wp_link": "w:de:Herophilos von Chalkedon",
+    "ws_link": "s:it:Autore:Erofilo",
+    "wd_link": "d:Q312500",
     "chapters": [
       {
         "start": 179,
+        "end": 179,
         "author": "Hans Gossen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214",
+      "1": "261215"
+    }
   },
   {
     "lemma": "Heuschrecke",
+    "previous": "Herophilos 4",
+    "next": "Hieromnemon 1a",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 179,
         "end": 181,
         "author": "Hans Gossen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Hieromnemon 1a",
+    "previous": "Heuschrecke",
+    "next": "Hilaon",
+    "proof_read": 0,
+    "short_description": "von Kydathenai, siegreicher Schauspieler bei mehreren Lenaia",
     "chapters": [
       {
         "start": 181,
+        "end": 182,
         "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Hilaon",
+    "previous": "Hieromnemon 1a",
     "next": "Hippothontis",
-    "short_description": "Griech. Halbgott, Sohn des Poseidon",
+    "proof_read": 0,
+    "short_description": "griech. Halbgott, Sohn des Poseidon",
     "chapters": [
       {
         "start": 182,
-        "author": "Wüst"
+        "end": 182,
+        "author": "Ernst Wüst."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Hippothontis",
     "previous": "Hilaon",
     "next": "Ὁμόλη 1",
-    "short_description": "Att. Phyle/ Spaltenangaben: 922",
+    "proof_read": 0,
+    "short_description": "attische Phyle",
     "chapters": [
       {
         "start": 182,
         "end": 186,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Ὁμόλη 1",
@@ -1749,60 +1790,85 @@
     "lemma": "Hymenaios 2",
     "previous": "Ὁμόλιον",
     "next": "Hypokrites",
-    "short_description": "H. von Kios, Bildhauer um das J. 220 v. Chr.",
+    "proof_read": 0,
+    "short_description": "von Kios, Bildhauer um 220 v. Chr.",
     "chapters": [
       {
         "start": 187,
-        "author": "Lippold, Georg"
+        "end": 187,
+        "author": "Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Hypokrites",
     "previous": "Hymenaios 2",
-    "short_description": "Der Schauspieler",
+    "next": "Ichneumon",
+    "proof_read": 0,
+    "short_description": "der Schauspieler",
     "chapters": [
       {
         "start": 187,
         "end": 232,
-        "author": "Schneider, K[arl]"
+        "author": "K. Schneider."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Ichneumon",
+    "previous": "Hypokrites",
     "next": "Johannisbrot",
-    "short_description": "Das Raubtier",
+    "proof_read": 0,
+    "short_description": "das Raubtier",
     "chapters": [
       {
         "start": 233,
-        "author": "Gossen"
+        "end": 233,
+        "author": "Hans Gossen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Johannisbrot",
     "previous": "Ichneumon",
     "next": "Iphthimis",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 233,
         "end": 234,
-        "author": "Gossen"
+        "author": "Hans Gossen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Iphthimis",
     "previous": "Johannisbrot",
     "next": "Iulia aqua",
+    "proof_read": 0,
+    "short_description": "ägyptisches Festtagsdatum (?)",
     "chapters": [
       {
         "start": 234,
         "end": 236,
-        "author": "Böker"
+        "author": "Böker."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Iulia aqua",

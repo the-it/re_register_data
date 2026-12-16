@@ -3666,11 +3666,18 @@
     "lemma": "Lex Antia",
     "previous": "Lex Aemilia 4",
     "next": "Lex Antistia",
+    "proof_read": 0,
+    "short_description": "L. A. sumptuaria",
     "chapters": [
       {
-        "start": 381
+        "start": 382,
+        "end": 382,
+        "author": "Adolf Berger."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Lex Antistia",
@@ -3901,12 +3908,21 @@
     "lemma": "Leges Corneliae 2",
     "previous": "Leges colonicae",
     "next": "Leges Corneliae 3",
+    "sort_key": "Lex Corneliae 2",
+    "proof_read": 0,
+    "short_description": "Gesetze des Dictators L. Cornelius Sulla",
+    "wp_link": "w:de:Leges Corneliae",
+    "wd_link": "d:Q1812526",
     "chapters": [
       {
         "start": 384,
+        "end": 384,
         "author": "Adolf Berger."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Leges Corneliae 3",
@@ -4539,7 +4555,7 @@
   {
     "lemma": "Lex Licinia 10",
     "previous": "Lex Licinia 9",
-    "next": "Lex Lucretia de agro Campano",
+    "next": "Lex Licinnia",
     "proof_read": 0,
     "short_description": "L. L. sumptuaria über Kosten und Aufwendungen",
     "chapters": [
@@ -4555,15 +4571,24 @@
   },
   {
     "lemma": "Lex Licinnia",
+    "previous": "Lex Licinia 10",
+    "next": "Lex Lucretia de agro Campano",
+    "proof_read": 0,
+    "short_description": "de actione communi dividundo",
     "chapters": [
       {
         "start": 399,
+        "end": 399,
         "author": "Adolf Berger."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Lex Lucretia de agro Campano",
+    "previous": "Lex Licinnia",
     "next": "Lex Lutatia de vi",
     "sort_key": "Lex Lucretia de agro campano",
     "proof_read": 2,
@@ -7907,7 +7932,6 @@
   },
   {
     "lemma": "Obrimos a",
-    "next": "Obrimothymos",
     "sort_key": "Obrimos 0",
     "proof_read": 2,
     "short_description": "Epiklese des Ares und des Ammon",
@@ -7925,6 +7949,7 @@
   },
   {
     "lemma": "Obrimos 3",
+    "previous": "Obrimopatre",
     "next": "Obrimos a",
     "proof_read": 0,
     "short_description": "Bischof von Korakesion",
@@ -9706,7 +9731,7 @@
     "lemma": "Pescennius 2",
     "previous": "Persius 5",
     "next": "Petra 7a",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Imp. Caes. C. P. Niger Iustus Aug., Gegenkaiser des Septimius Severus",
     "wp_link": "w:de:Pescennius Niger",
     "wd_link": "d:Q201053",
@@ -9718,7 +9743,8 @@
       }
     ],
     "history": {
-      "0": "261211"
+      "0": "261211",
+      "1": "261215"
     }
   },
   {
@@ -9968,7 +9994,7 @@
     "lemma": "Phillidas 2",
     "previous": "Philanthropon",
     "next": "Receptum nautarum",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "aitolischer Stratege 219/8 v. Chr.",
     "chapters": [
       {
@@ -9978,14 +10004,15 @@
       }
     ],
     "history": {
-      "0": "261211"
+      "0": "261211",
+      "1": "261215"
     }
   },
   {
     "lemma": "Receptum nautarum",
     "previous": "Phillidas 2",
     "next": "Rente",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "die Haftpflicht der Seeleute",
     "chapters": [
       {
@@ -9995,14 +10022,15 @@
       }
     ],
     "history": {
-      "0": "261211"
+      "0": "261211",
+      "1": "261215"
     }
   },
   {
     "lemma": "Rente",
     "previous": "Receptum nautarum",
     "next": "Reurecht",
-    "proof_read": 0,
+    "proof_read": 1,
     "chapters": [
       {
         "start": 1035,
@@ -10011,7 +10039,8 @@
       }
     ],
     "history": {
-      "0": "261211"
+      "0": "261211",
+      "1": "261215"
     }
   },
   {
@@ -10245,7 +10274,7 @@
     "lemma": "Rufellius",
     "previous": "Roxolani",
     "next": "Rufus 8a",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "L. R. Severus, IIvir quinquennalis in Fanum Fortunae unter Kaiser Claudius",
     "chapters": [
       {
@@ -10255,7 +10284,8 @@
       }
     ],
     "history": {
-      "0": "261212"
+      "0": "261212",
+      "1": "261215"
     }
   },
   {
@@ -10333,7 +10363,7 @@
     "lemma": "Sachverständiger",
     "previous": "Ῥυμμός",
     "next": "σακκηγία",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Nomikos",
     "chapters": [
       {
@@ -10343,7 +10373,8 @@
       }
     ],
     "history": {
-      "0": "261212"
+      "0": "261212",
+      "1": "261215"
     }
   },
   {
@@ -10493,6 +10524,7 @@
   {
     "lemma": "Scutarius 2",
     "previous": "Scalptor",
+    "next": "Sedatius 1",
     "sort_key": "Scutarius 2",
     "proof_read": 0,
     "short_description": "richtig: Scrutarius, evocatus Augusti in Rom",
@@ -10547,16 +10579,24 @@
   {
     "lemma": "Selleeis 3",
     "previous": "Sedatius 1",
-    "short_description": "El. Fluß. vgl. Ephyre Nr. 2",
+    "next": "Σημαλέος",
+    "proof_read": 0,
+    "short_description": "Früherer Name des Flußes Ladon in Elis",
     "chapters": [
       {
         "start": 1203,
-        "author": "Honigmann"
+        "end": 1203,
+        "author": "Honigmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
-    "lemma": "Semaleos",
+    "lemma": "Σημαλέος",
+    "previous": "Selleeis 3",
+    "next": "Semeleios",
     "chapters": [
       {
         "start": 1204,
@@ -10566,14 +10606,20 @@
   },
   {
     "lemma": "Semeleios",
+    "previous": "Σημαλέος",
     "next": "Semiramis 1",
+    "proof_read": 0,
     "short_description": "Beiname des Dionysos",
     "chapters": [
       {
         "start": 1204,
-        "author": "Schmidt"
+        "end": 1204,
+        "author": "Johanna Schmidt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Semiramis 1",
@@ -10616,18 +10662,22 @@
   {
     "lemma": "Skopas 6",
     "previous": "Skopas 5",
-    "next": "Sempronius 60a",
-    "short_description": "S. von Trichonion, aitol. Stratege in der 2.H. des 3. Jh. v. Chr., später in",
+    "next": "Smaragd",
+    "proof_read": 0,
+    "short_description": "S. von Trichonion, aitolischer Stratege 3. Jh. v. Chr.",
     "chapters": [
       {
         "start": 1211,
-        "author": "Dumrese"
+        "end": 1217,
+        "author": "Dumrese."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Sempronius 60a",
-    "previous": "Skopas 6",
     "next": "Severinius",
     "proof_read": 2,
     "short_description": "Ingenuus, Prokurator der Provinz Dacia Porolissensis 164 n. Chr.",
@@ -10647,33 +10697,52 @@
   {
     "lemma": "Severinius",
     "previous": "Sempronius 60a",
-    "short_description": "S. Apronianus, v. p., Statthalter der Provinz Numidia im 3. Jh. n. Chr.",
+    "next": "Sevius 2",
+    "proof_read": 0,
+    "short_description": "S. Apronianus, v. p., Statthalter der Provinz Numidia 3. Jh. n. Chr.",
     "chapters": [
       {
         "start": 1212,
-        "author": "Stein, [Arthur]"
+        "end": 1212,
+        "author": "Stein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Sevius 2",
+    "previous": "Severinius",
+    "next": "Skopas 5",
+    "proof_read": 0,
+    "short_description": "S. Nicanor, Grammatiker im 2./1. Jh. v. Chr.",
     "chapters": [
       {
         "start": 1212,
+        "end": 1212,
         "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Smaragd",
     "next": "Sodales Augustales",
-    "short_description": "Der Edelstein",
+    "proof_read": 0,
+    "short_description": "der Edelstein",
     "chapters": [
       {
         "start": 1217,
-        "author": "Schramm"
+        "end": 1219,
+        "author": "A. Schramm."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Sodales Augustales",
@@ -10715,13 +10784,20 @@
     "lemma": "Sosibios 2a",
     "previous": "Sosiades",
     "next": "Sositeles",
-    "short_description": "S. von Tarent, Präfekt der Leibgarde am Hof Ptolemaios, II. Philadelphos im 3.",
+    "proof_read": 0,
+    "short_description": "S. von Tarent, Präfekt der Leibgarde von Ptolemaios’ II. Philadelphos 3. Jh. v. Chr.",
+    "wp_link": "w:en:Sosibius of Tarentum",
+    "wd_link": "d:Q766310",
     "chapters": [
       {
         "start": 1220,
-        "author": "Heichelheim"
+        "end": 1220,
+        "author": "Fritz Heichelheim."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Sositeles",
@@ -10745,87 +10821,123 @@
     "lemma": "Sostratos 4a",
     "previous": "Sositeles",
     "next": "Sostratos 4b",
-    "short_description": "S. von Priene, Tänzer und Parasitos am Hof des Königs Antiochos I. Soter.",
+    "proof_read": 0,
+    "short_description": "S. von Priene, Tänzer und Parasitos am Hof des Königs Antiochos I. Soter",
     "chapters": [
       {
         "start": 1220,
-        "author": "Lenschau"
+        "end": 1221,
+        "author": "Lenschau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Sostratos 4b",
     "previous": "Sostratos 4a",
     "next": "Sostratos 11a",
-    "short_description": "Gesandter des Königs Ptolemaios (I. Soter oder 11. Philadelphos?) an König",
+    "proof_read": 0,
+    "short_description": "Gesandter des Königs Ptolemaios an König Antigonos",
     "chapters": [
       {
         "start": 1221,
-        "author": "Lenschau"
+        "end": 1221,
+        "author": "Lenschau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Sostratos 11a",
     "previous": "Sostratos 4b",
     "next": "Sparbüchse",
-    "short_description": "S. von Knidos, Architekt unter Ptolemaios II. Philadelphos, Erbauer des",
+    "proof_read": 0,
+    "short_description": "S. von Knidos, Architekt bei Ptolemaios II. Philadelphos, Erbauer des Pharos",
     "chapters": [
       {
         "start": 1221,
-        "author": "Heichelheim"
+        "end": 1222,
+        "author": "Fritz Heichelheim."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Sparbüchse",
     "previous": "Sostratos 11a",
     "next": "Spartgras",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 1222,
-        "author": "Schmidt"
+        "end": 1228,
+        "author": "Johanna Schmidt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Spartgras",
     "previous": "Sparbüchse",
     "next": "Specularia",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 1228,
-        "author": "Steier"
+        "end": 1231,
+        "author": "Steier."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Specularia",
     "previous": "Spartgras",
-    "next": "Spithame",
-    "short_description": "Die Fensterscheiben",
+    "next": "Σπιθαμή",
+    "proof_read": 0,
+    "short_description": "die Fensterscheiben",
     "chapters": [
       {
         "start": 1231,
-        "author": "Buren"
+        "end": 1231,
+        "author": "A. W. Van Buren."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
-    "lemma": "Spithame",
+    "lemma": "Σπιθαμή",
     "previous": "Specularia",
     "next": "Statius 4a",
+    "sort_key": "Spithame",
+    "proof_read": 0,
     "short_description": "Maßbezeichnung",
     "chapters": [
       {
         "start": 1231,
-        "author": "Becher"
+        "end": 1232,
+        "author": "Wilhelm Becher."
       }
-    ]
+    ],
+    "history": {
+      "0": "261212"
+    }
   },
   {
     "lemma": "Statius 4a",
-    "previous": "Spithame",
+    "previous": "Σπιθαμή",
     "next": "Stiela, Stiala",
     "proof_read": 2,
     "short_description": "L. S. Aquila, cos. suff. 116 n. Chr., Vater des L. S. Nr. 21",
@@ -10846,43 +10958,57 @@
     "lemma": "Stiela, Stiala",
     "previous": "Statius 4a",
     "next": "Stiftungen",
-    "short_description": "Sizil. Stadt. vgl. Hybla Nr. 2",
+    "proof_read": 0,
+    "short_description": "sizilische Stadt",
     "chapters": [
       {
         "start": 1232,
-        "author": "Ziegler"
+        "end": 1236,
+        "author": "Konrat Ziegler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Stiftungen",
     "previous": "Stiela, Stiala",
     "next": "Straßenraub",
+    "proof_read": 0,
     "short_description": "Begriff",
     "chapters": [
       {
         "start": 1236,
         "end": 1240,
-        "author": "Ziebarth"
+        "author": "Erich Ziebarth."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Straßenraub",
     "previous": "Stiftungen",
     "next": "Stratonikeia-Hadrianopolis",
-    "short_description": "I, Gr. Recht",
+    "proof_read": 0,
+    "short_description": "vgl. Grassatores, Latrocinium, Lopodytes",
     "chapters": [
       {
         "start": 1239,
+        "end": 1239,
         "author": "Düll."
       },
       {
-        "start": 1240,
+        "start": 1241,
         "end": 1244,
         "author": "Mickwitz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Stratonikeia-Hadrianopolis",
@@ -10946,47 +11072,73 @@
     "lemma": "Susa",
     "previous": "στρῶμα",
     "next": "Syeris",
-    "short_description": "Elam., später pers. Hauptstadt",
+    "proof_read": 0,
+    "short_description": "Elam., später persische Hauptstadt",
     "chapters": [
       {
         "start": 1251,
-        "author": "Christian"
+        "end": 1274,
+        "author": "V. Christian."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Syeris",
     "previous": "Susa",
-    "next": "Synoikesion",
-    "short_description": "Greise Dienerin der Athenapriesterin Lysimache Nr. 3",
+    "next": "Συνοικέσιον",
+    "proof_read": 0,
+    "short_description": "greise Dienerin der Athenapriesterin Lysimache",
     "chapters": [
       {
         "start": 1275,
-        "author": "Walter"
+        "end": 1275,
+        "author": "Otto Walter."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
-    "lemma": "Synoikesion",
+    "lemma": "Συνοικέσιον",
     "previous": "Syeris",
-    "short_description": "Das im griech. Ehekontrakt geregelte Zusammenwohnen. vgl. Ehe",
+    "next": "Tabulae duodecim",
+    "sort_key": "Synoikesion",
+    "proof_read": 0,
+    "short_description": "das im griechischen Ehekontrakt geregelte Zusammenwohnen",
     "chapters": [
       {
         "start": 1275,
-        "author": "Ziebarth"
+        "end": 1275,
+        "author": "Erich Ziebarth."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Tabulae duodecim",
+    "previous": "Συνοικέσιον",
     "next": "Tampium",
+    "proof_read": 0,
+    "short_description": "das römische Zwölftafelgesetz",
+    "wp_link": "w:de:Zwölftafelgesetz",
+    "ws_link": "s:la:Lex duodecim tabularum",
+    "wd_link": "d:Q203686",
     "chapters": [
       {
         "start": 1275,
         "end": 1276,
         "author": "Adolf Berger."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Tampium",
@@ -11008,87 +11160,140 @@
   {
     "lemma": "Taschentuch",
     "previous": "Tampium",
+    "next": "Tauroeis",
+    "proof_read": 0,
     "short_description": "s. auch Mappa",
     "chapters": [
       {
         "start": 1276,
-        "author": "Schmidt"
+        "end": 1276,
+        "author": "Johanna Schmidt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Tauroeis",
     "previous": "Taschentuch",
     "next": "Tempelorientierung",
-    "short_description": "Massaliot. Kolonie am Sinus Gallicus",
+    "proof_read": 0,
+    "short_description": "älteste (?) massaliotische Kolonie am Sinus Gallicus",
     "chapters": [
       {
         "start": 1277,
-        "author": "Goessler"
+        "end": 1283,
+        "author": "Goessler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Tempelorientierung",
-    "next": "Tenagino",
+    "previous": "Tauroeis",
+    "next": "(Te)nagino",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 1283,
-        "author": "Doxiadis"
+        "end": 1293,
+        "author": "C. A. Doxiadis."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
-    "lemma": "Tenagino",
+    "lemma": "(Te)nagino",
     "previous": "Tempelorientierung",
-    "short_description": "[Te]nagino Probus, Statthalter der Provinz Numidia im J. 268 n. Chr., danach",
+    "next": "Terentius 48",
+    "sort_key": "Tenagino",
+    "proof_read": 0,
+    "short_description": "Statthalter der Provinz Numidia 268 n. Chr., danach Präfekt von Aegypten",
     "chapters": [
       {
         "start": 1293,
-        "author": "Stein, [Arthur]"
+        "end": 1294,
+        "author": "Stein."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Terentius 48",
+    "previous": "(Te)nagino",
+    "next": "Terentius 50",
+    "proof_read": 0,
+    "short_description": "D. T. Gentianus, cos. suff. 116 n. Chr.",
     "chapters": [
       {
         "start": 1294,
+        "end": 1294,
         "author": "Groag."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Terentius 50",
+    "previous": "Terentius 48",
+    "next": "Teres 1a",
+    "proof_read": 0,
+    "short_description": "Cn. L. T. Homullus Iunior, cos. suff. 146 n. Chr.",
+    "wp_link": "w:de:Gnaeus Lucius Terentius Homullus Iunior",
+    "wd_link": "d:Q12277047",
     "chapters": [
       {
         "start": 1294,
+        "end": 1294,
         "author": "Groag."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Teres 1a",
+    "previous": "Terentius 50",
     "next": "Teres 1b",
-    "short_description": "Fürst der Odrysai (XVII 1900) und Begründer ihres Reiches, Vater des Sitalkes",
+    "proof_read": 0,
+    "short_description": "Fürst der Odrysai und Begründer ihres Reiches, Vater des Sitalkes",
     "chapters": [
       {
         "start": 1294,
-        "author": "Kroll"
+        "end": 1295,
+        "author": "J. Miller."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Teres 1b",
     "previous": "Teres 1a",
     "next": "Teres 1c",
-    "short_description": "Fürst der Odrysaiim 5./4. Jh. v. Chr. = T. Nr. 1a",
+    "proof_read": 0,
+    "short_description": "Fürst der Odrysai im 5./4. Jh. v. Chr.",
     "chapters": [
       {
         "start": 1295,
-        "author": "Kroll"
+        "end": 1295,
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Teres 1c",
@@ -11111,13 +11316,18 @@
     "lemma": "Tergilla",
     "previous": "Teres 1c",
     "next": "Terra sigillata",
+    "proof_read": 0,
     "short_description": "Quellenautor bei Plinius nat. hist. 14,147",
     "chapters": [
       {
         "start": 1295,
-        "author": "Kroll"
+        "end": 1295,
+        "author": "W. Kroll."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Terra sigillata",
@@ -11142,25 +11352,37 @@
     "lemma": "Thana",
     "previous": "Terra sigillata",
     "next": "Themistokleia, Theokleia",
-    "short_description": "Illyr. Quellgottheit(?). vgl. Tiana",
+    "proof_read": 0,
+    "short_description": "illyrische Quellgottheit; vgl. Tiana",
     "chapters": [
       {
         "start": 1352,
-        "author": "Saria"
+        "end": 1352,
+        "author": "B. Saria."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Themistokleia, Theokleia",
     "previous": "Thana",
     "next": "Theodoridas 2",
-    "short_description": "Delph. Apollonpriesterin",
+    "proof_read": 0,
+    "short_description": "delphische Apollonpriesterin",
+    "wp_link": "w:de:Themistokleia",
+    "wd_link": "d:Q44912",
     "chapters": [
       {
         "start": 1352,
-        "author": "Fritz"
+        "end": 1352,
+        "author": "K. v. Fritz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Theodoridas 2",
@@ -11245,38 +11467,55 @@
     "lemma": "Theophrastos 3",
     "previous": "Theon 1a",
     "next": "Thoas 6a",
+    "proof_read": 0,
     "short_description": "T. von Eresos, Nachfolger des Aristoteles im Vorstand des Peripatos",
+    "wp_link": "w:de:Theophrastos von Eresos",
+    "ws_link": "s:en:Author:Theophrastus",
+    "wd_link": "d:Q160362",
     "chapters": [
       {
         "start": 1354,
-        "end": 1561,
-        "author": "Regenbogen"
+        "end": 1562,
+        "author": "O. Regenbogen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Thoas 6a",
     "previous": "Theophrastos 3",
     "next": "Thoas 6b",
-    "short_description": "Aitol. Held im troian. Krieg, Sohn des Andraimon (I 2133. S III 100 Nr. 1) und",
+    "proof_read": 0,
+    "short_description": "aitolischer Held im troianischen Krieg, Sohn des Andraimon und der Gorge",
     "chapters": [
       {
         "start": 1561,
+        "end": 1563,
         "author": "Karl Scherling."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Thoas 6b",
     "previous": "Thoas 6a",
     "next": "Thrasippos 4",
-    "short_description": "König der Taurer, Sohn des Borysthenes (III 739 Nr. 5)",
+    "proof_read": 0,
+    "short_description": "König der Taurer, Sohn des Borysthenes",
     "chapters": [
       {
         "start": 1563,
+        "end": 1567,
         "author": "Karl Scherling."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Thrasippos 4",
@@ -11299,110 +11538,169 @@
   {
     "lemma": "Thugga",
     "previous": "Thrasippos 4",
-    "next": "Thunusda",
+    "next": "Θουνούσδα",
+    "proof_read": 0,
     "short_description": "Stadt in Africa proconsularis",
     "chapters": [
       {
         "start": 1567,
-        "author": "Windberg"
+        "end": 1571,
+        "author": "Windberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
-    "lemma": "Thunusda",
+    "lemma": "Θουνούσδα",
     "previous": "Thugga",
-    "next": "Thunusuda",
-    "short_description": "Nordafrikan. Siedlung",
+    "next": "Thunusidense",
+    "sort_key": "Thunusda",
+    "proof_read": 0,
+    "short_description": "nordafrikanische Siedlung",
     "chapters": [
       {
         "start": 1571,
-        "author": "Treidler"
+        "end": 1571,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
+  },
+  {
+    "lemma": "Thunusidense",
+    "previous": "Θουνούσδα",
+    "next": "Thunusuda"
   },
   {
     "lemma": "Thunusuda",
-    "previous": "Thunusda",
+    "previous": "Thunusidense",
     "next": "Thupai",
-    "short_description": "Inschriftl. bezeugte nordafrikan. Siedlung = Thunusidense (oppidum) ?",
+    "proof_read": 0,
+    "short_description": "inschriftlich bezeugte nordafrikanische Siedlung",
+    "wp_link": "w:fr:Thunusuda",
+    "wd_link": "d:Q60852596",
     "chapters": [
       {
         "start": 1571,
-        "author": "Treidler"
+        "end": 1571,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Thupai",
     "previous": "Thunusuda",
+    "next": "Thuraria",
+    "proof_read": 0,
     "short_description": "Siedlung in Libya int.",
     "chapters": [
       {
         "start": 1571,
-        "author": "Treidler"
+        "end": 1571,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261213"
+    }
   },
   {
     "lemma": "Thuraria",
     "previous": "Thupai",
     "next": "Thuspa",
-    "short_description": "Nordafrikan. Ort",
+    "proof_read": 0,
+    "short_description": "nordafrikanischer Ort",
     "chapters": [
       {
         "start": 1571,
-        "author": "Treidler"
+        "end": 1572,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Thuspa",
+    "previous": "Thuraria",
+    "next": "Thusuros",
+    "proof_read": 0,
     "short_description": "Siedlung in Libya int.",
     "chapters": [
       {
         "start": 1572,
-        "author": "Treidler"
+        "end": 1572,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Thusuros",
     "previous": "Thuspa",
-    "next": "Thykimath",
-    "short_description": "Nordafrikan. Örtlichkeit",
+    "next": "Θυκιμάθ",
+    "proof_read": 0,
+    "short_description": "nordafrikanische Örtlichkeit",
     "chapters": [
       {
         "start": 1572,
-        "author": "Treidler"
+        "end": 1572,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
-    "lemma": "Thykimath",
-    "next": "Thymiaterion 2",
-    "short_description": "Nordafrikan. Siedlung",
+    "lemma": "Θυκιμάθ",
+    "previous": "Thusuros",
+    "next": "Θυμιατήριον 2",
+    "sort_key": "Thykimath",
+    "proof_read": 0,
+    "short_description": "nordafrikanische Siedlung",
     "chapters": [
       {
         "start": 1572,
-        "author": "Treidler"
+        "end": 1573,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
-    "lemma": "Thymiaterion 2",
-    "previous": "Thykimath",
-    "next": "Thyne 2",
-    "short_description": "Karthag. Gründung an der nordwestafrikan. Küste (zu Ende des 6. Jh. v. Chr.?)",
+    "lemma": "Θυμιατήριον 2",
+    "previous": "Θυκιμάθ",
+    "next": "Θύνη 2",
+    "sort_key": "Thymiaterion 2",
+    "proof_read": 0,
+    "short_description": "karthagische Gründung an der nordwestafrikan. Küste 6. Jh. v. Chr.?",
     "chapters": [
       {
         "start": 1573,
-        "author": "Treidler"
+        "end": 1573,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
-    "lemma": "Thyne 2",
-    "previous": "Thymiaterion 2",
+    "lemma": "Θύνη 2",
+    "previous": "Θυμιατήριον 2",
     "next": "Thyraia",
     "sort_key": "Thyne 2",
     "proof_read": 2,
@@ -11421,50 +11719,70 @@
   },
   {
     "lemma": "Thyraia",
-    "previous": "Thyne 2",
+    "previous": "Θύνη 2",
     "next": "Timarchos 5",
-    "short_description": "Ortschaft in der byzant. Provinz Asia",
+    "proof_read": 0,
+    "short_description": "Stadt in der byzantinischen Provinz Asia",
     "chapters": [
       {
         "start": 1573,
-        "author": "Keil"
+        "end": 1574,
+        "author": "J. Keil."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Timarchos 5",
     "previous": "Thyraia",
     "next": "Tinte",
-    "short_description": "= s. 5)",
+    "proof_read": 0,
+    "short_description": "T. von Milet, Statthalter im Osten des Seleukidenreiches, Antiochos IV. Epiph.",
     "chapters": [
       {
         "start": 1574,
-        "author": "Lenschau"
+        "end": 1574,
+        "author": "Lenschau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Tinte",
     "previous": "Timarchos 5",
     "next": "Tissaphernes",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 1574,
-        "author": "Herzog-Hauser"
+        "end": 1579,
+        "author": "G. Herzog-Hauser."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Tissaphernes",
     "previous": "Tinte",
     "next": "Todesstrafe",
-    "short_description": "Pers. Satrap der kleinasiat. Küstenprovinzen in der 2. H. des 5. Jh. v. Chr.,",
+    "proof_read": 0,
+    "short_description": "persischer Satrap der kleinasiatischen Küstenprovinzen 5. Jh. v. Chr.",
     "chapters": [
       {
         "start": 1579,
+        "end": 1599,
         "author": "Hans Schaefer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
     "lemma": "Todesstrafe",
@@ -11488,16 +11806,26 @@
   {
     "lemma": "Trebatius 7",
     "previous": "Todesstrafe",
-    "short_description": "Testa, C. röm. Jurist",
+    "next": "Τριακαδιεῖς",
+    "proof_read": 0,
+    "short_description": "C. T. Testa, römischer Jurist, 1. Jhdt. v. Chr.",
+    "wp_link": "w:de:Gaius Trebatius Testa",
+    "wd_link": "d:Q587621",
     "chapters": [
       {
         "start": 1619,
-        "author": "Berger"
+        "end": 1622,
+        "author": "Adolf Berger."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214"
+    }
   },
   {
-    "lemma": "Triakadieis",
+    "lemma": "Τριακαδιεῖς",
+    "previous": "Trebatius 7",
+    "next": "Hermetidius",
     "chapters": [
       {
         "start": 1622,
@@ -11507,14 +11835,24 @@
   },
   {
     "lemma": "Hermetidius",
+    "previous": "Τριακαδιεῖς",
     "next": "Iulius 536",
-    "short_description": "Sex. H. Campanus, leg. Aug. pr. pr. der Provinz Iudaea im J. 93 n. Chr.",
+    "sort_key": "Hermetidius",
+    "proof_read": 1,
+    "short_description": "Sex. H. Campanus, leg. Aug. pr. pr. der Provinz Iudaea 93 n. Chr.",
+    "wp_link": "w:de:Sextus Hermentidius Campanus",
+    "wd_link": "d:Q49001621",
     "chapters": [
       {
         "start": 1623,
-        "author": "Groag"
+        "end": 1623,
+        "author": "Groag."
       }
-    ]
+    ],
+    "history": {
+      "0": "261214",
+      "1": "261215"
+    }
   },
   {
     "lemma": "Iulius 536",
