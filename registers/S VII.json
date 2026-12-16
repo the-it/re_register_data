@@ -5169,10 +5169,6 @@
     }
   },
   {
-    "lemma": "Lex Roscia",
-    "previous": "Lex Publilia 4"
-  },
-  {
     "lemma": "Lex Roscia 1",
     "previous": "Lex Publilia 4",
     "next": "Lex Roscia 2",
@@ -10521,28 +10517,7 @@
       "0": "261212"
     }
   },
-  {
-    "lemma": "Scutarius 2",
-    "previous": "Scalptor",
-    "next": "Sedatius 1",
-    "sort_key": "Scutarius 2",
-    "proof_read": 0,
-    "short_description": "richtig: Scrutarius, evocatus Augusti in Rom",
-    "chapters": [
-      {
-        "start": 1203,
-        "end": 1203,
-        "author": "Groag."
-      }
-    ],
-    "history": {
-      "0": "261212"
-    }
-  },
-  {
-    "lemma": "Scrutarius",
-    "next": "Scrutator"
-  },
+  {"lemma": "Scrutarius"},
   {
     "lemma": "Scrutator",
     "previous": "Scrutarius",
@@ -10554,6 +10529,22 @@
         "start": 1202,
         "end": 1203,
         "author": "B. Saria."
+      }
+    ],
+    "history": {
+      "0": "261212"
+    }
+  },
+  {
+    "lemma": "Scutarius 2",
+    "sort_key": "Scutarius 2",
+    "proof_read": 0,
+    "short_description": "richtig: Scrutarius, evocatus Augusti in Rom",
+    "chapters": [
+      {
+        "start": 1203,
+        "end": 1203,
+        "author": "Groag."
       }
     ],
     "history": {
