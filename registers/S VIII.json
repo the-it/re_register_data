@@ -1790,7 +1790,7 @@
     "lemma": "Hymenaios 2",
     "previous": "Ὁμόλιον",
     "next": "Hypokrites",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "von Kios, Bildhauer um 220 v. Chr.",
     "chapters": [
       {
@@ -1800,7 +1800,8 @@
       }
     ],
     "history": {
-      "0": "261214"
+      "0": "261214",
+      "1": "261216"
     }
   },
   {
@@ -1824,7 +1825,7 @@
     "lemma": "Ichneumon",
     "previous": "Hypokrites",
     "next": "Johannisbrot",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "das Raubtier",
     "chapters": [
       {
@@ -1834,14 +1835,15 @@
       }
     ],
     "history": {
-      "0": "261214"
+      "0": "261214",
+      "1": "261216"
     }
   },
   {
     "lemma": "Johannisbrot",
     "previous": "Ichneumon",
     "next": "Iphthimis",
-    "proof_read": 0,
+    "proof_read": 1,
     "chapters": [
       {
         "start": 233,
@@ -1850,7 +1852,8 @@
       }
     ],
     "history": {
-      "0": "261214"
+      "0": "261214",
+      "1": "261216"
     }
   },
   {
@@ -1909,6 +1912,8 @@
     "lemma": "Käfer",
     "previous": "Iulianos 58a",
     "next": "Kalliades 5a",
+    "sort_key": "Kaefer",
+    "proof_read": 0,
     "short_description": "Zoolog.",
     "chapters": [
       {
@@ -1916,19 +1921,28 @@
         "end": 242,
         "author": "Hans Gossen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Kalliades 5a",
     "previous": "Käfer",
     "next": "Kallias 17a",
-    "short_description": "Athen. Bildhauer um das J. 240 v. Chr., Sohn des Sthennis (III A 2479)",
+    "proof_read": 1,
+    "short_description": "athen. Bildhauer 240 v. Chr., Sohn des Sthennis",
     "chapters": [
       {
         "start": 242,
-        "author": "Lippold, Georg"
+        "end": 242,
+        "author": "Georg Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215",
+      "1": "261216"
+    }
   },
   {
     "lemma": "Kallias 17a",
@@ -1988,13 +2002,19 @@
     "lemma": "Kallistratos 42a",
     "previous": "Kallimachos 7a",
     "next": "Kallixenos 3",
-    "short_description": "Rhod. Erzgießer im 3. oder 2. Jh. v. Chr.",
+    "proof_read": 1,
+    "short_description": "rhodischer Erzgießer 3. Jh. v. Chr.",
     "chapters": [
       {
         "start": 242,
-        "author": "Lippold, Georg"
+        "end": 242,
+        "author": "Georg Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215",
+      "1": "261216"
+    }
   },
   {
     "lemma": "Kallixenos 3",
@@ -2018,100 +2038,143 @@
     "lemma": "Karos 2",
     "previous": "Kallixenos 3",
     "next": "Kekropis 2",
-    "short_description": "K. von Putea , Bildhauer",
+    "proof_read": 1,
+    "short_description": "von Putea, Bildhauer",
     "chapters": [
       {
         "start": 242,
-        "author": "Lippold, Georg"
+        "end": 242,
+        "author": "Georg Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215",
+      "1": "261216"
+    }
   },
   {
     "lemma": "Kekropis 2",
     "previous": "Karos 2",
     "next": "Kimissa",
-    "short_description": "Att. Phyle",
+    "proof_read": 0,
+    "short_description": "attische Phyle",
     "chapters": [
       {
         "start": 243,
         "end": 247,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Kimissa",
     "previous": "Kekropis 2",
     "next": "Kleidemos 3",
-    "short_description": "Sizil. Stadt(?)",
+    "proof_read": 0,
+    "short_description": "sizilische Stadt (?)",
     "chapters": [
       {
         "start": 247,
-        "author": "Ziegler"
+        "end": 247,
+        "author": "Konrat Ziegler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Kleidemos 3",
     "previous": "Kimissa",
     "next": "Kleisthenes 3a",
-    "short_description": "Didaskalos eines siegreichen Männerchores bei den Dionysia im J. 364/3 v. Chr.,",
+    "proof_read": 0,
+    "short_description": "Didaskalos eines Männerchores bei den Dionysia 364/3 v. Chr.",
     "chapters": [
       {
         "start": 247,
         "end": 248,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Kleisthenes 3a",
     "previous": "Kleidemos 3",
     "next": "Kleomenes 15",
-    "short_description": "Siegreicher Choregos bei den Thargelia zu Ende des 5. Jh. v. Chr., Sohn des",
+    "proof_read": 0,
+    "short_description": "siegreicher Choregos bei den Thargelia 5. Jh. v. Chr.",
     "chapters": [
       {
         "start": 248,
         "end": 249,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Kleomenes 15",
     "previous": "Kleisthenes 3a",
     "next": "Kleomenes 15a",
-    "short_description": "Athen. Bildhauer (in frühaugust. Zt.?), Sohn des K. = K. Nr. 15a (S VIII",
+    "proof_read": 1,
+    "short_description": "athenischer Bildhauer in frühaugust. Zeit?",
     "chapters": [
       {
         "start": 249,
-        "author": "Lippold, Georg"
+        "end": 249,
+        "author": "Georg Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215",
+      "1": "261216"
+    }
   },
   {
     "lemma": "Kleomenes 15a",
     "previous": "Kleomenes 15",
     "next": "Kleonymos 5",
-    "short_description": "Athen. Bildhauer = K. Nr. 15 (XI 713.249)(?) = K. Nr. 16 (XI 714)(?)",
+    "proof_read": 1,
+    "short_description": "athenischer Bildhauer",
     "chapters": [
       {
         "start": 249,
-        "author": "Lippold, Georg"
+        "end": 249,
+        "author": "Georg Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215",
+      "1": "261216"
+    }
   },
   {
     "lemma": "Kleonymos 5",
     "previous": "Kleomenes 15a",
     "next": "Kleoteles",
-    "short_description": "K. von Samos, Bildhauer",
+    "proof_read": 1,
+    "short_description": "von Samos, Bildhauer",
+    "wp_link": "w:de:Kleonymos (Bildhauer)",
+    "wd_link": "d:Q21035546",
     "chapters": [
       {
         "start": 249,
-        "author": "Lippold, Georg"
+        "end": 249,
+        "author": "Georg Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215",
+      "1": "261216"
+    }
   },
   {
     "lemma": "Kleoteles",
@@ -2133,76 +2196,109 @@
   {
     "lemma": "Klippschliefer",
     "previous": "Kleoteles",
-    "next": "Knemades",
+    "next": "Κνημάδης",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 249,
         "end": 250,
-        "author": "Gossen"
+        "author": "Hans Gossen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
-    "lemma": "Knemades",
+    "lemma": "Κνημάδης",
     "previous": "Klippschliefer",
     "next": "Knurrhahn",
-    "short_description": "Geschlechtername in Kolophon (XI 1118 Nr. 3)",
+    "sort_key": "Knemades",
+    "proof_read": 0,
+    "short_description": "Geschlechtername in Kolophon",
     "chapters": [
       {
         "start": 250,
-        "author": "Keil"
+        "end": 250,
+        "author": "Josef Keil."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Knurrhahn",
-    "previous": "Knemades",
+    "previous": "Κνημάδης",
     "next": "Koinonia",
-    "short_description": "15 Arten von Meerestieren",
+    "proof_read": 0,
+    "short_description": "etwa 15 Arten von Meerestieren",
     "chapters": [
       {
         "start": 250,
         "end": 252,
-        "author": "Gossen"
+        "author": "Hans Gossen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Koinonia",
     "previous": "Knurrhahn",
-    "short_description": "Die Finanzgesellschaft",
+    "next": "Kolaios",
+    "proof_read": 0,
+    "short_description": "Finanzgesellschaft",
     "chapters": [
       {
         "start": 252,
         "end": 253,
-        "author": "Ziebarth"
+        "author": "Erich Ziebarth."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Kolaios",
+    "previous": "Koinonia",
+    "next": "Κωλίδης",
+    "proof_read": 0,
+    "short_description": "von Samos, Kaufmann 7. Jh. v. Chr.",
     "chapters": [
       {
         "start": 253,
         "end": 254,
-        "author": "Gisinger"
+        "author": "F. Gisinger."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
-    "lemma": "Kolides",
+    "lemma": "Κωλίδης",
+    "previous": "Kolaios",
     "next": "Korone 4",
+    "sort_key": "Kolides",
+    "proof_read": 0,
     "short_description": "Geschlechtername in Kolophon",
     "chapters": [
       {
         "start": 254,
-        "author": "Keil"
+        "end": 254,
+        "author": "J. Keil."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Korone 4",
-    "previous": "Kolides",
+    "previous": "Κωλίδης",
     "next": "Krexos",
     "proof_read": 2,
     "short_description": "Frauenname auf einer griech. Vase",
@@ -2222,38 +2318,52 @@
     "lemma": "Krexos",
     "previous": "Korone 4",
     "next": "Kriton 11a",
+    "proof_read": 0,
     "short_description": "Dithyrambendichter um 400 v. Chr.",
     "chapters": [
       {
         "start": 254,
         "end": 255,
-        "author": "Wüst"
+        "author": "Ernst Wüst."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Kriton 11a",
     "previous": "Krexos",
     "next": "Kümmel",
-    "short_description": "10) u. 11)",
+    "proof_read": 1,
+    "short_description": "athen. Bildhauer in traianischer Zeit?",
     "chapters": [
       {
         "start": 255,
-        "author": "Lippold, Georg"
+        "end": 255,
+        "author": "Georg Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215",
+      "1": "261216"
+    }
   },
   {
     "lemma": "Kümmel",
     "previous": "Kriton 11a",
     "next": "Κυπρίδης",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 255,
         "end": 258,
-        "author": "Gossen"
+        "author": "Hans Gossen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Κυπρίδης",
@@ -2278,14 +2388,18 @@
     "lemma": "Lamprias 5",
     "previous": "Κυπρίδης",
     "next": "Lamprias 6",
-    "short_description": "Aulet zu Anfang des 4. Jh. v. Chr., Sohn des Eucharides",
+    "proof_read": 0,
+    "short_description": "Aulet 4. Jh. v. Chr., Sohn des Eucharides",
     "chapters": [
       {
         "start": 257,
         "end": 258,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261215"
+    }
   },
   {
     "lemma": "Lamprias 6",

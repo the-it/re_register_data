@@ -5151,7 +5151,7 @@
   {
     "lemma": "Lex Publilia 4",
     "previous": "Lex Publilia 3",
-    "next": "Lex Roscia",
+    "next": "Lex Roscia 1",
     "sort_key": "Lex Publilia 4",
     "redirect": true,
     "proof_read": 3,
@@ -10430,7 +10430,7 @@
     "lemma": "Saturninus 7a",
     "previous": "Sanktionsklausel",
     "next": "Satyros 12a",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Verwaltungsbeamter",
     "chapters": [
       {
@@ -10440,7 +10440,8 @@
       }
     ],
     "history": {
-      "0": "261212"
+      "0": "261212",
+      "1": "261216"
     }
   },
   {
@@ -10517,7 +10518,21 @@
       "0": "261212"
     }
   },
-  {"lemma": "Scrutarius"},
+  {
+    "lemma": "Scrutarius",
+    "next": "Scrutator",
+    "proof_read": 0,
+    "short_description": "Centurio der legio XVI in augusteischer Zeit",
+    "chapters": [
+      {
+        "start": 1203,
+        "end": 1203
+      }
+    ],
+    "history": {
+      "0": "261215"
+    }
+  },
   {
     "lemma": "Scrutator",
     "previous": "Scrutarius",
@@ -10537,14 +10552,16 @@
   },
   {
     "lemma": "Scutarius 2",
+    "previous": "Scrutator",
+    "next": "Sedatius 1",
     "sort_key": "Scutarius 2",
     "proof_read": 0,
     "short_description": "richtig: Scrutarius, evocatus Augusti in Rom",
     "chapters": [
       {
-        "start": 1203,
-        "end": 1203,
-        "author": "Groag."
+        "start": 1202,
+        "end": 1202,
+        "author": "Rudolf Hanslik."
       }
     ],
     "history": {
@@ -10553,6 +10570,7 @@
   },
   {
     "lemma": "Sedatius 1",
+    "previous": "Scutarius 2",
     "next": "Selleeis 3",
     "proof_read": 0,
     "short_description": "cos. suff. 153 n. Chr., Feldherr im Partherkrieg des Kaisers Verus",
@@ -11203,7 +11221,7 @@
     "previous": "Tempelorientierung",
     "next": "Terentius 48",
     "sort_key": "Tenagino",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Statthalter der Provinz Numidia 268 n. Chr., danach Präfekt von Aegypten",
     "chapters": [
       {
@@ -11213,7 +11231,8 @@
       }
     ],
     "history": {
-      "0": "261213"
+      "0": "261213",
+      "1": "261216"
     }
   },
   {
