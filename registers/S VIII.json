@@ -2624,7 +2624,19 @@
   },
   {
     "lemma": "Maximus 135",
-    "next": "Meeräsche"
+    "previous": "Lysippos 2a",
+    "next": "Meeräsche",
+    "proof_read": 0,
+    "chapters": [
+      {
+        "start": 348,
+        "end": 348,
+        "author": "H. Dörrie."
+      }
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Meeräsche",
@@ -2842,18 +2854,22 @@
   {
     "lemma": "Nauplia 2",
     "next": "Nautius 12",
-    "short_description": "Name eines Steilfelsens oberhalb von Delphi",
+    "proof_read": 0,
+    "short_description": "Steilfelsen oberhalb von Delphi",
     "chapters": [
       {
         "start": 362,
-        "author": "Schmidt"
+        "end": 362,
+        "author": "Johanna Schmidt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Nautius 12",
     "previous": "Nauplia 2",
-    "next": "Nikanor 24a",
     "proof_read": 2,
     "short_description": "C. N., Senator 2. Jh. v. Chr. = C. Nutius",
     "no_creative_height": true,
@@ -2870,69 +2886,92 @@
   },
   {
     "lemma": "Nikanor 24a",
-    "previous": "Nautius 12",
+    "previous": "Nikagoras 7a",
     "next": "Nikokles 7a",
-    "short_description": "N. von Kypros, rationalist. Autor (in hellenist. Zt.?)",
+    "proof_read": 0,
+    "short_description": "N. von Kypros, rationalist. Autor hellenistischer Zeit",
     "chapters": [
       {
         "start": 363,
-        "author": "Gisinger"
+        "end": 363,
+        "author": "F. Gisinger."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Nikokles 7a",
     "previous": "Nikanor 24a",
     "next": "Nikostratos 18a",
-    "short_description": "Athen. Aulet im J. 175/4 v. Chr.",
+    "proof_read": 0,
+    "short_description": "athen. Aulet 175/4 v. Chr.",
     "chapters": [
       {
         "start": 363,
-        "author": "Riemann"
+        "end": 363,
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Nikostratos 18a",
     "previous": "Nikokles 7a",
-    "next": "Oclatinius",
+    "next": "M. Oclatinius Adventus",
+    "proof_read": 0,
     "short_description": "s. [18 a])",
     "chapters": [
       {
         "start": 363,
         "end": 364,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
-    "lemma": "Oclatinius",
+    "lemma": "M. Oclatinius Adventus",
     "previous": "Nikostratos 18a",
     "next": "Odysseia 1a",
-    "short_description": "M. O. Adventus, cos. ord. im J. 218 n. Chr.",
+    "sort_key": "Oclatinius#M. Adventus",
+    "proof_read": 0,
+    "short_description": "M. O. Adventus, cos. ord. 218 n. Chr.",
     "chapters": [
       {
         "start": 364,
         "end": 365,
-        "author": "Hanslik"
+        "author": "Rudolf Hanslik."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Odysseia 1a",
-    "previous": "Oclatinius",
-    "next": "Odysseia 1b",
+    "previous": "M. Oclatinius Adventus",
+    "next": "Oineïs a",
+    "proof_read": 0,
     "short_description": "Kap an der Südküste Siziliens",
     "chapters": [
       {
         "start": 365,
-        "author": "Ziegler"
+        "end": 365,
+        "author": "Konrat Ziegler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Odysseia 1b",
-    "previous": "Odysseia 1a",
     "next": "Oineïs a",
     "short_description": "Hafen an der Südküste Siziliens",
     "chapters": [
@@ -2946,46 +2985,72 @@
     "lemma": "Oineïs a",
     "previous": "Odysseia 1b",
     "next": "Oiniades",
-    "short_description": "Att. Phyle",
+    "proof_read": 0,
+    "short_description": "attische Phyle",
+    "wp_link": "w:de:Oineis (Phyle)",
+    "wd_link": "d:Q13415455",
     "chapters": [
       {
         "start": 365,
         "end": 368,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Oiniades",
     "previous": "Oineïs a",
-    "short_description": "Theban. Aulet an den Thargelia im J. 384/3 v. Chr., Sohn des Pronomos (XXIII",
+    "next": "Oinoë 4",
+    "proof_read": 0,
+    "short_description": "thebanischer Aulet an den Thargelia 384/3 v. Chr., Sohn des Pronomos",
     "chapters": [
       {
         "start": 369,
-        "author": "Riemann"
+        "end": 369,
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Oinoë 4",
+    "previous": "Oiniades",
+    "next": "Oinoe 4a",
+    "sort_key": "Oinoe 04",
+    "proof_read": 0,
+    "short_description": "in Attika",
     "chapters": [
       {
         "start": 369,
-        "author": "Wiesner"
+        "end": 369,
+        "author": "Joseph Wiesner."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Oinoe 4a",
+    "previous": "Oinoë 4",
     "next": "Olympos 34",
-    "short_description": "Oinoë Att. Demos",
+    "proof_read": 0,
+    "short_description": "attischer Demos",
     "chapters": [
       {
         "start": 369,
         "end": 372,
-        "author": "Wiesner"
+        "author": "Joseph Wiesner."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Olympos 34",
@@ -3008,38 +3073,57 @@
   {
     "lemma": "Ophiussa 8",
     "previous": "Olympos 34",
-    "short_description": "Heilquelle in Halos (VII 2281 Nr. 1)",
+    "next": "Orbelia",
+    "proof_read": 0,
+    "short_description": "Heilquelle in Halos",
     "chapters": [
       {
         "start": 371,
-        "author": "Gisinger"
+        "end": 371,
+        "author": "F. Gisinger."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Orbelia",
+    "previous": "Ophiussa 8",
+    "next": "Orbelos",
+    "proof_read": 0,
+    "short_description": "makedonische Landschaft am mittleren Strymon, vgl. Orbelos",
     "chapters": [
       {
         "start": 372,
+        "end": 372,
         "author": "E. Oberhummer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Orbelos",
+    "previous": "Orbelia",
     "next": "Orothophanitae",
+    "proof_read": 0,
+    "short_description": "Gebirge im makedonisch-thrakischen Grenzgebiet, vgl. Orbelia",
     "chapters": [
       {
         "start": 372,
         "end": 373,
         "author": "E. Oberhummer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Orothophanitae",
     "previous": "Orbelos",
-    "next": "Paideas",
     "proof_read": 2,
     "short_description": "Volk am Unterlauf des Euphrat(?)",
     "no_creative_height": true,
@@ -3055,47 +3139,62 @@
     }
   },
   {
+    "lemma": "Otio Scythae",
+    "next": "Paideas"
+  },
+  {
     "lemma": "Paideas",
-    "previous": "Orothophanitae",
-    "next": "Paides",
-    "short_description": "Didaskalos eines siegreichen Knabenchors in Salamis im 4. Jh. v. Chr.",
+    "previous": "Otio Scythae",
+    "next": "Παῖδες",
+    "proof_read": 0,
+    "short_description": "Didaskalos eines siegreichen Knabenchors in Salamis 4. Jh. v. Chr.",
     "chapters": [
       {
         "start": 374,
-        "author": "Riemann"
+        "end": 374,
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
-    "lemma": "Paides",
+    "lemma": "Παῖδες",
     "previous": "Paideas",
-    "next": "Pamphilos 11a",
-    "short_description": "Die jüngeren Kinder",
+    "next": "Pakyris",
+    "sort_key": "Paides",
+    "proof_read": 0,
+    "short_description": "die jüngeren Kinder",
     "chapters": [
       {
         "start": 374,
         "end": 400,
-        "author": "Hug"
+        "author": "Hug."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Pamphilos 11a",
-    "previous": "Paides",
-    "next": "Pakyris",
-    "short_description": "P. aus dem att. Demos Hagnus, Didaskalos in der 2. H. des 4. Jh. v. Chr.",
+    "next": "Panarion",
+    "proof_read": 0,
+    "short_description": "P. aus dem attischen Demos Hagnus, Didaskalos 4. Jh. v. Chr.",
     "chapters": [
       {
         "start": 399,
         "end": 400,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Pakyris",
-    "previous": "Pamphilos 11a",
-    "next": "Panarion",
     "proof_read": 2,
     "short_description": "Fluß im südlichen Skythien, sonst Hypakyris genannt, auch Karkinites",
     "chapters": [
@@ -3111,40 +3210,54 @@
   },
   {
     "lemma": "Panarion",
-    "previous": "Pakyris",
-    "next": "Parapherna",
+    "previous": "Pamphilos 11a",
+    "next": "Παράφερνα",
+    "proof_read": 0,
     "short_description": "Philosophenspitzname",
     "chapters": [
       {
         "start": 400,
-        "author": "Aly"
+        "end": 400,
+        "author": "Aly."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
-    "lemma": "Parapherna",
+    "lemma": "Παράφερνα",
     "previous": "Panarion",
     "next": "Parthenis 3",
-    "short_description": "Eherechtlicher Begriff",
+    "sort_key": "Parapherna",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 401,
         "end": 431,
-        "author": "Gerner"
+        "author": "Erich Gerner."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Parthenis 3",
-    "previous": "Parapherna",
+    "previous": "Παράφερνα",
     "next": "Parthenis 4",
-    "short_description": "Ursprüngl. Name der Pythaïs (XXIV 309), Mutter des Pythagoras (XXIV 172 Nr. 1)",
+    "proof_read": 0,
+    "short_description": "ursprünglicher Name der Pythaïs, Mutter des Pythagoras",
     "chapters": [
       {
         "start": 431,
-        "author": "Gisinger"
+        "end": 431,
+        "author": "F. Gisinger."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Parthenis 4",
@@ -3207,49 +3320,76 @@
     "lemma": "Pediophylax",
     "previous": "Paulus 26",
     "next": "Pelikan",
-    "short_description": "Der Feld- und Flurwächter",
+    "proof_read": 0,
+    "short_description": "der Feld- und Flurwächter",
     "chapters": [
       {
         "start": 465,
         "end": 467,
-        "author": "Kießling, Emil"
+        "author": "Emil Kießling."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Pelikan",
     "previous": "Pediophylax",
     "next": "Perigenes 4a",
+    "proof_read": 0,
+    "short_description": "Tierart",
     "chapters": [
       {
         "start": 467,
         "end": 468,
-        "author": "Gossen"
+        "author": "Hans Gossen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Perigenes 4a",
     "previous": "Pelikan",
-    "short_description": "Athen. Bildhauer zu Ende des 3. Jh. v. Chr.",
+    "next": "Petrus 121",
+    "proof_read": 0,
+    "short_description": "athenischer Bildhauer 3. Jh. v. Chr.",
     "chapters": [
       {
         "start": 468,
-        "author": "Lippold, Georg"
+        "end": 468,
+        "author": "Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Petrus 121",
+    "previous": "Perigenes 4a",
+    "next": "Phanostratos 4",
+    "proof_read": 0,
+    "short_description": "der Apostel",
+    "wp_link": "w:de:Simon Petrus",
+    "ws_link": "s:en:Author:Peter",
+    "wd_link": "d:Q33923",
     "chapters": [
       {
         "start": 468,
+        "end": 468,
         "author": "Erich Fascher."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Phanostratos 4",
+    "previous": "Petrus 121",
     "next": "Philinos 4a",
     "short_description": "P. von Halikarnassos, siegreicher Tragiker bei den Lenaia im J. 307/6 v. Chr.,",
     "chapters": [
