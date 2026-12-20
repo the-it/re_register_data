@@ -3448,6 +3448,7 @@
   },
   {
     "lemma": "Photios 13",
+    "next": "Phylarchos 1",
     "chapters": [
       {
         "start": 471,
@@ -3457,15 +3458,23 @@
   },
   {
     "lemma": "Phylarchos 1",
+    "previous": "Photios 13",
     "next": "Piala",
-    "short_description": "Griech. Geschichtsschreiber im 3. Jh. v. Chr.",
+    "proof_read": 0,
+    "short_description": "griechische Geschichtsschreiber 3. Jh. v. Chr.",
+    "wp_link": "w:de:Phylarchos",
+    "ws_link": "s:it:Autore:Filarco di Atene",
+    "wd_link": "d:Q609147",
     "chapters": [
       {
         "start": 471,
         "end": 489,
-        "author": "Kroymann"
+        "author": "Jürgen Kroymann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Piala",
@@ -3771,7 +3780,7 @@
   {
     "lemma": "Pientius 4",
     "previous": "Pientius 3",
-    "next": "Piephigoi",
+    "next": "Πιέφιγοι",
     "short_description": "Presbyter und Archimandrit in Konstantinopel aus der Mitte des 5. Jh. n. Chr.",
     "chapters": [
       {
@@ -3781,20 +3790,28 @@
     ]
   },
   {
-    "lemma": "Piephigoi",
+    "lemma": "Πιέφιγοι",
     "previous": "Pientius 4",
     "next": "Pieria 3",
-    "short_description": "Volk im südl. Dakien",
+    "sort_key": "Piephigoi",
+    "proof_read": 0,
+    "short_description": "Piephigoi, Volk im südlichen Dakien",
+    "wp_link": "w:en:Piephigi",
+    "wd_link": "d:Q7191684",
     "chapters": [
       {
         "start": 494,
-        "author": "Polaschek"
+        "end": 494,
+        "author": "E. Polaschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Pieria 3",
-    "previous": "Piephigoi",
+    "previous": "Πιέφιγοι",
     "next": "Pieria 4",
     "short_description": "Nymphe",
     "chapters": [
