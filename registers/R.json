@@ -180058,7 +180058,7 @@
     "lemma": "Ῥίπαια ὄρη",
     "previous": "Rhetorios",
     "next": "Rhizenia",
-    "sort_key": "Rhipaia ore",
+    "sort_key": "Ripaia ore",
     "proof_read": 3,
     "short_description": "Rhipaia ore, Gebirge, Länderkunde",
     "no_creative_height": true,
@@ -180113,7 +180113,6 @@
   {
     "lemma": "Rhodiastai",
     "previous": "Ῥίζων",
-    "next": "Rhodos",
     "proof_read": 3,
     "short_description": "Verein von auswärtigen Verehrern der Gottheit Rhodos",
     "no_creative_height": true,
@@ -180129,9 +180128,13 @@
     }
   },
   {
+    "lemma": "Ῥοδιασταί",
+    "next": "Rhodos"
+  },
+  {
     "lemma": "Rhodos",
-    "previous": "Rhodiastai",
-    "next": "Rhoio 1",
+    "previous": "Ῥοδιασταί",
+    "next": "Ῥοιώ 1",
     "proof_read": 3,
     "short_description": "griechische Insel vor der Südwestküste Kleinasiens",
     "no_creative_height": true,
@@ -180148,8 +180151,6 @@
   },
   {
     "lemma": "Rhoio 1",
-    "previous": "Rhodos",
-    "next": "Ῥυμμικὰ ὄρη",
     "proof_read": 3,
     "short_description": "Tochter des Staphylos, Geliebte des Apollon",
     "no_creative_height": true,
@@ -180165,10 +180166,29 @@
     }
   },
   {
+    "lemma": "Ῥοιώ 1",
+    "previous": "Rhodos",
+    "next": "Ῥυμμικὰ ὄρη",
+    "sort_key": "Roio",
+    "proof_read": 3,
+    "short_description": "Rhoio, Tochter des Staphylos, Geliebte des Apollon",
+    "no_creative_height": true,
+    "chapters": [
+      {
+        "start": 198,
+        "end": 198,
+        "author": "Hans Gärtner."
+      }
+    ],
+    "history": {
+      "3": "261220"
+    }
+  },
+  {
     "lemma": "Ῥυμμικὰ ὄρη",
-    "previous": "Rhoio 1",
+    "previous": "Ῥοιώ 1",
     "next": "Ῥύμμοι",
-    "sort_key": "Rhymmika ore",
+    "sort_key": "Rymmika ore",
     "proof_read": 3,
     "short_description": "Rhymmika ore, skythisches Gebirge nördlich des Caspium Mare",
     "no_creative_height": true,
