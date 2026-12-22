@@ -170803,6 +170803,8 @@
     "next": "Piathris",
     "proof_read": 3,
     "short_description": "Bewohner der mittleren Landschaften von Moesia inferior",
+    "wp_link": "w:ca:Piarensins",
+    "wd_link": "d:Q20108655",
     "no_creative_height": true,
     "chapters": [
       {
@@ -170854,6 +170856,23 @@
   {
     "lemma": "Pica",
     "previous": "Pibechis",
+    "proof_read": 3,
+    "short_description": "P. Caerianus, Statthalter der Provinz Arabia 219 n. Chr.",
+    "no_creative_height": true,
+    "chapters": [
+      {
+        "start": 187,
+        "end": 187,
+        "author": "Hans Gärtner."
+      }
+    ],
+    "history": {
+      "3": "240417"
+    }
+  },
+  {
+    "lemma": "Pica Caerianus",
+    "previous": "Pibechis",
     "next": "Ad Picaria",
     "proof_read": 3,
     "short_description": "P. Caerianus, Statthalter der Provinz Arabia 219 n. Chr.",
@@ -170871,9 +170890,8 @@
   },
   {
     "lemma": "Ad Picaria",
-    "previous": "Pica",
+    "previous": "Pica Caerianus",
     "next": "Picenses",
-    "sort_key": "Picaria",
     "proof_read": 3,
     "short_description": "Station an der Straße Lissus - Ulpiana",
     "no_creative_height": true,
@@ -171407,6 +171425,7 @@
     "previous": "Pierius 8",
     "next": "Pieros 2",
     "proof_read": 3,
+    "short_description": "Heros eponymos von Pieria, Sohn des Makedon",
     "wp_link": "w:en:Pierus (eponym of Pieria)",
     "wd_link": "d:Q21567935",
     "no_creative_height": true,
@@ -176078,7 +176097,7 @@
   {
     "lemma": "Primasius 2",
     "previous": "Prifernius 5",
-    "next": "Primicerius",
+    "next": "primicerius",
     "proof_read": 3,
     "short_description": "Bischof von Carales 6. Jh. n. Chr.",
     "no_creative_height": true,
@@ -176094,7 +176113,7 @@
     }
   },
   {
-    "lemma": "Primicerius",
+    "lemma": "primicerius",
     "previous": "Primasius 2",
     "next": "Primigenius 6",
     "proof_read": 3,
@@ -176113,7 +176132,7 @@
   },
   {
     "lemma": "Primigenius 6",
-    "previous": "Primicerius",
+    "previous": "primicerius",
     "next": "Primiscrinius",
     "proof_read": 3,
     "short_description": "Schauspieler",
@@ -180129,7 +180148,22 @@
   },
   {
     "lemma": "Ῥοδιασταί",
-    "next": "Rhodos"
+    "previous": "Ῥίζων",
+    "next": "Rhodos",
+    "sort_key": "Rhodiastai",
+    "proof_read": 3,
+    "short_description": "Verein von auswärtigen Verehrern der Gottheit Rhodos",
+    "no_creative_height": true,
+    "chapters": [
+      {
+        "start": 198,
+        "end": 198,
+        "author": "Hans Gärtner."
+      }
+    ],
+    "history": {
+      "3": "240415"
+    }
   },
   {
     "lemma": "Rhodos",

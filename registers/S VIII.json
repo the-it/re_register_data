@@ -2202,7 +2202,7 @@
     "lemma": "Klippschliefer",
     "previous": "Kleoteles",
     "next": "Κνημάδης",
-    "proof_read": 0,
+    "proof_read": 1,
     "chapters": [
       {
         "start": 249,
@@ -2211,7 +2211,8 @@
       }
     ],
     "history": {
-      "0": "261215"
+      "0": "261215",
+      "1": "261220"
     }
   },
   {
@@ -2253,7 +2254,7 @@
     "lemma": "Koinonia",
     "previous": "Knurrhahn",
     "next": "Kolaios",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Finanzgesellschaft",
     "chapters": [
       {
@@ -2263,7 +2264,8 @@
       }
     ],
     "history": {
-      "0": "261215"
+      "0": "261215",
+      "1": "261220"
     }
   },
   {
@@ -2429,7 +2431,7 @@
     "lemma": "Libelle",
     "previous": "Lamprias 6",
     "next": "Likymna",
-    "proof_read": 0,
+    "proof_read": 1,
     "chapters": [
       {
         "start": 257,
@@ -2438,7 +2440,8 @@
       }
     ],
     "history": {
-      "0": "261216"
+      "0": "261216",
+      "1": "261220"
     }
   },
   {
@@ -2481,7 +2484,7 @@
     "lemma": "Linse",
     "previous": "Likymnios a",
     "next": "Lucretius pagus 2",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "die Hülsenfrucht",
     "chapters": [
       {
@@ -2491,7 +2494,8 @@
       }
     ],
     "history": {
-      "0": "261216"
+      "0": "261216",
+      "1": "261220"
     }
   },
   {
@@ -2508,7 +2512,8 @@
       }
     ],
     "history": {
-      "0": "261216"
+      "0": "261216",
+      "1": "261220"
     }
   },
   {
@@ -2525,7 +2530,8 @@
       }
     ],
     "history": {
-      "0": "261216"
+      "0": "261216",
+      "1": "261220"
     }
   },
   {
@@ -2947,7 +2953,7 @@
   {
     "lemma": "Odysseia 1a",
     "previous": "M. Oclatinius Adventus",
-    "next": "Oineïs a",
+    "next": "Odysseia 1b",
     "proof_read": 0,
     "short_description": "Kap an der Südküste Siziliens",
     "chapters": [
@@ -2963,14 +2969,20 @@
   },
   {
     "lemma": "Odysseia 1b",
+    "previous": "Odysseia 1a",
     "next": "Oineïs a",
+    "proof_read": 0,
     "short_description": "Hafen an der Südküste Siziliens",
     "chapters": [
       {
         "start": 365,
-        "author": "Ziegler"
+        "end": 365,
+        "author": "Konrat Ziegler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261217"
+    }
   },
   {
     "lemma": "Oineïs a",
@@ -3082,7 +3094,7 @@
     "lemma": "Orbelia",
     "previous": "Ophiussa 8",
     "next": "Orbelos",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "makedonische Landschaft am mittleren Strymon, vgl. Orbelos",
     "chapters": [
       {
@@ -3092,14 +3104,15 @@
       }
     ],
     "history": {
-      "0": "261217"
+      "0": "261217",
+      "1": "261220"
     }
   },
   {
     "lemma": "Orbelos",
     "previous": "Orbelia",
     "next": "Orothophanitae",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Gebirge im makedonisch-thrakischen Grenzgebiet, vgl. Orbelia",
     "chapters": [
       {
@@ -3109,7 +3122,8 @@
       }
     ],
     "history": {
-      "0": "261217"
+      "0": "261217",
+      "1": "261220"
     }
   },
   {
@@ -3130,8 +3144,26 @@
     }
   },
   {
+    "lemma": "Otene",
+    "next": "Otio Scythae"
+  },
+  {
     "lemma": "Otio Scythae",
-    "next": "Paideas"
+    "previous": "Otene",
+    "next": "Paideas",
+    "redirect": "Udini",
+    "proof_read": 2,
+    "short_description": "skythisches Volk, s. Udini",
+    "chapters": [
+      {
+        "start": 374,
+        "end": 374
+      }
+    ],
+    "history": {
+      "0": "261219",
+      "2": "261220"
+    }
   },
   {
     "lemma": "Paideas",
@@ -3153,7 +3185,6 @@
   {
     "lemma": "Παῖδες",
     "previous": "Paideas",
-    "next": "Pakyris",
     "sort_key": "Paides",
     "proof_read": 0,
     "short_description": "die jüngeren Kinder",
@@ -3170,6 +3201,7 @@
   },
   {
     "lemma": "Pamphilos 11a",
+    "previous": "Pakyris",
     "next": "Panarion",
     "proof_read": 0,
     "short_description": "P. aus dem attischen Demos Hagnus, Didaskalos 4. Jh. v. Chr.",
@@ -3328,7 +3360,7 @@
     "lemma": "Pelikan",
     "previous": "Pediophylax",
     "next": "Perigenes 4a",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Tierart",
     "chapters": [
       {
@@ -3338,24 +3370,26 @@
       }
     ],
     "history": {
-      "0": "261217"
+      "0": "261217",
+      "1": "261220"
     }
   },
   {
     "lemma": "Perigenes 4a",
     "previous": "Pelikan",
     "next": "Petrus 121",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "athenischer Bildhauer 3. Jh. v. Chr.",
     "chapters": [
       {
         "start": 468,
         "end": 468,
-        "author": "Lippold."
+        "author": "Georg Lippold."
       }
     ],
     "history": {
-      "0": "261217"
+      "0": "261217",
+      "1": "261220"
     }
   },
   {
@@ -3382,31 +3416,39 @@
     "lemma": "Phanostratos 4",
     "previous": "Petrus 121",
     "next": "Philinos 4a",
-    "short_description": "P. von Halikarnassos, siegreicher Tragiker bei den Lenaia im J. 307/6 v. Chr.,",
+    "proof_read": 0,
+    "short_description": "von Halikarnassos, siegreicher Tragiker bei den Lenaia 307/6 v. Chr.",
+    "wd_link": "d:Q131823673",
     "chapters": [
       {
         "start": 468,
         "end": 469,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Philinos 4a",
     "previous": "Phanostratos 4",
-    "next": "Philon 62",
-    "short_description": "Agonothet nach dem J. 316/5 v. Chr.",
+    "next": "Philomelos 4a",
+    "proof_read": 0,
+    "short_description": "Agonothet nach 316/5 v. Chr.",
     "chapters": [
       {
         "start": 469,
         "end": 470,
-        "author": "Brommer"
+        "author": "Frank Brommer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Philon 62",
-    "previous": "Philinos 4a",
     "next": "Philophron 4",
     "proof_read": 2,
     "short_description": "P. von Termessos, Bildhauer 1. Jh. v. Chr.",
@@ -3425,36 +3467,53 @@
   {
     "lemma": "Philophron 4",
     "previous": "Philon 62",
-    "next": "Philomelos 4a",
-    "short_description": "Dichter in der 1. H. des 4. Jh. v. Chr., Sohn des Philokrates",
+    "proof_read": 0,
+    "short_description": "Dichter 4. Jh. v. Chr., Sohn des Philokrates",
     "chapters": [
       {
         "start": 469,
         "end": 471,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Philomelos 4a",
-    "previous": "Philophron 4",
-    "short_description": "Archon in Salamis zu Anfang des 4. Jh. v. Chr.",
+    "previous": "Philinos 4a",
+    "next": "Philon 62",
+    "proof_read": 0,
+    "short_description": "Archon in Salamis 4. Jh. v. Chr.",
     "chapters": [
       {
         "start": 470,
-        "author": "Riemann"
+        "end": 470,
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Photios 13",
     "next": "Phylarchos 1",
+    "proof_read": 1,
+    "short_description": "Patriarch von Konstantinopel 9. Jh. n. Chr.",
+    "no_creative_height": true,
     "chapters": [
       {
         "start": 471,
+        "end": 471,
         "author": "Konrat Ziegler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218",
+      "1": "261220"
+    }
   },
   {
     "lemma": "Phylarchos 1",
@@ -3480,14 +3539,18 @@
     "lemma": "Piala",
     "previous": "Phylarchos 1",
     "next": "Pialai",
-    "short_description": "Ort in der Serike",
+    "proof_read": 0,
+    "short_description": "Ort in der Senke",
     "chapters": [
       {
         "start": 489,
         "end": 490,
-        "author": "Herrmann"
+        "author": "Albert Herrmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Pialai",
@@ -3527,19 +3590,24 @@
   {
     "lemma": "Piarensioi",
     "previous": "Piammon",
-    "next": "Pica",
-    "short_description": "Bewohner der mittleren Landschaften von Moesia inf. vgl. Appiaria",
+    "next": "Pica Caerianus",
+    "proof_read": 0,
+    "short_description": "Bewohner der mittleren Landschaften von Moesia inferior",
+    "wp_link": "w:ca:Piarensins",
+    "wd_link": "d:Q20108655",
     "chapters": [
       {
         "start": 490,
-        "author": "Polaschek"
+        "end": 490,
+        "author": "E. Polaschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Pica",
-    "previous": "Piarensioi",
-    "next": "Ad Picaria",
     "short_description": "P. Caerianus, Statthalter der Provinz Arabia im J. 219 n. Chr.",
     "chapters": [
       {
@@ -3550,41 +3618,72 @@
     ]
   },
   {
+    "lemma": "Pica Caerianus",
+    "previous": "Piarensioi",
+    "next": "Ad Picaria",
+    "proof_read": 0,
+    "short_description": "P. Caerianus, Statthalter der Provinz Arabia 219 n. Chr.",
+    "chapters": [
+      {
+        "start": 490,
+        "end": 491,
+        "author": "Lambertz."
+      }
+    ],
+    "history": {
+      "0": "261218"
+    }
+  },
+  {
     "lemma": "Ad Picaria",
-    "previous": "Pica",
+    "previous": "Pica Caerianus",
     "next": "Picenses",
-    "short_description": "Station an der Straße Lissus-Ulpiana",
+    "proof_read": 0,
+    "short_description": "Station an der Straße Lissus - Ulpiana",
     "chapters": [
       {
         "start": 491,
-        "author": "Polaschek"
+        "end": 491,
+        "author": "E. Polaschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Picenses",
     "previous": "Ad Picaria",
     "next": "Picentinum",
-    "short_description": "Sarmat. Volk nördl. von Moesia sup.",
+    "proof_read": 0,
+    "short_description": "sarmatisches Volk nördlich von Moesia superior",
     "chapters": [
       {
         "start": 491,
-        "author": "Polaschek"
+        "end": 491,
+        "author": "E. Polaschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Picentinum",
     "previous": "Picenses",
     "next": "Picentius",
-    "short_description": "Station an der Straße Siscia-Sirmium",
+    "proof_read": 0,
+    "short_description": "Station an der Straße Siscia - Sirmium",
     "chapters": [
       {
         "start": 491,
         "end": 492,
-        "author": "Polaschek"
+        "author": "E. Polaschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Picentius",
@@ -3628,63 +3727,90 @@
     "lemma": "Picianae silvae",
     "previous": "Picetia",
     "next": "ad Pictas",
-    "short_description": "Eine Waldung von Veleia (VIII A 622 Nr. 2)",
+    "proof_read": 1,
+    "short_description": "eine Waldung von Veleia",
     "chapters": [
       {
         "start": 492,
-        "author": "Scherling"
+        "end": 492,
+        "author": "Karl Scherling."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218",
+      "1": "261220"
+    }
   },
   {
     "lemma": "ad Pictas",
     "previous": "Picianae silvae",
     "next": "Picusculus",
-    "short_description": "Eine Gruppe bunt bemalter Wirtshäuser an der via Latina",
+    "sort_key": "Pictas",
+    "proof_read": 0,
+    "short_description": "eine Gruppe bunt bemalter Wirtshäuser an der via Latina",
+    "wd_link": "d:Q136420246",
     "chapters": [
       {
         "start": 492,
         "end": 493,
-        "author": "Scherling"
+        "author": "Karl Scherling."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Picusculus",
     "previous": "ad Pictas",
     "next": "Pida",
-    "short_description": "Kleiner Fluß in Moesia inf.",
+    "proof_read": 0,
+    "short_description": "kleiner Fluß in Moesia inferior",
     "chapters": [
       {
         "start": 493,
-        "author": "Polaschek"
+        "end": 493,
+        "author": "E. Polaschek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Pida",
     "previous": "Picusculus",
     "next": "Pide",
-    "short_description": "Ort an der Straße Neocaesarea-Amaseia im galat. Pontos",
+    "proof_read": 1,
+    "short_description": "Ort an der Straße Neocaesarea - Amaseia im galatische Pontos",
     "chapters": [
       {
         "start": 493,
-        "author": "Herrmann"
+        "end": 493,
+        "author": "Albert Herrmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218",
+      "1": "261220"
+    }
   },
   {
     "lemma": "Pide",
     "previous": "Pida",
     "next": "Pidibotae",
-    "short_description": "Aithiop. Ort am Nil",
+    "proof_read": 0,
+    "short_description": "aithiopischer Ort am Nil",
     "chapters": [
       {
         "start": 493,
         "end": 494,
-        "author": "Windberg"
+        "author": "Windberg."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Pidibotae",
@@ -3781,13 +3907,18 @@
     "lemma": "Pientius 4",
     "previous": "Pientius 3",
     "next": "Πιέφιγοι",
-    "short_description": "Presbyter und Archimandrit in Konstantinopel aus der Mitte des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Presbyter und Archimandrit in Konstantinopel 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 494,
-        "author": "Enßlin"
+        "end": 494,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Πιέφιγοι",
@@ -3813,14 +3944,18 @@
     "lemma": "Pieria 3",
     "previous": "Πιέφιγοι",
     "next": "Pieria 4",
+    "proof_read": 0,
     "short_description": "Nymphe",
     "chapters": [
       {
         "start": 494,
         "end": 495,
-        "author": "Herzog-Hauser"
+        "author": "G. Herzog-Hauser."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Pieria 4",
@@ -3846,63 +3981,88 @@
     "lemma": "Pieria 5",
     "previous": "Pieria 4",
     "next": "Pieria 6",
-    "short_description": "Gemahlin des Oxylos Nr. 2, Mutter des Aitolos und des Laias Nr. 2",
+    "proof_read": 1,
+    "short_description": "Gemahlin des Oxylos, Mutter des Aitolos und des Laias",
     "chapters": [
       {
         "start": 495,
-        "author": "Herzog-Hauser"
+        "end": 495,
+        "author": "G. Herzog-Hauser."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218",
+      "1": "261220"
+    }
   },
   {
     "lemma": "Pieria 6",
     "previous": "Pieria 5",
     "next": "Pierides 1",
-    "short_description": "P. von Myus, Tochter des Pythes (Nr. 7) und der Iapygia, Geliebte des Phrygios",
+    "proof_read": 1,
+    "short_description": "von Myus, Tochter des Pythes und der Iapygia, Geliebte des Phrygios von Milet",
     "chapters": [
       {
         "start": 495,
-        "author": "Herzog-Hauser"
+        "end": 495,
+        "author": "Gertrud Herzog-Hauser."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218",
+      "1": "261220"
+    }
   },
   {
     "lemma": "Pierides 1",
     "previous": "Pieria 6",
     "next": "Pierides 2",
-    "short_description": "Die Bezeichnung der Musen nach ihrem Geburtsort",
+    "proof_read": 0,
     "chapters": [
       {
         "start": 495,
         "end": 496,
-        "author": "Herzog-Hauser"
+        "author": "G. Herzog-Hauser."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218"
+    }
   },
   {
     "lemma": "Pierides 2",
     "previous": "Pierides 1",
     "next": "Pieris",
-    "short_description": "Die neun Töchter des Pieros Nr. 1",
+    "proof_read": 1,
+    "short_description": "die neun Töchter des Pieros",
     "chapters": [
       {
         "start": 496,
-        "author": "Herzog-Hauser"
+        "end": 496,
+        "author": "G. Herzog-Hauser."
       }
-    ]
+    ],
+    "history": {
+      "0": "261218",
+      "1": "261220"
+    }
   },
   {
     "lemma": "Pieris",
     "previous": "Pierides 2",
     "next": "Pierius 4",
-    "short_description": "Sklavin des Menelaos, Mutter des Megapenthes (XV 145 Nr. 1)",
+    "proof_read": 0,
+    "short_description": "Sklavin des Menelaos, Mutter des Megapenthes",
     "chapters": [
       {
         "start": 496,
         "end": 497,
-        "author": "Herzog-Hauser"
+        "author": "G. Herzog-Hauser."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Pierius 4",
@@ -3962,51 +4122,72 @@
     "lemma": "Pierius 7",
     "previous": "Pierius 6",
     "next": "Pierius 8",
-    "short_description": "Bischof im pamphyl. Panemoteichos aus der Mitte des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof im pamphylischen Panemoteichos 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 497,
-        "author": "Enßlin"
+        "end": 497,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Pierius 8",
     "previous": "Pierius 7",
     "next": "Pieros 1",
-    "short_description": "Gelehrter Presbyter, Prediger und Lehrer in Alexandreia zu Ende des 3. Jh. n.",
+    "proof_read": 0,
+    "short_description": "gelehrter Presbyter, Prediger und Lehrer in Alexandreia 3. Jh. n. Chr.",
     "chapters": [
       {
         "start": 497,
         "end": 498,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Pieros 1",
     "previous": "Pierius 8",
     "next": "Pieros 2",
-    "short_description": "Heros eponymos von Pieria (XX 1220 Nr. 1), Sohn des Makedon (XIV 636 Nr. 1),",
+    "proof_read": 0,
+    "short_description": "Heros eponymos von Pieria, Sohn des Makedon",
+    "wp_link": "w:en:Pierus (eponym of Pieria)",
+    "wd_link": "d:Q21567935",
     "chapters": [
       {
         "start": 498,
         "end": 499,
-        "author": "Herzog-Hauser"
+        "author": "G. Herzog-Hauser."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Pieros 2",
     "previous": "Pieros 1",
     "next": "Pietas 2",
+    "proof_read": 1,
     "short_description": "Sohn des Magnes, Vater des Hyakinthos",
     "chapters": [
       {
         "start": 499,
-        "author": "Herzog-Hauser"
+        "end": 499,
+        "author": "Gertrud Herzog-Hauser."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219",
+      "1": "261220"
+    }
   },
   {
     "lemma": "Pietas 2",
@@ -4047,13 +4228,18 @@
     "lemma": "Pinacotheca",
     "previous": "Pikoi",
     "next": "Plaetorius 18a",
+    "proof_read": 0,
+    "short_description": "der Raum zur Ausstellung von Gemälden",
     "chapters": [
       {
         "start": 500,
         "end": 502,
         "author": "A. W. Van Buren."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Plaetorius 18a",
@@ -4095,25 +4281,35 @@
     "lemma": "Platon 2a",
     "previous": "Plathane",
     "next": "Pompeius 83a",
-    "short_description": "Griech. Epigrammdichter",
+    "proof_read": 0,
+    "short_description": "griechischer Epigrammdichter",
     "chapters": [
       {
         "start": 502,
-        "author": "Peek"
+        "end": 502,
+        "author": "W. Peek."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Pompeius 83a",
     "previous": "Platon 2a",
     "next": "Pomponius 74a",
+    "proof_read": 0,
     "short_description": "Cn. P. Geminus, Briefadressat des Dionysios von Halikarnassos",
     "chapters": [
       {
         "start": 503,
-        "author": "Hanslik"
+        "end": 503,
+        "author": "Rudolf Hanslik."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Pomponius 74a",
@@ -4173,126 +4369,171 @@
     "lemma": "Praefectus Aegypti",
     "previous": "Potentia 2",
     "next": "Praenestina",
+    "proof_read": 0,
+    "short_description": "Beamter des Kaisers",
     "chapters": [
       {
         "start": 525,
         "end": 539,
         "author": "O. W. Reinmuth."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praenestina",
     "previous": "Praefectus Aegypti",
     "next": "Praepositus 1",
-    "short_description": "Die Bezeichnung der Fortuna von Praeneste",
+    "proof_read": 0,
+    "short_description": "die Fortuna von Praeneste",
     "chapters": [
       {
         "start": 539,
-        "author": "Radke"
+        "end": 539,
+        "author": "Gerhard Radke."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praepositus 1",
     "previous": "Praenestina",
     "next": "Praepositus 2",
-    "short_description": "Allg. der Vorgesetzte oder mit einer bes. Aufgabe Betraute",
+    "proof_read": 0,
+    "short_description": "allg. der Vorgesetzte oder mit einer besonderen Aufgabe Betraute",
     "chapters": [
       {
         "start": 539,
         "end": 540,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praepositus 2",
     "previous": "Praepositus 1",
     "next": "Praepositus 3",
-    "short_description": "P. im kaiserl. Haus- und Hofdienst",
+    "proof_read": 0,
+    "short_description": "im kaiserlichen Haus- und Hofdienst",
     "chapters": [
       {
         "start": 540,
         "end": 541,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praepositus 3",
     "previous": "Praepositus 2",
     "next": "Praepositus 4",
-    "short_description": "P. im öffentl. Dienst",
+    "proof_read": 0,
+    "short_description": "im öffentlichen Dienst",
     "chapters": [
       {
         "start": 541,
         "end": 548,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praepositus 4",
     "previous": "Praepositus 3",
     "next": "Praepositus 5",
+    "proof_read": 0,
     "short_description": "P. der Zwangskollegien",
     "chapters": [
       {
         "start": 548,
-        "author": "Enßlin"
+        "end": 548,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praepositus 5",
     "previous": "Praepositus 4",
     "next": "Praepositus 6",
+    "proof_read": 0,
     "short_description": "P. in der Municipalverwaltung",
     "chapters": [
       {
         "start": 548,
-        "author": "Enßlin"
+        "end": 548,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praepositus 6",
     "previous": "Praepositus 5",
     "next": "Praepositus 7",
+    "proof_read": 0,
     "short_description": "P. im Militärwesen",
     "chapters": [
       {
         "start": 548,
         "end": 555,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praepositus 7",
     "previous": "Praepositus 6",
     "next": "Praepositus 8",
+    "proof_read": 0,
     "short_description": "P. regni im Vandalenreich",
     "chapters": [
       {
         "start": 555,
         "end": 556,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praepositus 8",
     "previous": "Praepositus 7",
     "next": "Praepositus sacri cubiculi",
-    "short_description": "P. im kirchl. Bereich",
+    "proof_read": 0,
+    "short_description": "P. im kirchlichen Bereich",
     "chapters": [
       {
         "start": 556,
-        "author": "Enßlin"
+        "end": 556,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praepositus sacri cubiculi",
@@ -4334,68 +4575,103 @@
     "lemma": "Praeses",
     "previous": "Praerogativa centuria",
     "next": "Praesidia a",
-    "short_description": "Allg. Bezeichnung der Provinzstatthalter",
+    "proof_read": 0,
+    "short_description": "allgemeine Bezeichnung der Provinzstatthalter",
     "chapters": [
       {
         "start": 598,
         "end": 614,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Praesidia a",
     "previous": "Praeses",
-    "next": "Primicerius",
-    "short_description": "P. arcana Urbis, röm. Schutzgottheit(?)",
+    "next": "primicerius",
+    "proof_read": 0,
+    "short_description": "P. arcana Urbis, röm. Schutzgottheit (?)",
     "chapters": [
       {
         "start": 614,
-        "author": "Radke"
+        "end": 614,
+        "author": "Gerhard Radke."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
-    "lemma": "Primicerius",
+    "lemma": "primicerius",
     "previous": "Praesidia a",
     "next": "Primiscrinius",
-    "short_description": "Der Vorsteher eines militär. oder zivilen Officiums",
+    "proof_read": 0,
+    "short_description": "Vorsteher eines militärischen oder zivilen Officiums",
     "chapters": [
       {
         "start": 614,
         "end": 624,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Primiscrinius",
-    "previous": "Primicerius",
+    "previous": "primicerius",
     "next": "Princeps a",
-    "short_description": "Der Abteilungschef in einem Officium der kaiserl. Verwaltung",
+    "proof_read": 0,
+    "short_description": "Abteilungschef im Officium der kaiserlichen Verwaltung",
     "chapters": [
       {
         "start": 624,
         "end": 628,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "Princeps a",
     "previous": "Primiscrinius",
-    "short_description": "Der militär. oder zivile Amtsinhaber.",
+    "next": "M. Rapilius Serapio",
+    "proof_read": 0,
+    "short_description": "der militärische oder zivile Amtsinhaber",
     "chapters": [
       {
         "start": 628,
         "end": 640,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261219"
+    }
   },
   {
     "lemma": "M. Rapilius Serapio",
-    "next": "Rochen und Seedrachen"
+    "previous": "Princeps a",
+    "next": "Rochen und Seedrachen",
+    "redirect": true,
+    "proof_read": 0,
+    "chapters": [
+      {
+        "start": 641,
+        "end": 641,
+        "author": "Georg Lippold."
+      }
+    ],
+    "history": {
+      "0": "261221"
+    }
   },
   {
     "lemma": "Rochen und Seedrachen",
@@ -4426,7 +4702,21 @@
   },
   {
     "lemma": "Ῥοδιασταί",
-    "next": "Roggen"
+    "previous": "Rochen und Seedrachen",
+    "next": "Roggen",
+    "sort_key": "Rhodiastai",
+    "proof_read": 0,
+    "short_description": "Verein von auswärtigen Verehrern der Gottheit Rhodos",
+    "chapters": [
+      {
+        "start": 648,
+        "end": 648,
+        "author": "Erich Ziebarth."
+      }
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Roggen",
@@ -4820,14 +5110,18 @@
     "lemma": "Sokrates 12",
     "previous": "Sikon 2",
     "next": "Die Zweite oder Neue Sophistik",
-    "short_description": "Rhod. Aulet in der 1.H. des 3. Jh. v. Chr.",
+    "proof_read": 0,
+    "short_description": "rhodischer Aulet 3. Jh. v. Chr.",
     "chapters": [
       {
-        "start": 718,
+        "start": 717,
         "end": 719,
-        "author": "Riemann"
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Die Zweite oder Neue Sophistik",
@@ -4853,38 +5147,52 @@
     "lemma": "Sosibios 5a",
     "previous": "Die Zweite oder Neue Sophistik",
     "next": "Sosikles 2",
-    "short_description": "Athen. Didaskalos im J. 175/4 v. Chr.",
+    "proof_read": 0,
+    "short_description": "athenischer Didaskalos 175/4 v. Chr.",
     "chapters": [
       {
         "start": 781,
-        "author": "Riemann"
+        "end": 781,
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Sosikles 2",
     "previous": "Sosibios 5a",
     "next": "Sostratos 6a",
-    "short_description": "Athen. Bildhauer, Sohn des S. vgl. S. Nr. 1",
+    "proof_read": 0,
+    "short_description": "athenischer Bildhauer, Sohn des Sosikles Nr. 1",
     "chapters": [
       {
         "start": 781,
         "end": 782,
-        "author": "Lippold, Georg"
+        "author": "Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Sostratos 6a",
     "previous": "Sosikles 2",
     "next": "Sulpicius 80a",
-    "short_description": "S. vom boiot. Delion (IV 2443 Nr. 5), Wundermann im 2. Jh. n. Chr.(?)",
+    "proof_read": 0,
+    "short_description": "S. vom boiotischen Delion, Wundermann im 2. Jh. n. Chr.?",
     "chapters": [
       {
         "start": 782,
-        "author": "Schmidt"
+        "end": 782,
+        "author": "Johanna Schmidt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Sulpicius 80a",
@@ -4926,13 +5234,18 @@
     "lemma": "Symmacharii",
     "previous": "Syagras",
     "next": "Tabis 2",
-    "short_description": "Provinzialmilizen",
+    "proof_read": 0,
+    "short_description": "die barbarischen Provinzialmilizen",
     "chapters": [
       {
         "start": 783,
-        "author": "Grosse"
+        "end": 783,
+        "author": "Robert Grosse."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Tabis 2",
@@ -4953,121 +5266,174 @@
   {
     "lemma": "Talent",
     "previous": "Tabis 2",
+    "next": "Tektosagen",
+    "proof_read": 0,
     "short_description": "Gewicht- und Münzeinheit",
     "chapters": [
       {
         "start": 791,
         "end": 848,
-        "author": "Lehmann-Haupt"
+        "author": "Lehmann-Haupt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Tektosagen",
+    "previous": "Talent",
+    "next": "Telesias 2",
+    "proof_read": 0,
+    "short_description": "Kelt. Volk, Zweig der kleinasiat. Galatier = Volcae Nr. 2 Tectosages",
+    "wp_link": "w:de:Tektosagen",
+    "wd_link": "d:Q2205471",
     "chapters": [
       {
         "start": 849,
+        "end": 850,
         "author": "Fr. Heichelheim."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Telesias 2",
+    "previous": "Tektosagen",
     "next": "Tepula aqua",
-    "short_description": "Att.(?) Didaskalos zu Anfang des 4. Jh. v. Chr., Sohn des Hegesileos",
+    "proof_read": 0,
+    "short_description": "attischer (?) Didaskalos 4. Jh. v. Chr., Sohn des Hegesileos",
     "chapters": [
       {
         "start": 850,
-        "author": "Riemann"
+        "end": 850,
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Tepula aqua",
     "previous": "Telesias 2",
     "next": "Tesenouphis",
-    "short_description": "Stadtröm. Wasserleitung",
+    "proof_read": 0,
+    "short_description": "stadtrömische Wasserleitung",
     "chapters": [
       {
         "start": 850,
         "end": 851,
-        "author": "Buren"
+        "author": "A. W. Van Buren."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Tesenouphis",
     "previous": "Tepula aqua",
     "next": "Teukros 2a",
-    "short_description": "Frühkaiserzeitl. aegypt. Bildhauer(?)",
+    "proof_read": 0,
+    "short_description": "frühkaiserzeitlicher aegyptischer Bildhauer?",
     "chapters": [
       {
         "start": 851,
-        "author": "Lippold, Georg"
+        "end": 851,
+        "author": "Lippold."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Teukros 2a",
     "previous": "Tesenouphis",
     "next": "Theaios",
-    "short_description": "Metoike in Athen, Ankläger im Hermokopidenprozeß im J. 415 v. Chr.",
+    "proof_read": 0,
+    "short_description": "Metoike in Athen, Ankläger im Hermokopidenprozeß 415 v. Chr.",
     "chapters": [
       {
         "start": 851,
         "end": 852,
-        "author": "Schmidt"
+        "author": "Johanna Schmidt."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Theaios",
     "previous": "Teukros 2a",
     "next": "Thearidas 4",
-    "short_description": "Del. Agonothet im 2. Jh. v. Chr., Sohn des Phanodikos",
+    "proof_read": 0,
+    "short_description": "delischer Agonothet 2. Jh. v. Chr., Sohn des Phanodikos",
     "chapters": [
       {
         "start": 852,
-        "author": "Riemann"
+        "end": 852,
+        "author": "H. Riemann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Thearidas 4",
     "previous": "Theaios",
     "next": "Theodotos 19a",
-    "short_description": "T. von Syrakus, Bruder des Tyrannen Dionysios I. (V 882 Nr. 1) und des Leptines",
+    "proof_read": 0,
+    "short_description": "T. von Syrakus, Bruder des Tyrannen Dionysios I. und des Leptines",
     "chapters": [
       {
         "start": 852,
         "end": 853,
-        "author": "Wüst"
+        "author": "Ernst Wüst."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Theodotos 19a",
     "previous": "Thearidas 4",
     "next": "Theodotos 19b",
-    "short_description": "Mit Eubulos (S VIII 166.921 Nr. 17a) Schulhaupt der Akademie von Athen um das",
+    "proof_read": 0,
+    "short_description": "mit Eubulos Schulhaupt der Akademie von Athen um 260 n. Chr.",
     "chapters": [
       {
         "start": 853,
-        "author": "Dörrie"
+        "end": 853,
+        "author": "Heinrich Dörrie."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Theodotos 19b",
     "previous": "Theodotos 19a",
     "next": "Theokles 5",
-    "short_description": "Neuplatoniker, Schüler des Ammonios (I 1863. S III 91 Nr. 15)",
+    "proof_read": 0,
+    "short_description": "Neuplatoniker, Schüler des Ammonios",
     "chapters": [
       {
         "start": 853,
-        "author": "Dörrie"
+        "end": 853,
+        "author": "Heinrich Dörrie."
       }
-    ]
+    ],
+    "history": {
+      "0": "261220"
+    }
   },
   {
     "lemma": "Theokles 5",
