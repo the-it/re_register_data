@@ -3127,6 +3127,7 @@
   {
     "lemma": "Orothophanitae",
     "previous": "Orbelos",
+    "next": "Otene",
     "proof_read": 2,
     "short_description": "Volk am Unterlauf des Euphrat(?)",
     "no_creative_height": true,
@@ -3143,7 +3144,19 @@
   },
   {
     "lemma": "Otene",
-    "next": "Otio Scythae"
+    "previous": "Orothophanitae",
+    "next": "Otio Scythae",
+    "proof_read": 1,
+    "chapters": [
+      {
+        "start": 374,
+        "end": 374
+      }
+    ],
+    "history": {
+      "0": "261222",
+      "1": "261223"
+    }
   },
   {
     "lemma": "Otio Scythae",
@@ -3537,7 +3550,7 @@
     "lemma": "Piala",
     "previous": "Phylarchos 1",
     "next": "Pialai",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Ort in der Senke",
     "chapters": [
       {
@@ -3547,7 +3560,8 @@
       }
     ],
     "history": {
-      "0": "261218"
+      "0": "261218",
+      "1": "261223"
     }
   },
   {
@@ -3942,17 +3956,18 @@
     "lemma": "Pieria 3",
     "previous": "Πιέφιγοι",
     "next": "Pieria 4",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Nymphe",
     "chapters": [
       {
         "start": 494,
         "end": 495,
-        "author": "G. Herzog-Hauser."
+        "author": "Gertrud Herzog-Hauser."
       }
     ],
     "history": {
-      "0": "261218"
+      "0": "261218",
+      "1": "261223"
     }
   },
   {
@@ -4015,7 +4030,7 @@
     "lemma": "Pierides 1",
     "previous": "Pieria 6",
     "next": "Pierides 2",
-    "proof_read": 0,
+    "proof_read": 1,
     "chapters": [
       {
         "start": 495,
@@ -4024,7 +4039,8 @@
       }
     ],
     "history": {
-      "0": "261218"
+      "0": "261218",
+      "1": "261223"
     }
   },
   {
@@ -4049,17 +4065,18 @@
     "lemma": "Pieris",
     "previous": "Pierides 2",
     "next": "Pierius 4",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Sklavin des Menelaos, Mutter des Megapenthes",
     "chapters": [
       {
         "start": 496,
         "end": 497,
-        "author": "G. Herzog-Hauser."
+        "author": "Gertrud Herzog-Hauser."
       }
     ],
     "history": {
-      "0": "261219"
+      "0": "261219",
+      "1": "261223"
     }
   },
   {
@@ -4154,7 +4171,7 @@
     "lemma": "Pieros 1",
     "previous": "Pierius 8",
     "next": "Pieros 2",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Heros eponymos von Pieria, Sohn des Makedon",
     "wp_link": "w:en:Pierus (eponym of Pieria)",
     "wd_link": "d:Q21567935",
@@ -4162,11 +4179,12 @@
       {
         "start": 498,
         "end": 499,
-        "author": "G. Herzog-Hauser."
+        "author": "Gertrud Herzog-Hauser."
       }
     ],
     "history": {
-      "0": "261219"
+      "0": "261219",
+      "1": "261223"
     }
   },
   {
@@ -4658,8 +4676,8 @@
     "lemma": "M. Rapilius Serapio",
     "previous": "Princeps a",
     "next": "Rochen und Seedrachen",
-    "redirect": true,
-    "proof_read": 0,
+    "redirect": "Serapion 8",
+    "proof_read": 1,
     "chapters": [
       {
         "start": 641,
@@ -4668,7 +4686,8 @@
       }
     ],
     "history": {
-      "0": "261221"
+      "0": "261221",
+      "1": "261223"
     }
   },
   {
@@ -6007,7 +6026,7 @@
   },
   {
     "lemma": "Laetus 5a",
-    "next": "Laetus 1a",
+    "next": "Lampadius 11",
     "proof_read": 0,
     "short_description": "Quintilius L., praef. urbi zwischen 395 und 408 n. Chr.",
     "chapters": [
@@ -6023,25 +6042,38 @@
   },
   {
     "lemma": "Lampadius 11",
+    "previous": "Laetus 5a",
     "next": "Lampadius 12",
-    "short_description": "Fl. (Postumius?) L., Konsul im J. 530 n. Chr., Nachkomme des Postumius L. Nr. 8",
+    "proof_read": 0,
+    "short_description": "Konsul 530 n. Chr., Nachkomme des Postumius L.",
     "chapters": [
       {
-        "start": 923
+        "start": 923,
+        "end": 923,
+        "author": "Wilh. Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222",
+      "1": "261223"
+    }
   },
   {
     "lemma": "Lampadius 12",
     "previous": "Lampadius 11",
     "next": "Lampetius 1",
-    "short_description": "Bischof von Urbs Salvia im J. 499 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Urbs Salvia 499 n. Chr.",
     "chapters": [
       {
         "start": 923,
-        "author": "Enßlin"
+        "end": 923,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Lampetius 1",
@@ -6065,43 +6097,59 @@
     "lemma": "Lampetius 2",
     "previous": "Lampetius 1",
     "next": "Lampius",
-    "short_description": "Messalian. Priester in der 2. H. des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "messalianischer Priester 5. Jh. n. Chr.",
     "chapters": [
       {
-        "start": 923
+        "start": 923,
+        "end": 923,
+        "author": "Wilh. Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222",
+      "1": "261223"
+    }
   },
   {
     "lemma": "Lampius",
     "previous": "Lampetius 2",
     "next": "Lamponianos",
-    "short_description": "Bischof von Barcelona im J. 394 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Barcino 394 n. Chr.",
     "chapters": [
       {
         "start": 923,
-        "author": "Enßlin"
+        "end": 923,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Lamponianos",
     "previous": "Lampius",
     "next": "Lampridius 3a",
-    "short_description": "Priester im libyschen Ptolemais zu Anfang des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Priester im libyschen Ptolemais 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 923,
         "end": 924,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Lampridius 3a",
     "previous": "Lamponianos",
     "next": "Lanthacarius",
-    "proof_read": 2,
+    "proof_read": 3,
     "short_description": "cl(arissimae) m(emoriae) vir, dessen Sohn Vipsanianius 428 starb",
     "no_creative_height": true,
     "chapters": [
@@ -6112,20 +6160,26 @@
       }
     ],
     "history": {
-      "2": "211116"
+      "2": "211116",
+      "3": "261223"
     }
   },
   {
     "lemma": "Lanthacarius",
     "previous": "Lampridius 3a",
     "next": "Largius 3a",
+    "proof_read": 0,
     "short_description": "Heerführer in Italien unter dem Frankenkönig Theodebert I.",
     "chapters": [
       {
         "start": 924,
-        "author": "Enßlin"
+        "end": 924,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Largius 3a",
@@ -6167,74 +6221,108 @@
     "lemma": "Latinus 8",
     "previous": "Latinilla",
     "next": "Latinus 9",
-    "short_description": "v. i. und Patricius, Gesandter nach Konstantinopel im J. 476 n. Chr.",
+    "proof_read": 0,
+    "short_description": "v. i. und Patricius, Gesandter nach Konstantinopel 476 n. Chr.",
     "chapters": [
       {
         "start": 924,
-        "author": "Enßlin"
+        "end": 924,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Latinus 9",
     "previous": "Latinus 8",
     "next": "Latronianus 2",
-    "short_description": "Fl. L., Bischof von Brixia",
+    "proof_read": 0,
+    "short_description": "Bischof von Brixia",
     "chapters": [
       {
         "start": 924,
-        "author": "Enßlin"
+        "end": 924,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Latronianus 2",
     "previous": "Latinus 9",
     "next": "Laudaricus",
-    "short_description": "Laienanhänger des Priscillianus im J. 385 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Laienanhänger des Priscillianus 385 n. Chr.",
+    "wp_link": "w:en:Latronianus",
+    "ws_link": "s:it:Autore:Latroniano",
+    "wd_link": "d:Q3827548",
     "chapters": [
       {
         "start": 924,
-        "author": "Enßlin"
+        "end": 924,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laudaricus",
     "previous": "Latronianus 2",
     "next": "Laurentia 1",
+    "proof_read": 0,
     "short_description": "Verwandter des Hunnenkönigs Attila",
+    "wp_link": "w:en:Laudaricus",
+    "wd_link": "d:Q20811152",
     "chapters": [
       {
         "start": 924,
-        "author": "Enßlin"
+        "end": 924,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentia 1",
     "previous": "Laudaricus",
     "next": "Laurentia 2",
-    "short_description": "Mutter des Papstes Damasus (IV 2048 Nr. 7)",
+    "proof_read": 0,
+    "short_description": "Mutter des Papstes Damasos",
     "chapters": [
       {
         "start": 924,
         "end": 925,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentia 2",
     "previous": "Laurentia 1",
     "next": "Laurentius 7",
-    "short_description": "s. f. im 5./6. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "f. s. im 5./6. Jh. n. Chr.",
     "chapters": [
       {
         "start": 925,
-        "author": "Enßlin"
+        "end": 925,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 7",
@@ -6276,13 +6364,18 @@
     "lemma": "Laurentius 9",
     "previous": "Laurentius 8",
     "next": "Laurentius 10",
-    "short_description": "V. s.(?) im J. 452 n. Chr.",
+    "proof_read": 0,
+    "short_description": "v. s. (?) im J. 452 n. Chr.",
     "chapters": [
       {
         "start": 925,
-        "author": "Enßlin"
+        "end": 925,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 10",
@@ -6324,25 +6417,35 @@
     "lemma": "Laurentius 12",
     "previous": "Laurentius 11",
     "next": "Laurentius 13",
-    "short_description": "V. s. in der 1. H. des 6. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "v. s. 6. Jh. n. Chr.",
     "chapters": [
       {
         "start": 925,
-        "author": "Enßlin"
+        "end": 925,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 13",
     "previous": "Laurentius 12",
     "next": "Laurentius 14",
-    "short_description": "Beauftragter des Cassiodor im J. 537/8 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Beauftragter des Cassiodor 537 n. Chr.",
     "chapters": [
       {
         "start": 925,
-        "author": "Enßlin"
+        "end": 925,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 14",
@@ -6384,13 +6487,18 @@
     "lemma": "Laurentius 16",
     "previous": "Laurentius 15",
     "next": "Laurentius 17",
-    "short_description": "V. s.",
+    "proof_read": 0,
+    "short_description": "v. s.",
     "chapters": [
       {
         "start": 925,
-        "author": "Enßlin"
+        "end": 925,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 17",
@@ -6414,86 +6522,120 @@
     "lemma": "Laurentius 18",
     "previous": "Laurentius 17",
     "next": "Laurentius 19",
-    "short_description": "sublimis vir",
+    "proof_read": 0,
+    "short_description": "vir sublimis",
     "chapters": [
       {
         "start": 926,
-        "author": "Enßlin"
+        "end": 926,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 19",
     "previous": "Laurentius 18",
     "next": "Laurentius 20",
+    "proof_read": 0,
     "short_description": "Adressat eines Epithalamium im 4./5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 926,
-        "author": "Enßlin"
+        "end": 926,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 20",
     "previous": "Laurentius 19",
     "next": "Laurentius 21",
-    "short_description": "Primicerius notariorum (der päpstl. Kanzlei?) zu Anfang des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Primicerius notariorum (der päpstl. Kanzlei?) 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 926,
-        "author": "Enßlin"
+        "end": 926,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 21",
     "previous": "Laurentius 20",
     "next": "Laurentius 22-(22a)",
-    "short_description": "Diakon in Rom im J. 258 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Diakon in Rom 258 n. Chr.",
     "chapters": [
       {
         "start": 926,
-        "author": "Enßlin"
+        "end": 926,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 22-(22a)",
     "previous": "Laurentius 21",
     "next": "Laurentius 23",
-    "sort_key": "Laurentius 22",
-    "short_description": "Zwei ital. Bischöfe auf der Synode zu Rom im J. 495 n. Chr.",
+    "proof_read": 0,
+    "short_description": "zwei italische Bischöfe auf der Synode zu Rom 495 n. Chr.",
     "chapters": [
       {
         "start": 926,
-        "author": "Enßlin"
+        "end": 926,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 23",
     "previous": "Laurentius 22-(22a)",
     "next": "Laurentius 24",
-    "short_description": "Bischof von Trebi in den J. 487-502 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Trebi 487–502 n. Chr.",
     "chapters": [
       {
         "start": 926,
-        "author": "Enßlin"
+        "end": 926,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 24",
     "previous": "Laurentius 23",
     "next": "Laurentius 25",
-    "short_description": "Bischof von Bergomum im J. 502 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Bergomum 502 n. Chr.",
     "chapters": [
       {
         "start": 926,
-        "author": "Enßlin"
+        "end": 926,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 25",
@@ -6535,13 +6677,18 @@
     "lemma": "Laurentius 27",
     "previous": "Laurentius 26",
     "next": "Laurentius 28-(28d)",
-    "short_description": "Bischof von Mediolanum zu Ende des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Mediolanum 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 927,
-        "author": "Enßlin"
+        "end": 927,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261222"
+    }
   },
   {
     "lemma": "Laurentius 28-(28d)",
