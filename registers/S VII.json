@@ -10549,22 +10549,23 @@
     "lemma": "Scrutarius",
     "previous": "Scalptor",
     "next": "Scrutator",
-    "proof_read": 1,
+    "proof_read": 0,
     "short_description": "Centurio der legio XVI in augusteischer Zeit",
     "chapters": [
       {
-        "start": 1203,
-        "end": 1203
+        "start": 1202,
+        "end": 1202,
+        "author": "Rudolf Hanslik."
       }
     ],
     "history": {
-      "0": "261215",
-      "1": "261220"
+      "0": "261225"
     }
   },
   {
     "lemma": "Scrutator",
     "previous": "Scrutarius",
+    "next": "Scutarius 2",
     "proof_read": 0,
     "short_description": "amtliche Bezeichnung des Zollrevisors",
     "chapters": [
@@ -10580,20 +10581,19 @@
   },
   {
     "lemma": "Scutarius 2",
-    "previous": "Scalptor",
+    "previous": "Scrutator",
     "next": "Sedatius 1",
-    "sort_key": "Scutarius 2",
-    "proof_read": 0,
-    "short_description": "richtig: Scrutarius, evocatus Augusti in Rom",
+    "proof_read": 2,
+    "short_description": "evocatus Augusti in Rom, richtig: Scrutarius",
     "chapters": [
       {
-        "start": 1202,
-        "end": 1202,
-        "author": "Rudolf Hanslik."
+        "start": 1203,
+        "end": 1203
       }
     ],
     "history": {
-      "0": "261212"
+      "0": "261212",
+      "2": "261225"
     }
   },
   {

@@ -3497,7 +3497,6 @@
   {
     "lemma": "Philomelos 4a",
     "previous": "Philinos 4a",
-    "next": "Philon 62",
     "proof_read": 0,
     "short_description": "Archon in Salamis 4. Jh. v. Chr.",
     "chapters": [
@@ -3513,6 +3512,7 @@
   },
   {
     "lemma": "Photios 13",
+    "previous": "Philophron 4",
     "next": "Phylarchos 1",
     "proof_read": 1,
     "short_description": "Patriarch von Konstantinopel 9. Jh. n. Chr.",
@@ -6698,14 +6698,18 @@
     "lemma": "Laurentius 28-(28d)",
     "previous": "Laurentius 27",
     "next": "Laurentius 29",
-    "sort_key": "Laurentius 28",
-    "short_description": "Fünf Presbyter auf den Synoden zu Rom in den J. 487 und 495 n. Chr. vgl.",
+    "proof_read": 0,
+    "short_description": "fünf Presbyter auf den Synoden zu Rom 487 und 495 n. Chr.",
     "chapters": [
       {
         "start": 927,
-        "author": "Enßlin"
+        "end": 928,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Laurentius 29",
@@ -6729,61 +6733,86 @@
     "lemma": "Laurentius 30",
     "previous": "Laurentius 29",
     "next": "Laurentius 31",
-    "short_description": "Bischof von Lychnidos-Ochrida zu Anfang des 6. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Lychnidos-Ochrida 6. Jh. n. Chr.",
     "chapters": [
       {
         "start": 928,
-        "author": "Enßlin"
+        "end": 928,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Laurentius 31",
     "previous": "Laurentius 30",
     "next": "Lauricius 2",
-    "short_description": "Caelius L., Gegenpapst des Symmachus 498/9 und 502-506 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Caelius L., Gegenpapst des Symmachus 498/9 und 502–506 n. Chr.",
     "chapters": [
       {
         "start": 928,
-        "author": "Enßlin"
+        "end": 929,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Lauricius 2",
     "previous": "Laurentius 31",
     "next": "Laurus 3",
-    "short_description": "L. Vo[---], Prokonsul oder Legat der Provinz Cyprus",
+    "proof_read": 0,
+    "short_description": "Cubicularius unter Kaiser Honorius(?)",
     "chapters": [
       {
         "start": 929,
-        "author": "Enßlin"
+        "end": 930,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Laurus 3",
     "previous": "Lauricius 2",
     "next": "Lazarus 1",
-    "short_description": "Vandalenfreundlicher Karthager, von Belisar im J. 533 n. Chr. hingerichtet",
+    "proof_read": 0,
+    "short_description": "vandalenfreundlicher Karthager, von Belisar 533 n. Chr. hingerichtet",
     "chapters": [
       {
         "start": 930,
-        "author": "Enßlin"
+        "end": 930,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Lazarus 1",
     "previous": "Laurus 3",
     "next": "Lazarus 2",
-    "short_description": "Röm. Abteilungsführer im Gotenkrieg im J. 548 n. Chr.",
+    "proof_read": 0,
+    "short_description": "römischer Abteilungsführer im Gotenkrieg 548 n. Chr.",
     "chapters": [
       {
         "start": 930,
-        "author": "Enßlin"
+        "end": 930,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Lazarus 2",
@@ -6807,13 +6836,18 @@
     "lemma": "Lazarus 3",
     "previous": "Lazarus 2",
     "next": "Lea 2",
-    "short_description": "Bischof von Aquae Sextiae in den J. 409-412 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Aquae Sextiae 409–412 n. Chr.",
     "chapters": [
       {
         "start": 930,
-        "author": "Enßlin"
+        "end": 930,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Lea 2",
@@ -6839,13 +6873,18 @@
     "lemma": "Leander",
     "previous": "Lea 2",
     "next": "Lemmatios",
-    "short_description": "Bischof von Hispalis 584-601 n. Chr., Bruder des Isidorus von Sevilla",
+    "proof_read": 0,
+    "short_description": "Bischof von Hispalis 584–601 n. Chr.",
     "chapters": [
       {
         "start": 931,
-        "author": "Enßlin"
+        "end": 931,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Lemmatios",
@@ -6869,38 +6908,52 @@
     "lemma": "Leo 7a",
     "previous": "Lemmatios",
     "next": "Leo 7b",
-    "short_description": "Magister officiorum in der 2. H. des 4. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Magister officiorum 4. Jh. n. Chr.",
     "chapters": [
       {
         "start": 931,
         "end": 932,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leo 7b",
     "previous": "Leo 7a",
     "next": "Leo 7c",
-    "short_description": "Hoher Offizier unter Arcadius",
+    "proof_read": 0,
+    "short_description": "Hoher Offizier unter Arkadios",
     "chapters": [
       {
         "start": 932,
-        "author": "Enßlin"
+        "end": 932,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leo 7c",
     "previous": "Leo 7b",
     "next": "Leo 7d",
+    "proof_read": 0,
     "short_description": "Briefadressat des Symmachus",
     "chapters": [
       {
         "start": 932,
-        "author": "Enßlin"
+        "end": 932,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leo 7d",
@@ -6942,14 +6995,18 @@
     "lemma": "Leo 7f",
     "previous": "Leo 7e",
     "next": "Leo 7g",
-    "short_description": "Dichter und Jurist am Hof der Westgotenkönige Euricus und Alaricus II. Nr. 4",
+    "proof_read": 0,
+    "short_description": "Dichter und Jurist am Hof der Westgotenkönige",
     "chapters": [
       {
         "start": 932,
         "end": 933,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leo 7g",
@@ -6973,39 +7030,52 @@
     "lemma": "Leo 7h",
     "previous": "Leo 7g",
     "next": "Leo 7i",
-    "short_description": "Bischof, Vater des Papstes Damasos (IV 2048 Nr. 7)(?), Gatte der Laurentia (S",
+    "proof_read": 0,
+    "short_description": "Bischof, Vater des Papstes Damasos, Gatte der Laurentia",
     "chapters": [
       {
         "start": 933,
-        "author": "Enßlin"
+        "end": 933,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leo 7i",
     "previous": "Leo 7h",
     "next": "Leo 7j",
-    "sort_key": "Leo 7i",
-    "short_description": "Bischof von Sabrata unter dem Vandalenkönig Hunericus (VIII 2582)",
+    "proof_read": 0,
+    "short_description": "Bischof von Turiasso 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 933,
-        "author": "Enßlin"
+        "end": 933,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leo 7j",
     "previous": "Leo 7i",
     "next": "Leo 7k",
-    "sort_key": "Leo 7i 2",
-    "short_description": "Bischof von Sabrata unter dem Vandalenkönig Hunericus (VIII 2582)",
+    "proof_read": 0,
+    "short_description": "Bischof von Sabrata unter dem Vandalenkönig Hunericus",
     "chapters": [
       {
         "start": 933,
-        "author": "Enßlin"
+        "end": 933,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leo 7k",
@@ -7180,14 +7250,18 @@
     "lemma": "Leonas",
     "previous": "Leodefridus",
     "next": "Leonianus 1",
+    "proof_read": 0,
     "short_description": "Comes unter Constantius II.",
     "chapters": [
       {
         "start": 933,
         "end": 934,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leonianus 1",
@@ -7248,25 +7322,35 @@
     "lemma": "Leonides 6",
     "previous": "Leonides 4a",
     "next": "Leonides 7",
-    "short_description": "Angebl. Mitverfasser der Andreasakten",
+    "proof_read": 0,
+    "short_description": "angeblicher Mitverfasser der Andreasakten",
     "chapters": [
       {
         "start": 934,
-        "author": "Enßlin"
+        "end": 934,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leonides 7",
     "previous": "Leonides 6",
     "next": "Leonius",
-    "short_description": "Vater des alexandrin. Kirchenlehrers Origenes",
+    "proof_read": 0,
+    "short_description": "Vater des alexandrinischen Kirchenlehrers Origenes",
     "chapters": [
       {
         "start": 934,
-        "author": "Enßlin"
+        "end": 934,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leonius",
@@ -7290,13 +7374,18 @@
     "lemma": "Leonteus 3a",
     "previous": "Leonius",
     "next": "Leontia 1",
+    "proof_read": 0,
     "short_description": "Curator der Galla Placidia",
     "chapters": [
       {
         "start": 934,
-        "author": "Enßlin"
+        "end": 934,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leontia 1",
@@ -7320,14 +7409,18 @@
     "lemma": "Leontia 2",
     "previous": "Leontia 1",
     "next": "Leontia 3",
-    "short_description": "Tochter des Kaisers Leo I. Nr. 3, Gattin des Fl. Marcianus Nr. 35",
+    "proof_read": 0,
+    "short_description": "Tochter des Kaisers Leo I., Gattin des Fl. Marcianus",
     "chapters": [
       {
         "start": 934,
         "end": 935,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leontia 3",
@@ -7351,13 +7444,18 @@
     "lemma": "Leontia 4",
     "previous": "Leontia 3",
     "next": "Leonticus",
+    "proof_read": 0,
     "short_description": "Gattin des Kaisers Phokas",
     "chapters": [
       {
         "start": 935,
-        "author": "Enßlin"
+        "end": 935,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leonticus",
@@ -7417,61 +7515,88 @@
     "lemma": "Leontius 5",
     "previous": "Leontius 4",
     "next": "Leontius 6",
-    "short_description": "Fl. Iulius L., Praeses der Provinz Helenopontos in den J. 334-337 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Fl. Iulius L., Praeses der Provinz Helenopontos 334–337 n. Chr.",
     "chapters": [
       {
         "start": 935,
-        "author": "Enßlin"
+        "end": 935,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leontius 6",
     "previous": "Leontius 5",
     "next": "Leontius 7",
-    "short_description": "Fl. Domitius L., Konsul im J. 344 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Fl. Domitius L., Konsul 344 n. Chr.",
     "chapters": [
       {
         "start": 935,
-        "author": "Enßlin"
+        "end": 936,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leontius 7",
     "previous": "Leontius 6",
     "next": "Leontius 8",
-    "short_description": "Fl. L., praef. urbi in den J. 355/6 und 359 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Fl. L., praef. urbi 355/6 und 359 n. Chr.",
+    "wp_link": "w:it:Flavio Leonzio",
+    "wd_link": "d:Q3746492",
     "chapters": [
       {
         "start": 936,
-        "author": "Enßlin"
+        "end": 936,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leontius 8",
     "previous": "Leontius 7",
     "next": "Leontius 9",
-    "short_description": "Fl. L., v. p., dux per Africam im J. 315/6 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Fl. L., v. p., dux per Africam 315/6 n. Chr.",
     "chapters": [
       {
         "start": 936,
-        "author": "Enßlin"
+        "end": 936,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261223"
+    }
   },
   {
     "lemma": "Leontius 9",
     "previous": "Leontius 8",
     "next": "Leontius 10",
-    "short_description": "Armen. Rhetor, Schüler des Gaudentius (VII 859 Nr. 2), Briefadressat des",
+    "proof_read": 0,
+    "short_description": "armenischer Rhetor, Schüler des Gaudentius, Briefadressat des Libanios",
     "chapters": [
       {
         "start": 936,
-        "author": "Enßlin"
+        "end": 937,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 10",
@@ -7495,13 +7620,18 @@
     "lemma": "Leontius 11",
     "previous": "Leontius 10",
     "next": "Leontius 12",
+    "proof_read": 0,
     "short_description": "Domesticus peditum unter Kaiser Iulian",
     "chapters": [
       {
         "start": 937,
-        "author": "Enßlin"
+        "end": 937,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 12",
@@ -7525,13 +7655,18 @@
     "lemma": "Leontius 13",
     "previous": "Leontius 12",
     "next": "Leontius 14",
-    "short_description": "Praepositus unter Equitius (VI 321 Nr. 1) im J. 370 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Praepositus unter Equitius 370 n. Chr.",
     "chapters": [
       {
         "start": 937,
-        "author": "Enßlin"
+        "end": 937,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 14",
@@ -7574,26 +7709,35 @@
     "lemma": "Leontius 16",
     "previous": "Leontius 15",
     "next": "Leontius 17",
+    "proof_read": 0,
     "short_description": "Consularis Phoenices im J. 372 n. Chr.",
     "chapters": [
       {
         "start": 937,
         "end": 938,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 17",
     "previous": "Leontius 16",
     "next": "Leontius 18",
-    "short_description": "Peraequator im kappadok. Caesarea z.Zt. Basileios' d.Gr.",
+    "proof_read": 0,
+    "short_description": "Peraequator im kappadok. Caesarea zur Zeit Basileios’ d. Gr.",
     "chapters": [
       {
         "start": 938,
-        "author": "Enßlin"
+        "end": 938,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 18",
@@ -7635,13 +7779,18 @@
     "lemma": "Leontius 20",
     "previous": "Leontius 19",
     "next": "Leontius 21",
-    "short_description": "Consularis Phoenices im J. 392 n. Chr., Schüler des Libanios",
+    "proof_read": 0,
+    "short_description": "Consularis Phoenices 392 n. Chr., Schüler des Libanios",
     "chapters": [
       {
         "start": 938,
-        "author": "Enßlin"
+        "end": 938,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 21",
@@ -7665,26 +7814,35 @@
     "lemma": "Leontius 22",
     "previous": "Leontius 21",
     "next": "Leontius 23",
-    "short_description": "Praef. praet. per Illyricum unter Theodosius II. = L., Gründer der Kirche des",
+    "proof_read": 0,
+    "short_description": "Praef. praet. per Illyricum unter Theodosius II.",
     "chapters": [
       {
         "start": 938,
         "end": 939,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 23",
     "previous": "Leontius 22",
     "next": "Leontius 24",
-    "short_description": "Rhetoriklehrer in Athen um 400 n. Chr., Vater der Athenaïs, der nachmaligen",
+    "proof_read": 0,
+    "short_description": "Rhetoriklehrer in Athen um 400 n. Chr., Vater der Athenais",
     "chapters": [
       {
         "start": 939,
-        "author": "Enßlin"
+        "end": 939,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 24",
@@ -7708,13 +7866,18 @@
     "lemma": "Leontius 25",
     "previous": "Leontius 24",
     "next": "Leontius 26",
-    "short_description": "Praef. urbi in Konstantinopel im J. 434 oder 435 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Praef. urbi in Konstantinopel 434 oder 435 n. Chr.",
     "chapters": [
       {
         "start": 939,
-        "author": "Enßlin"
+        "end": 939,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 26",
@@ -7756,26 +7919,35 @@
     "lemma": "Leontius 28",
     "previous": "Leontius 27",
     "next": "Leontius 29",
+    "proof_read": 0,
     "short_description": "Usurpator unter Kaiser Zenon",
     "chapters": [
       {
         "start": 939,
         "end": 941,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 29",
     "previous": "Leontius 28",
     "next": "Leontius 30",
-    "short_description": "Praef. praet. in den J. 502-510 n. Chr., Sohn des Eudoxius (VI 927 Nr. 4)",
+    "proof_read": 0,
+    "short_description": "Praef. praet. 502–510 n. Chr., Sohn des Eudoxius",
     "chapters": [
       {
         "start": 941,
-        "author": "Enßlin"
+        "end": 941,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 30",
@@ -7817,12 +7989,17 @@
     "lemma": "Leontius 32",
     "previous": "Leontius 31",
     "next": "Leontius 33",
-    "short_description": "Sohn des Bischofs Ruricius (I A 1233 [K] Nr. 3) von Augustoritum",
+    "proof_read": 0,
+    "short_description": "Sohn des Bischofs Ruricius von Augustoritum",
     "chapters": [
       {
-        "start": 941
+        "start": 941,
+        "end": 942
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 33",
@@ -7846,13 +8023,18 @@
     "lemma": "Leontius 34",
     "previous": "Leontius 33",
     "next": "Leontius 35",
-    "short_description": "V. s. unter Kaiser Iustinus I.",
+    "proof_read": 0,
+    "short_description": "v. s. unter Kaiser Iustinus I.",
     "chapters": [
       {
         "start": 942,
-        "author": "Enßlin"
+        "end": 942,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 35",
@@ -7876,13 +8058,18 @@
     "lemma": "Leontius 36",
     "previous": "Leontius 35",
     "next": "Leontius 37",
-    "short_description": "Comes sacrarum largitionum(?) unter Kaiser Phokas um 600 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Comes sacrarum largitionum (?) unter Kaiser Phokas um 600 n. Chr.",
     "chapters": [
       {
         "start": 942,
-        "author": "Enßlin"
+        "end": 942,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 37",
@@ -7981,25 +8168,35 @@
     "lemma": "Leontius 42",
     "previous": "Leontius 41",
     "next": "Leontius 43",
-    "short_description": "Bischof von Komana in der 2. H. des 4. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Komana 4. Jh. n. Chr.",
     "chapters": [
       {
         "start": 944,
-        "author": "Enßlin"
+        "end": 944,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 43",
     "previous": "Leontius 42",
     "next": "Leontius 44",
-    "short_description": "Bischof von Salona unter Papst Damasos (IV 2048 Nr. 7)",
+    "proof_read": 0,
+    "short_description": "Bischof von Salona unter Papst Damasos",
     "chapters": [
       {
         "start": 944,
-        "author": "Enßlin"
+        "end": 944,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 44",
@@ -8023,38 +8220,52 @@
     "lemma": "Leontius 45",
     "previous": "Leontius 44",
     "next": "Leontius 46",
+    "proof_read": 0,
     "short_description": "Bischof von Ankyra um 400 n. Chr.",
     "chapters": [
       {
         "start": 944,
         "end": 945,
-        "author": "Enßlin"
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 46",
     "previous": "Leontius 45",
     "next": "Leontius 47",
-    "short_description": "Adressat des Gregor von Nazianz im J. 381 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Adressat des Gregor von Nazianz 381 n. Chr.",
     "chapters": [
       {
         "start": 945,
-        "author": "Enßlin"
+        "end": 945,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 47",
     "previous": "Leontius 46",
     "next": "Leontius 48",
-    "short_description": "Presbyter in der 2. H. des 4. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Presbyter 4. Jh. n. Chr.",
     "chapters": [
       {
         "start": 945,
-        "author": "Enßlin"
+        "end": 945,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 48",
@@ -8114,97 +8325,137 @@
     "lemma": "Leontius 51",
     "previous": "Leontius 50",
     "next": "Leontius 52",
-    "short_description": "Presbyter in Rom um 400 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Presbyter in Rom um 400 n. Chr",
     "chapters": [
       {
         "start": 945,
-        "author": "Enßlin"
+        "end": 945,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 52",
     "previous": "Leontius 51",
     "next": "Leontius 52a",
-    "short_description": "Bischof von Magnesia a. M. um die Mitte des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Magnesia a. M. 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 945,
-        "author": "Enßlin"
+        "end": 945,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 52a",
     "previous": "Leontius 52",
     "next": "Leontius 53",
-    "short_description": "Bischof von Askalon um die Mitte des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Askalon 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 945,
-        "author": "Enßlin"
+        "end": 945,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 53",
     "previous": "Leontius 52a",
     "next": "Leontius 54",
-    "short_description": "Bischof von Araxa, Teilnehmer an dem Konzil von Chalkedon im J. 451 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Araxa, am Konzil von Chalkedon 451 n. Chr.",
     "chapters": [
       {
         "start": 945,
-        "author": "Enßlin"
+        "end": 946,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 54",
     "previous": "Leontius 53",
     "next": "Leontius 54a",
-    "short_description": "Bischof des numid. Buruc z. Zt. des Vandalenkönigs Hunericus (VIII 2582)",
+    "proof_read": 0,
+    "short_description": "Bischof des numidischen Buruc zur Zeit des Vandalenkönigs Hunericus",
     "chapters": [
       {
         "start": 946,
-        "author": "Enßlin"
+        "end": 946,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 54a",
     "previous": "Leontius 54",
     "next": "Leontius 55",
-    "short_description": "Bischof im byzacen. Decoriana z. Zt. des Vandalenkönigs Hunericus",
+    "proof_read": 0,
+    "short_description": "Bischof im byzacen. Decoriana zur Zeit des Vandalenkönigs Hunericus",
     "chapters": [
       {
         "start": 946,
-        "author": "Enßlin"
+        "end": 946,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261224"
+    }
   },
   {
     "lemma": "Leontius 55",
     "previous": "Leontius 54a",
     "next": "Leontius 56",
-    "short_description": "Bischof von Arelate in der 2. H. des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Arelate 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 946,
-        "author": "Enßlin"
+        "end": 947,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leontius 56",
     "previous": "Leontius 55",
     "next": "Leontius 57",
+    "proof_read": 0,
     "short_description": "Abt von Lerinum um 500 n. Chr.",
     "chapters": [
       {
         "start": 947,
-        "author": "Enßlin"
+        "end": 947,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leontius 57",
@@ -8228,169 +8479,239 @@
     "lemma": "Leopardus 1",
     "previous": "Leontius 57",
     "next": "Leopardus 2",
-    "short_description": "Presbyter in Rom zu Ende des 4. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Presbyter in Rom 4. Jh. n. Chr.",
     "chapters": [
       {
         "start": 947,
-        "author": "Enßlin"
+        "end": 947,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leopardus 2",
     "previous": "Leopardus 1",
     "next": "Leporius 1",
-    "short_description": "Lektor an der Kirche S. Pudentiana in der 2. H. des 4. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "Lektor an der Kirche S. Pudentiana 4. Jh. n. Chr.",
     "chapters": [
       {
         "start": 947,
-        "author": "Enßlin"
+        "end": 947,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leporius 1",
     "previous": "Leopardus 2",
     "next": "Leporius 2",
+    "proof_read": 0,
     "short_description": "Adressat des Symmachus",
     "chapters": [
       {
         "start": 947,
-        "author": "Enßlin"
+        "end": 947,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leporius 2",
     "previous": "Leporius 1",
     "next": "Leporius 3",
-    "short_description": "V. s. aus der Gegend von Mediolanum",
+    "proof_read": 0,
+    "short_description": "v. s. aus der Gegend von Mediolanum",
     "chapters": [
       {
         "start": 947,
-        "author": "Enßlin"
+        "end": 947,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leporius 3",
     "previous": "Leporius 2",
     "next": "Leporius 4",
-    "short_description": "Gall. Mönch und Presbyter in der 1.H. des 5. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "gallischer Mönch und Presbyter 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 947,
-        "author": "Enßlin"
+        "end": 948,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leporius 4",
     "previous": "Leporius 3",
     "next": "Leporius 5",
+    "proof_read": 0,
     "short_description": "Presbyter in Hippo",
     "chapters": [
       {
         "start": 948,
-        "author": "Enßlin"
+        "end": 948,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leporius 5",
     "previous": "Leporius 4",
     "next": "Lepus 2",
-    "short_description": "Bischof der numid. Auguritani z.Zt. des Vandalenkönigs Hunericus (VIII 2582)",
+    "proof_read": 0,
+    "short_description": "Bischof der numidischen Auguritani",
     "chapters": [
       {
         "start": 948,
-        "author": "Enßlin"
+        "end": 948,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Lepus 2",
     "previous": "Leporius 5",
     "next": "Letodorus",
-    "short_description": "c. v. im 4. Jh. n. Chr.",
+    "proof_read": 0,
+    "short_description": "v. c. im 4. Jh. n. Chr.",
     "chapters": [
       {
         "start": 948,
-        "author": "Enßlin"
+        "end": 948,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Letodorus",
     "previous": "Lepus 2",
     "next": "Leucadius 1",
-    "short_description": "Bischof von Kibyra, Teilnehmer an dem Konzil von Nicaea im J. 325 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Kibyra, am Konzil von Nicaea 325 n. Chr.",
     "chapters": [
       {
         "start": 948,
-        "author": "Enßlin"
+        "end": 948,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leucadius 1",
     "previous": "Letodorus",
     "next": "Leucadius 2",
-    "short_description": "Praeses in Gallien, hingerichtet von dem Usurpator Maximus (XIV 2546 Nr. 33)",
+    "proof_read": 0,
+    "short_description": "Praeses in Gallien, hingerichtet von dem Usurpator Maximus",
     "chapters": [
       {
         "start": 948,
-        "author": "Enßlin"
+        "end": 948,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leucadius 2",
     "previous": "Leucadius 1",
     "next": "Leucadius 3",
+    "proof_read": 0,
     "short_description": "Rationalis rei privatae unter Kaiser Eugenius",
     "chapters": [
       {
         "start": 948,
-        "author": "Enßlin"
+        "end": 948,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leucadius 3",
     "previous": "Leucadius 2",
     "next": "Leucius",
-    "short_description": "Bischof von Ilion, Teilnehmer an der Synode in Serdica im J. 342 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Bischof von Ilion, an der Synode in Serdica 342 n. Chr.",
     "chapters": [
       {
         "start": 948,
-        "author": "Enßlin"
+        "end": 948,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leucius",
     "previous": "Leucadius 3",
     "next": "Leucosius",
-    "short_description": "Afrikan. Bischof im J. 417 n. Chr.",
+    "proof_read": 0,
+    "short_description": "afrikanischer Bischof 417 n. Chr.",
     "chapters": [
       {
         "start": 948,
-        "author": "Enßlin"
+        "end": 948,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Leucosius",
     "previous": "Leucius",
     "next": "Levila 1",
+    "proof_read": 0,
     "short_description": "Bischof",
     "chapters": [
       {
         "start": 949,
-        "author": "Enßlin"
+        "end": 949,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Levila 1",
@@ -8416,25 +8737,35 @@
     "lemma": "Levila 2",
     "previous": "Levila 1",
     "next": "Liberius 4",
+    "proof_read": 0,
     "short_description": "Comes Ravennatis",
     "chapters": [
       {
         "start": 949,
-        "author": "Enßlin"
+        "end": 949,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Liberius 4",
     "previous": "Levila 2",
     "next": "Licentius 2",
-    "short_description": "[Doppelvergabe] 3). Praef. praet. Italiae im J. 412 n. Chr.",
+    "proof_read": 0,
+    "short_description": "Praef. praet. Italiae 412 n. Chr.",
     "chapters": [
       {
         "start": 949,
-        "author": "Enßlin"
+        "end": 949,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Licentius 2",
@@ -8457,124 +8788,190 @@
   {
     "lemma": "Limpidius, Lympidius",
     "previous": "Licentius 2",
-    "short_description": "L. von Narbo, c.v. in der 2.H. des 5. Jh. n. Chr.",
+    "next": "Livila",
+    "proof_read": 0,
+    "short_description": "von Narbo, v. c. 5. Jh. n. Chr.",
     "chapters": [
       {
         "start": 949,
-        "author": "Enßlin"
+        "end": 949,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
+  },
+  {
+    "lemma": "Livila",
+    "previous": "Limpidius, Lympidius",
+    "next": "Lucas"
   },
   {
     "lemma": "Lucas",
+    "previous": "Livila",
     "next": "Memnon 12",
+    "proof_read": 0,
     "short_description": "Bischof von Dyrrhachium unter Papst Leo I.",
     "chapters": [
       {
         "start": 949,
-        "author": "Enßlin"
+        "end": 949,
+        "author": "Enßlin."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Memnon 12",
     "previous": "Lucas",
     "next": "Pan",
-    "short_description": "Schüler des Herodes Nr. 13 Atticus",
+    "proof_read": 0,
+    "short_description": "Schüler des Herodes Atticus",
     "chapters": [
       {
         "start": 949,
-        "author": "Brommer"
+        "end": 949,
+        "author": "Frank Brommer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Pan",
     "previous": "Memnon 12",
     "next": "Pausanias 17",
-    "short_description": "Arkad. Gottheit",
+    "proof_read": 0,
+    "short_description": "arkadische Gottheit",
+    "wp_link": "w:de:Pan (Mythologie)",
+    "wd_link": "d:Q132582",
     "chapters": [
       {
         "start": 949,
         "end": 1008,
-        "author": "Brommer"
+        "author": "Frank Brommer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Pausanias 17",
     "previous": "Pan",
-    "next": "Platea 1a",
-    "short_description": "Der Periheget im 2. Jh. n. Chr.",
+    "next": "Πιθηκοῦσαι λιμήν",
+    "proof_read": 0,
+    "short_description": "der Periheget im 2. Jh. n. Chr.",
+    "wp_link": "w:de:Pausanias",
+    "ws_link": "s:de:Pausanias",
+    "wd_link": "d:Q192931",
     "chapters": [
       {
         "start": 1008,
         "end": 1097,
-        "author": "Regenbogen"
+        "author": "O. Regenbogen."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
+  },
+  {
+    "lemma": "Πιθηκοῦσαι λιμήν",
+    "previous": "Pausanias 17"
+  },
+  {
+    "lemma": "Πιθήκων κόλπος",
+    "next": "Platea 1a"
   },
   {
     "lemma": "Platea 1a",
-    "previous": "Pausanias 17",
+    "previous": "Πιθήκων κόλπος",
     "next": "Polemarchos 4",
-    "short_description": "P. (Plateia, Plateiai), Insel vor der kyren. Südostküste",
+    "proof_read": 0,
+    "short_description": "Insel vor der kyrenischen SO-Küste",
     "chapters": [
       {
         "start": 1097,
-        "author": "Gisinger"
+        "end": 1097,
+        "author": "F. Gisinger."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Polemarchos 4",
     "previous": "Platea 1a",
     "next": "Polydeukes 9",
-    "short_description": "P. als Amtsbezeichnung.",
+    "proof_read": 0,
+    "short_description": "Amtsbezeichnung",
     "chapters": [
       {
         "start": 1097,
         "end": 1134,
-        "author": "Schaefer"
+        "author": "Hans Schaefer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Polydeukes 9",
     "previous": "Polemarchos 4",
     "next": "Polydeukion",
-    "short_description": "Schüler des Herodes Nr. 13 Atticus",
+    "proof_read": 0,
+    "short_description": "Schüler des Herodes Atticus",
     "chapters": [
       {
         "start": 1134,
-        "author": "Brommer"
+        "end": 1134,
+        "author": "Frank Brommer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Polydeukion",
     "previous": "Polydeukes 9",
     "next": "Pomptinae paludes",
-    "short_description": "Inschriftl. Schreibweise des Polydeukes, Schüler des Herodes (VIII 921. 1308",
+    "proof_read": 0,
+    "short_description": "inschriftl. Schreibweise des Polydeukes, Schüler des Herodes Atticus",
     "chapters": [
       {
         "start": 1134,
-        "author": "Brommer"
+        "end": 1134,
+        "author": "Frank Brommer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Pomptinae paludes",
     "previous": "Polydeukion",
     "next": "Praeneste",
-    "short_description": "Sumpfgegend in Latium adiectum.",
+    "proof_read": 0,
+    "short_description": "Sumpfgegend in Latium adiectum",
     "chapters": [
       {
         "start": 1135,
         "end": 1241,
-        "author": "Hofmann, Max"
+        "author": "Max Hofmann."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Praeneste",
@@ -8599,6 +8996,7 @@
     "lemma": "Serapion 10",
     "previous": "Praeneste",
     "next": "Serapion 11",
+    "proof_read": 0,
     "short_description": "Bischof von Thmuis im 4. Jh. n. Chr., Freund der Hll. Antonios und Athanasios",
     "chapters": [
       {
@@ -8606,20 +9004,27 @@
         "end": 1267,
         "author": "Heinrich Dörrie."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Serapion 11",
     "previous": "Serapion 10",
     "next": "Aleximachos 3",
-    "short_description": "Bischof einer aegypt. Stadt im 4./5. Jh. n. Chr.(?).",
+    "proof_read": 0,
+    "short_description": "Bischof einer ägyptischen Stadt im 4./5. Jh. n. Chr.?",
     "chapters": [
       {
         "start": 1267,
         "end": 1267,
         "author": "Heinrich Dörrie."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Aleximachos 3",
