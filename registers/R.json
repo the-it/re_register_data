@@ -112628,7 +112628,7 @@
     "previous": "Helenos 5a",
     "next": "Helike 4",
     "proof_read": 3,
-    "short_description": "achaische Stadt",
+    "short_description": "achaische Stadt östlich von Aigion, Erdbeben 373 v. Chr.",
     "no_creative_height": true,
     "chapters": [
       {
@@ -114674,7 +114674,7 @@
     "previous": "Hermeias 2a",
     "next": "Hermes 1",
     "proof_read": 3,
-    "short_description": "attischer Bildhauer, Sohn des Anthesterios",
+    "short_description": "attischer Bildhauer, Sohn des Anthesterios, hadrianische Zeit",
     "no_creative_height": true,
     "chapters": [
       {
@@ -119708,7 +119708,7 @@
   {
     "lemma": "Hysminos",
     "previous": "Hysiai 1",
-    "next": "Hyssu limen",
+    "next": "Ὑσσου λιμήν",
     "proof_read": 3,
     "short_description": "Troer, von Neoptolemos getötet",
     "no_creative_height": true,
@@ -119724,9 +119724,10 @@
     }
   },
   {
-    "lemma": "Hyssu limen",
+    "lemma": "Ὑσσου λιμήν",
     "previous": "Hysminos",
     "next": "Hystaspes 5",
+    "sort_key": "Hyssu limen",
     "proof_read": 3,
     "short_description": "Hafen an der kleinasiatischen N-Küste",
     "no_creative_height": true,
@@ -119743,7 +119744,7 @@
   },
   {
     "lemma": "Hystaspes 5",
-    "previous": "Hyssu limen",
+    "previous": "Ὑσσου λιμήν",
     "next": "Hythmitae",
     "proof_read": 3,
     "short_description": "Vornehmer Baktrer 4. Jh. v. Chr.",
@@ -119822,7 +119823,6 @@
     "lemma": "Iac(c)etani",
     "previous": "Iaca",
     "next": "Iactus 2",
-    "sort_key": "Iaccetani",
     "proof_read": 3,
     "short_description": "keltisches Volk",
     "no_creative_height": true,
@@ -155251,6 +155251,8 @@
     "redirect": true,
     "proof_read": 3,
     "short_description": "P. M. Saturninus, kaiserl. Prokurator in der 1. H. des 3. Jh. n. Chr., Vater",
+    "wp_link": "w:de:Publius Messius Saturninus",
+    "wd_link": "d:Q143054925",
     "chapters": [
       {
         "start": 169,

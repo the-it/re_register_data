@@ -1798,7 +1798,7 @@
     "previous": "Helena 1a",
     "next": "Heraia 1",
     "proof_read": 0,
-    "short_description": "achaische Stadt",
+    "short_description": "achaische Stadt östlich von Aigion, Erdbeben 373 v. Chr.",
     "chapters": [
       {
         "start": 79,
@@ -1847,7 +1847,6 @@
   {
     "lemma": "Hermochoinios",
     "previous": "Hermeias 2a",
-    "next": "Hiachos",
     "proof_read": 0,
     "short_description": "Bezeichnung für Ägypten",
     "chapters": [
@@ -1863,6 +1862,8 @@
   },
   {
     "lemma": "Hylleer",
+    "previous": "Hodiupolis",
+    "next": "Hypana",
     "proof_read": 0,
     "short_description": "illyrisches Volk",
     "chapters": [
@@ -1878,7 +1879,6 @@
   },
   {
     "lemma": "Hiachos",
-    "previous": "Hermochoinios",
     "next": "Hodiupolis",
     "proof_read": 0,
     "short_description": "Silensname auf einer attischen Bauchamphora",
@@ -1896,7 +1896,7 @@
   {
     "lemma": "Hodiupolis",
     "previous": "Hiachos",
-    "next": "Hylleer",
+    "next": "Hypana",
     "proof_read": 0,
     "short_description": "Chorion von Herakleia Pontike",
     "chapters": [
@@ -1912,7 +1912,8 @@
   },
   {
     "lemma": "Hypana",
-    "next": "Hyssu limen",
+    "previous": "Hodiupolis",
+    "next": "Ὑσσου λιμήν",
     "proof_read": 0,
     "short_description": "triphyl. Stadt",
     "chapters": [
@@ -1927,109 +1928,165 @@
     }
   },
   {
-    "lemma": "Hyssu limen",
+    "lemma": "Ὑσσου λιμήν",
     "previous": "Hypana",
     "next": "Iac(c)etani",
-    "short_description": "Hafen an der kleinasiat. Nordküste",
+    "sort_key": "Hyssu limen",
+    "proof_read": 0,
+    "short_description": "Hafen an der kleinasiatischen N-Küste",
     "chapters": [
       {
         "start": 81,
         "end": 82,
-        "author": "Treidler"
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Iac(c)etani",
-    "previous": "Hyssu limen",
+    "previous": "Ὑσσου λιμήν",
     "next": "Ianio",
-    "short_description": "Kelt. Volk",
+    "proof_read": 0,
+    "short_description": "keltisches Volk",
     "chapters": [
       {
         "start": 82,
-        "author": "Grosse"
+        "end": 82,
+        "author": "Robert Grosse."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Ianio",
     "previous": "Iac(c)etani",
     "next": "Iasulones",
-    "short_description": "Röm. Straßenstation in Armenien",
+    "proof_read": 0,
+    "short_description": "römische Straßenstation in Armenien",
     "chapters": [
       {
         "start": 82,
-        "author": "Treidler"
+        "end": 82,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Iasulones",
+    "previous": "Ianio",
+    "next": "Ikaros 8",
+    "proof_read": 0,
+    "short_description": "Straßenstation in Pannonia inf.",
     "chapters": [
       {
-        "start": 82,
+        "start": 83,
+        "end": 84,
         "author": "Jenő Fitz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Ikaros 8",
+    "previous": "Iasulones",
     "next": "Intercisa 2",
+    "proof_read": 0,
     "short_description": "Kleiner Fluß vom Kaukasos zum Pontos Euxeinos",
     "chapters": [
       {
         "start": 84,
-        "author": "Danoff"
+        "end": 84,
+        "author": "Chr. M. Danoff."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Intercisa 2",
+    "previous": "Ikaros 8",
+    "next": "Iolkos",
+    "proof_read": 0,
+    "short_description": "Lager in Pannonia inferior",
     "chapters": [
       {
         "start": 84,
         "end": 103,
         "author": "Jenő Fitz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Iolkos",
     "previous": "Intercisa 2",
     "next": "Iovia 3",
+    "proof_read": 0,
     "short_description": "Stadt in der Landschaft Magnesia",
     "chapters": [
       {
         "start": 103,
         "end": 104,
-        "author": "Meyer, Ernst"
+        "author": "Ernst Meyer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Iovia 3",
+    "previous": "Iolkos",
+    "next": "Ipposretum",
+    "proof_read": 0,
+    "short_description": "Station in Pannonia inferior",
     "chapters": [
       {
         "start": 104,
         "end": 104,
-        "author": "Meyer, Ernst"
+        "author": "Jenő Fitz."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Ipposretum",
-    "next": "Istriopolis, Istropolis",
-    "short_description": "Ostnumid. Straßenstation = Hippo (VIII 1721 Nr. 9 ) Diarrhytus.",
+    "previous": "Iovia 3",
+    "next": "Iranische Kosmogonien",
+    "proof_read": 0,
+    "short_description": "ostnumidische Straßenstation = Hippo Diarrhytus",
     "chapters": [
       {
         "start": 104,
-        "author": "Treidler"
+        "end": 104,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
+  },
+  {
+    "lemma": "Iranische Kosmogonien",
+    "previous": "Ipposretum"
   },
   {
     "lemma": "Istriopolis, Istropolis",
-    "previous": "Ipposretum",
     "next": "Italia",
     "proof_read": 3,
     "short_description": "Stadt in Moesia inferior = Istros = Histria",
@@ -2071,38 +2128,54 @@
     "lemma": "Iudaios 1",
     "previous": "Italia",
     "next": "Iudaios 2",
+    "proof_read": 0,
     "short_description": "Sohn des Typhon",
     "chapters": [
       {
         "start": 373,
-        "author": "Geisau"
+        "end": 373,
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Iudaios 2",
     "previous": "Iudaios 1",
     "next": "iudicium domesticum",
-    "short_description": "Einer der fünf theban. Sparten = Udaios (S IX 1432 Nr. 4). s. Udaios Nr. 4",
+    "proof_read": 0,
+    "short_description": "einer der fünf thebanischen Sparten",
     "chapters": [
       {
         "start": 373,
-        "author": "Geisau"
+        "end": 373,
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "iudicium domesticum",
     "previous": "Iudaios 2",
     "next": "Iulius 68a",
-    "short_description": "Die Hausgerichtsbarkeit des pater familias",
+    "proof_read": 0,
+    "short_description": "Hausgerichtsbarkeit des pater familias",
+    "wp_link": "w:de:Hausgerichtsbarkeit",
+    "wd_link": "d:Q138339700",
     "chapters": [
       {
         "start": 373,
         "end": 376,
-        "author": "Wesener"
+        "author": "Gunter Wesener."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Iulius 68a",
@@ -2182,18 +2255,26 @@
   {
     "lemma": "Kaiechos",
     "previous": "Iulius 453a",
-    "next": "Kalaikarias",
-    "short_description": "Aegypt. König der 2. Dynastie",
+    "next": "Kaisareia Germanike",
+    "proof_read": 0,
+    "short_description": "ägyptischer König der 2. Dynastie",
     "chapters": [
       {
         "start": 377,
-        "author": "Helck"
+        "end": 378,
+        "author": "Wolfgang Helck."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
+  },
+  {
+    "lemma": "Kaisareia Germanike",
+    "previous": "Kaiechos"
   },
   {
     "lemma": "Kalaikarias",
-    "previous": "Kaiechos",
     "next": "Kalligeneia 2",
     "short_description": "Vorderind. Ort",
     "chapters": [
