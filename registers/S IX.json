@@ -1896,7 +1896,7 @@
   {
     "lemma": "Hodiupolis",
     "previous": "Hiachos",
-    "next": "Hypana",
+    "next": "Hylleer",
     "proof_read": 0,
     "short_description": "Chorion von Herakleia Pontike",
     "chapters": [
@@ -1912,7 +1912,6 @@
   },
   {
     "lemma": "Hypana",
-    "previous": "Hodiupolis",
     "next": "Ὑσσου λιμήν",
     "proof_read": 0,
     "short_description": "triphyl. Stadt",
@@ -2274,85 +2273,125 @@
     "previous": "Kaiechos"
   },
   {
-    "lemma": "Kalaikarias",
+    "lemma": "Kaλaiκaριάς",
+    "previous": "Kaiechos",
     "next": "Kalligeneia 2",
-    "short_description": "Vorderind. Ort",
+    "sort_key": "Kalaikarias",
+    "proof_read": 0,
+    "short_description": "vorderindischer Ort",
     "chapters": [
       {
         "start": 378,
-        "author": "Treidler"
+        "end": 378,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Kalligeneia 2",
-    "previous": "Kalaikarias",
+    "previous": "Kaλaiκaριάς",
     "next": "Kalliphaeia",
-    "short_description": "Der letzte Tag der att. Thesmophoria",
+    "proof_read": 0,
+    "short_description": "der letzte Tag der attischen Thesmophoria",
     "chapters": [
       {
         "start": 378,
         "end": 379,
-        "author": "Geisau"
+        "author": "v. Geisau."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Kalliphaeia",
     "previous": "Kalligeneia 2",
-    "short_description": "El. Heilnymphe vgl. Ionides Nr. 2",
+    "next": "Kallistai",
+    "proof_read": 0,
+    "short_description": "eleische Heilnymphe",
     "chapters": [
       {
         "start": 379,
-        "author": "Ziegler"
+        "end": 379,
+        "author": "Konrat Ziegler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Kallistai",
+    "previous": "Kalliphaeia",
+    "next": "Kamaritai",
+    "proof_read": 0,
+    "short_description": "arkadische Stadt",
     "chapters": [
       {
         "start": 379,
+        "end": 379,
         "author": "Ernst Meyer."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Kamaritai",
-    "next": "Kandiones",
-    "short_description": "Volk an der kaukas. Küste des Pontos Euxeinos vgl. Heniochoi",
+    "previous": "Kallistai",
+    "next": "Κανδίονες",
+    "proof_read": 0,
+    "short_description": "Volk an der kaukasischen Küste des Pontos",
     "chapters": [
       {
         "start": 379,
         "end": 380,
-        "author": "Danoff"
+        "author": "Chr. M. Danoff."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
-    "lemma": "Kandiones",
+    "lemma": "Κανδίονες",
     "previous": "Kamaritai",
     "next": "Kanthonike",
-    "short_description": "F. l. statt Pandiones_(?), vorderind. Volk vgl. Pandion Nr. 8",
+    "sort_key": "Kandiones",
+    "proof_read": 0,
+    "short_description": "f. l. statt Pandiones (?), vorderindisches Volk",
     "chapters": [
       {
         "start": 380,
-        "author": "Treidler"
+        "end": 380,
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Kanthonike",
-    "previous": "Kandiones",
+    "previous": "Κανδίονες",
     "next": "Karkesios",
+    "proof_read": 0,
     "short_description": "Bezirk der Landschaft Karmanien",
     "chapters": [
       {
         "start": 380,
         "end": 381,
-        "author": "Treidler"
+        "author": "Hans Treidler."
       }
-    ]
+    ],
+    "history": {
+      "0": "261225"
+    }
   },
   {
     "lemma": "Karkesios",
