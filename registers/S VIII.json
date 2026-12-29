@@ -3095,7 +3095,7 @@
     "lemma": "Orbelia",
     "previous": "Ophiussa 8",
     "next": "Orbelos",
-    "proof_read": 1,
+    "proof_read": 3,
     "short_description": "makedonische Landschaft am mittleren Strymon, vgl. Orbelos",
     "chapters": [
       {
@@ -3106,14 +3106,15 @@
     ],
     "history": {
       "0": "261217",
-      "1": "261220"
+      "1": "261220",
+      "3": "261228"
     }
   },
   {
     "lemma": "Orbelos",
     "previous": "Orbelia",
     "next": "Orothophanitae",
-    "proof_read": 1,
+    "proof_read": 3,
     "short_description": "Gebirge im makedonisch-thrakischen Grenzgebiet, vgl. Orbelia",
     "chapters": [
       {
@@ -3124,7 +3125,8 @@
     ],
     "history": {
       "0": "261217",
-      "1": "261220"
+      "1": "261220",
+      "3": "261228"
     }
   },
   {
@@ -6036,7 +6038,7 @@
   },
   {
     "lemma": "Laetus 5a",
-    "next": "Laetus 1a",
+    "next": "Lampadius 11",
     "proof_read": 0,
     "short_description": "Quintilius L., praef. urbi zwischen 395 und 408 n. Chr.",
     "chapters": [
@@ -6052,6 +6054,7 @@
   },
   {
     "lemma": "Lampadius 11",
+    "previous": "Laetus 5a",
     "next": "Lampadius 12",
     "proof_read": 0,
     "short_description": "Konsul 530 n. Chr., Nachkomme des Postumius L.",
@@ -8808,7 +8811,19 @@
   {
     "lemma": "Livila",
     "previous": "Limpidius, Lympidius",
-    "next": "Lucas"
+    "next": "Lucas",
+    "proof_read": 1,
+    "short_description": "Magister militum unter Odoacer",
+    "chapters": [
+      {
+        "start": 949,
+        "end": 949
+      }
+    ],
+    "history": {
+      "0": "261226",
+      "1": "261228"
+    }
   },
   {
     "lemma": "Lucas",
@@ -8885,11 +8900,35 @@
   },
   {
     "lemma": "Πιθηκοῦσαι λιμήν",
-    "previous": "Pausanias 17"
+    "previous": "Pausanias 17",
+    "next": "Πιθήκων κόλπος",
+    "redirect": true,
+    "proof_read": 0,
+    "chapters": [
+      {
+        "start": 1097,
+        "end": 1097
+      }
+    ],
+    "history": {
+      "0": "261226"
+    }
   },
   {
     "lemma": "Πιθήκων κόλπος",
-    "next": "Platea 1a"
+    "previous": "Πιθηκοῦσαι λιμήν",
+    "next": "Platea 1a",
+    "redirect": true,
+    "proof_read": 0,
+    "chapters": [
+      {
+        "start": 1097,
+        "end": 1097
+      }
+    ],
+    "history": {
+      "0": "261226"
+    }
   },
   {
     "lemma": "Platea 1a",
