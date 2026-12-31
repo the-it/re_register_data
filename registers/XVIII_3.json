@@ -10818,13 +10818,40 @@
     }
   },
   {
-    "lemma": "Pantikapes 3"
+    "lemma": "Pantikapes 3",
+    "previous": "Pantikapes 3–4",
+    "next": "Pantikapes 4",
+    "proof_read": 1,
+    "chapters": [
+      {
+        "start": 828,
+        "end": 828,
+        "author": "Erich Diehl."
+      }
+    ],
+    "history": {
+      "1": "261230"
+    }
   },
   {
-    "lemma": "Pantikapes 4"
+    "lemma": "Pantikapes 4",
+    "previous": "Pantikapes 3",
+    "next": "Pantilius",
+    "proof_read": 1,
+    "chapters": [
+      {
+        "start": 828,
+        "end": 828,
+        "author": "Erich Diehl."
+      }
+    ],
+    "history": {
+      "1": "261230"
+    }
   },
   {
     "lemma": "Pantilius",
+    "previous": "Pantikapes 4",
     "next": "Pantimathoi",
     "proof_read": 2,
     "short_description": "von Horaz verächtlich bezeichnet, als Beurteiler der Dichtung zurückgewiesen",
@@ -10841,6 +10868,7 @@
   },
   {
     "lemma": "Pantimathoi",
+    "previous": "Pantilius",
     "next": "Pantimia",
     "proof_read": 0,
     "short_description": "Unbek. Völkerschaft d. ersten pers. Satrapie",
