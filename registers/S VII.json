@@ -4565,7 +4565,7 @@
   {
     "lemma": "Lex Licinia 10",
     "previous": "Lex Licinia 9",
-    "next": "Lex Lucretia de agro Campano",
+    "next": "Lex Licinnia",
     "proof_read": 2,
     "short_description": "L. L. sumptuaria über Kosten und Aufwendungen",
     "no_creative_height": true,
@@ -7941,23 +7941,6 @@
     }
   },
   {
-    "lemma": "Obrimos a",
-    "sort_key": "Obrimos 0",
-    "proof_read": 2,
-    "short_description": "Epiklese des Ares und des Ammon",
-    "no_creative_height": true,
-    "chapters": [
-      {
-        "start": 681,
-        "end": 681,
-        "author": "gr. Kruse."
-      }
-    ],
-    "history": {
-      "2": "240411"
-    }
-  },
-  {
     "lemma": "Obrimos 3",
     "previous": "Obrimopatre",
     "next": "Obrimos a",
@@ -7972,6 +7955,23 @@
     ],
     "history": {
       "0": "261208"
+    }
+  },
+  {
+    "lemma": "Obrimos a",
+    "sort_key": "Obrimos 0",
+    "proof_read": 2,
+    "short_description": "Epiklese des Ares und des Ammon",
+    "no_creative_height": true,
+    "chapters": [
+      {
+        "start": 681,
+        "end": 681,
+        "author": "gr. Kruse."
+      }
+    ],
+    "history": {
+      "2": "240411"
     }
   },
   {
@@ -8320,13 +8320,15 @@
     }
   },
   {
-    "lemma": "Octavianus 11a",
+    "lemma": "Octavianus 11aaa",
+    "previous": "Octavianus 11",
+    "next": "Octavianus 11aa",
     "proof_read": 0,
-    "short_description": "afrikanischer Bischof zur Zeit der Synode von Karthago 416 n. Chr.",
+    "short_description": "O. von Africa proconsularis, kath. Bischof, Karthago im J. 411 n. Chr",
     "chapters": [
       {
         "start": 694,
-        "end": 695,
+        "end": 694,
         "author": "Enßlin."
       }
     ],
@@ -8351,15 +8353,13 @@
     }
   },
   {
-    "lemma": "Octavianus 11aaa",
-    "previous": "Octavianus 11",
-    "next": "Octavianus 11aa",
+    "lemma": "Octavianus 11a",
     "proof_read": 0,
-    "short_description": "O. von Africa proconsularis, kath. Bischof, Karthago im J. 411 n. Chr",
+    "short_description": "afrikanischer Bischof zur Zeit der Synode von Karthago 416 n. Chr.",
     "chapters": [
       {
         "start": 694,
-        "end": 694,
+        "end": 695,
         "author": "Enßlin."
       }
     ],
@@ -8868,21 +8868,6 @@
     }
   },
   {
-    "lemma": "Ophieon",
-    "proof_read": 0,
-    "short_description": "oberägyptischer Ort",
-    "chapters": [
-      {
-        "start": 789,
-        "end": 791,
-        "author": "Kees."
-      }
-    ],
-    "history": {
-      "0": "261209"
-    }
-  },
-  {
     "lemma": "Olybrius 6",
     "previous": "Olybrius 5",
     "next": "Olybrius 7",
@@ -8951,6 +8936,21 @@
     ],
     "history": {
       "2": "211220"
+    }
+  },
+  {
+    "lemma": "Ophieon",
+    "proof_read": 0,
+    "short_description": "oberägyptischer Ort",
+    "chapters": [
+      {
+        "start": 789,
+        "end": 791,
+        "author": "Kees."
+      }
+    ],
+    "history": {
+      "0": "261209"
     }
   },
   {
@@ -10661,7 +10661,7 @@
   {
     "lemma": "Semiramis 1",
     "previous": "Semeleios",
-    "next": "Skopas 5",
+    "next": "Sempronius 60a",
     "proof_read": 0,
     "short_description": "legendäre assyrische Königin 9. Jh. v. Chr. in Geschichte und Mythos",
     "wp_link": "w:de:Semiramis",
@@ -10675,42 +10675,6 @@
     ],
     "history": {
       "0": "250718"
-    }
-  },
-  {
-    "lemma": "Skopas 5",
-    "previous": "Semiramis 1",
-    "next": "Skopas 6",
-    "proof_read": 3,
-    "short_description": "aitolischer Stratege 272/1 v. Chr.",
-    "no_creative_height": true,
-    "chapters": [
-      {
-        "start": 1211,
-        "end": 1211,
-        "author": "Dumrese."
-      }
-    ],
-    "history": {
-      "2": "211211",
-      "3": "220913"
-    }
-  },
-  {
-    "lemma": "Skopas 6",
-    "previous": "Skopas 5",
-    "next": "Smaragd",
-    "proof_read": 0,
-    "short_description": "S. von Trichonion, aitolischer Stratege 3. Jh. v. Chr.",
-    "chapters": [
-      {
-        "start": 1211,
-        "end": 1217,
-        "author": "Dumrese."
-      }
-    ],
-    "history": {
-      "0": "261212"
     }
   },
   {
@@ -10759,6 +10723,42 @@
         "start": 1212,
         "end": 1212,
         "author": "W. Kroll."
+      }
+    ],
+    "history": {
+      "0": "261212"
+    }
+  },
+  {
+    "lemma": "Skopas 5",
+    "previous": "Sevius 2",
+    "next": "Skopas 6",
+    "proof_read": 3,
+    "short_description": "aitolischer Stratege 272/1 v. Chr.",
+    "no_creative_height": true,
+    "chapters": [
+      {
+        "start": 1211,
+        "end": 1211,
+        "author": "Dumrese."
+      }
+    ],
+    "history": {
+      "2": "211211",
+      "3": "220913"
+    }
+  },
+  {
+    "lemma": "Skopas 6",
+    "previous": "Skopas 5",
+    "next": "Smaragd",
+    "proof_read": 0,
+    "short_description": "S. von Trichonion, aitolischer Stratege 3. Jh. v. Chr.",
+    "chapters": [
+      {
+        "start": 1211,
+        "end": 1217,
+        "author": "Dumrese."
       }
     ],
     "history": {
