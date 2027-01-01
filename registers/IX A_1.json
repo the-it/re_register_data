@@ -257,7 +257,22 @@
     }
   },
   {
-    "lemma": "Vindex 3"
+    "lemma": "Vindex 3",
+    "previous": "Vindex 2",
+    "next": "Vindex 4",
+    "sort_key": "vindex 3",
+    "redirect": true,
+    "proof_read": 2,
+    "short_description": "der Bürge im römischen Privatprozeß",
+    "chapters": [
+      {
+        "start": 27,
+        "end": 27
+      }
+    ],
+    "history": {
+      "2": "261231"
+    }
   },
   {
     "lemma": "Vindex 4",
@@ -3283,6 +3298,8 @@
     "sort_key": "Viromandui,veromandui",
     "proof_read": 0,
     "short_description": "Volk der Gallia Belgica",
+    "wp_link": "w:de:Viromanduer",
+    "wd_link": "d:Q761664",
     "chapters": [
       {
         "start": 241,
@@ -3454,12 +3471,19 @@
     "next": "Virtus Iulia",
     "sort_key": "Virtus",
     "redirect": true,
+    "proof_read": 2,
+    "short_description": "Virtus als göttliche Gestalt",
+    "wp_link": "w:de:Virtus (Gottheit)",
+    "wd_link": "d:Q582177",
     "chapters": [
       {
         "start": 244,
         "end": 244
       }
-    ]
+    ],
+    "history": {
+      "2": "261231"
+    }
   },
   {
     "lemma": "Virtus Iulia",
@@ -9056,7 +9080,7 @@
     "lemma": "Umbricius 5",
     "previous": "Umbricius 4",
     "next": "Umbrinus",
-    "sort_key": "Vmbricius 6",
+    "sort_key": "Vmbricius 5",
     "redirect": true,
     "proof_read": 3,
     "short_description": "Q. U. Proculus, v. c., cos. suff. unter Marc Aurel",
@@ -19687,7 +19711,10 @@
         "start": 1275,
         "end": 1275
       }
-    ]
+    ],
+    "history": {
+      "2": "220829"
+    }
   },
   {
     "lemma": "Virunum 1",

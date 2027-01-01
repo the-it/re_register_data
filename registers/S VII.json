@@ -4583,6 +4583,7 @@
   },
   {
     "lemma": "Lex Licinnia",
+    "previous": "Lex Licinia 10",
     "next": "Lex Lucretia de agro Campano",
     "proof_read": 0,
     "short_description": "de actione communi dividundo",
@@ -7959,6 +7960,8 @@
   },
   {
     "lemma": "Obrimos a",
+    "previous": "Obrimos 3",
+    "next": "Obrimothymos",
     "sort_key": "Obrimos 0",
     "proof_read": 2,
     "short_description": "Epiklese des Ares und des Ammon",
@@ -7976,6 +7979,7 @@
   },
   {
     "lemma": "Obrimothymos",
+    "previous": "Obrimos a",
     "next": "Obrimotoxos",
     "proof_read": 2,
     "short_description": "Epiklese mehrerer Gottheiten",
@@ -8924,6 +8928,7 @@
   {
     "lemma": "Olybrius 9",
     "previous": "Olybrius 8",
+    "next": "Ophieon",
     "proof_read": 2,
     "short_description": "Bischof (?)",
     "no_creative_height": true,
@@ -8940,6 +8945,8 @@
   },
   {
     "lemma": "Ophieon",
+    "previous": "Olybrius 9",
+    "next": "Orbelia",
     "proof_read": 0,
     "short_description": "oberägyptischer Ort",
     "chapters": [
@@ -10610,17 +10617,18 @@
     "lemma": "Selleeis 3",
     "previous": "Sedatius 1",
     "next": "Σημαλέος",
-    "proof_read": 0,
+    "proof_read": 1,
     "short_description": "Früherer Name des Flußes Ladon in Elis",
     "chapters": [
       {
         "start": 1203,
         "end": 1203,
-        "author": "Honigmann."
+        "author": "Ernst Honigmann."
       }
     ],
     "history": {
-      "0": "261212"
+      "0": "261212",
+      "1": "261231"
     }
   },
   {
@@ -10679,6 +10687,7 @@
   },
   {
     "lemma": "Sempronius 60a",
+    "previous": "Semiramis 1",
     "next": "Severinius",
     "proof_read": 2,
     "short_description": "Ingenuus, Prokurator der Provinz Dacia Porolissensis 164 n. Chr.",
@@ -10767,6 +10776,7 @@
   },
   {
     "lemma": "Smaragd",
+    "previous": "Skopas 6",
     "next": "Sodales Augustales",
     "proof_read": 0,
     "short_description": "der Edelstein",
