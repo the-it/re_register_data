@@ -1898,7 +1898,6 @@
   {
     "lemma": "Hylleer",
     "previous": "Hodiupolis",
-    "next": "Hypana",
     "proof_read": 0,
     "short_description": "illyrisches Volk",
     "chapters": [
@@ -1914,7 +1913,7 @@
   },
   {
     "lemma": "Hypana",
-    "previous": "Hylleer",
+    "previous": "Hodiupolis",
     "next": "Ὑσσου λιμήν",
     "proof_read": 0,
     "short_description": "triphyl. Stadt",
@@ -2087,8 +2086,8 @@
     "lemma": "Iranische Kosmogonien",
     "previous": "Ipposretum",
     "next": "Istriopolis, Istropolis",
-    "proof_read": 1,
-    "short_description": "s. Weltschöpfung (S IX 1582).",
+    "proof_read": 2,
+    "short_description": "s. Weltschöpfung",
     "chapters": [
       {
         "start": 105,
@@ -2097,7 +2096,8 @@
     ],
     "history": {
       "0": "261227",
-      "1": "261228"
+      "1": "261228",
+      "2": "270101"
     }
   },
   {
@@ -2289,7 +2289,8 @@
     "lemma": "Kaisareia Germanike",
     "previous": "Kaiechos",
     "next": "Καλαικαριάς",
-    "proof_read": 1,
+    "redirect": "Germanicia",
+    "proof_read": 2,
     "chapters": [
       {
         "start": 378,
@@ -2298,7 +2299,8 @@
     ],
     "history": {
       "0": "261227",
-      "1": "261228"
+      "1": "261228",
+      "2": "270101"
     }
   },
   {
@@ -2460,9 +2462,9 @@
     "lemma": "Karta",
     "previous": "Karpos 5",
     "next": "Κατουδαῖοι",
-    "redirect": "Zadrakarta",
-    "proof_read": 1,
-    "short_description": "Hyrkan. Stadt",
+    "redirect": "Ζαδράκαρτα",
+    "proof_read": 2,
+    "short_description": "hyrkanische Stadt",
     "chapters": [
       {
         "start": 382,
@@ -2471,7 +2473,8 @@
     ],
     "history": {
       "0": "261225",
-      "1": "261228"
+      "1": "261228",
+      "2": "270101"
     }
   },
   {
@@ -5497,6 +5500,7 @@
     "previous": "Torthyneion",
     "next": "Triphylia",
     "proof_read": 2,
+    "short_description": "verschrieben für Tritiumm",
     "no_creative_height": true,
     "chapters": [
       {
@@ -6310,6 +6314,7 @@
     "previous": "Umbonius 2",
     "next": "Umbria",
     "proof_read": 0,
+    "short_description": "italisches Volk",
     "wp_link": "w:de:Umbrer",
     "wd_link": "d:Q389236",
     "chapters": [
